@@ -141,11 +141,11 @@ SPDX-License-Identifier: GFDL-1.2-only
 >Categorieën</title>
   <para
 >In <xref linkend="chp-typingIn"/> is beschreven hoe u verschillende eigenschappen voor elke afbeelding kunt specificeren, deze omvatten <literal
->Mensen</literal
+>Gebeurtenissen</literal
 >, <literal
->Plaatsen</literal
+>Mensen</literal
 > en <literal
->Kenwoorden</literal
+>Plaatsen</literal
 >. Het is mogelijk om uw eigen categorieën te specificeren, als u daar de voorkeur aan geeft dan kunt u categorieën <literal
 >Items</literal
 >, <literal

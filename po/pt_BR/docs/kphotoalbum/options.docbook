@@ -141,11 +141,11 @@ SPDX-License-Identifier: GFDL-1.2-only
 >Categorias</title>
   <para
 >Em <xref linkend="chp-typingIn"/> foi descrito como você poderia indicar várias propriedades diferentes para cada imagem, estando nelas incluídas as categorias de <literal
->Pessoas</literal
+>Eventos</literal
 >, <literal
 >Locais</literal
 > e <literal
->Palavras-Chave</literal
+>Pessoas</literal
 >. É possível indicar os seus próprios grupos, por isso se preferir ter um grupo de <literal
 >Itens</literal
 >, outro de <literal

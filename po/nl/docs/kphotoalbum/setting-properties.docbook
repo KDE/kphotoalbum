@@ -67,11 +67,11 @@ SPDX-License-Identifier: GFDL-1.2-only
 >, een omschrijving van het item en als belangrijkste de verschillende <emphasis
 >categorieën</emphasis
 > van het item. In de schermafdruk zijn dit de categorieën <literal
->Mensen</literal
+>Gebeurtenissen</literal
 >, <literal
 >Plaatsen</literal
 > en <literal
->Trefwoorden</literal
+>Mensen</literal
 >, maar zoals u kunt lezen in <xref linkend="sec-specifying-categories"/>, kunt u deze drie vooringestelde categorieën wijzigen naar uw voorkeur. </para>
 
     <figure id="fig-image-config-window">
@@ -95,7 +95,7 @@ SPDX-License-Identifier: GFDL-1.2-only
       <title
 >Categorieën</title>
       <para
->In <xref linkend="fig-image-config-window"/> zijn drie keuzelijsten gecombineerd met invoervakken voor het opgegeven van mensen, plaatsen en trefwoorden. Dit widget is een belangrijk onderdeel van &kphotoalbum;, omdat u hem veel gebruikt bij het invoeren van informatie over uw afbeeldingen.</para>
+>In <xref linkend="fig-image-config-window"/> zijn drie keuzelijsten gecombineerd met invoervakken voor het opgegeven van gebeurtenissen, mensen en plaatsen . Dit widget is een belangrijk onderdeel van &kphotoalbum;, omdat u hem veel gebruikt bij het invoeren van informatie over uw afbeeldingen.</para>
 
       <para
 >U kunt een eigenschap bepalen via een keuzelijst, eenvoudig door selecteren (selecteer bijvoorbeeld <literal

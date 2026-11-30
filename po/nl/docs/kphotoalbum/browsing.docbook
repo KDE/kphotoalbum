@@ -8,14 +8,14 @@ SPDX-License-Identifier: GFDL-1.2-only
 
 <chapter id="chp-browsing">
   <title
->Browsen</title>
+>Bezig met bladeren</title>
   <para
 >Nadat u uw afbeeldingen en video's van annotaties hebt voorzien, is &kphotoalbum; klaar om u door uw afbeeldingen te laten browsen. Als u dat vergelijkt met <xref linkend="fig-empty-browser-window"/> dan zult u zien dat er nu items beschikbaar zijn in elk van de categorieën <literal
->Mensen</literal
+>Gebeurtenissen</literal
 >, <literal
->Plaatsen</literal
+>Mensen</literal
 > en <literal
->Sleutelwoorden</literal
+>Plaatsen</literal
 >.</para>
 
   <para
@@ -88,7 +88,7 @@ SPDX-License-Identifier: GFDL-1.2-only
   <para
 >Als u naar <xref linkend="fig-browser-for-persons"/> kijkt dan ziet u dat elke persoon hetzelfde pictogram voor zijn/haar naam heeft. &kphotoalbum; kan echter een voorbeeldafbeelding tonen van elk individueel persoon <footnote
 ><para
->Dit is natuurlijk ook van toepassing op plaatsen, sleutelwoorden en andere categorieën die u zelf hebt gedefinieerd.</para
+>Dit is natuurlijk ook van toepassing op gebeurtenissen, plaatsen en andere categorieën die u zelf hebt gedefinieerd.</para
 ></footnote
 > zoals u kunt zien in <xref linkend="fig-imagesForPersons"/>.</para>
 
@@ -103,8 +103,7 @@ SPDX-License-Identifier: GFDL-1.2-only
   </figure>
 
 <para
->Om afbeeldingen naast de namen te tonen, kiest u de knop Hulpmiddelen helemaal rechts op de werkbalk, die een menu laat verschijnen waarin u kunt kiezen welke weergave u wilt gebruiken voor de gegeven categorie. merk op dat voor elke categorie een weergave geconfigureerd moet worden - op die manier kunt u bijvoorbeeld een pictogramweergave kiezen voor mensen, maar een gewone lijstweergave voor sleutelwoorden (in het geval u geen goede afbeeldingen voor uw sleutelwoorden hebt).</para
->  
+>Om afbeeldingen naast de namen te tonen, kiest u de knop Hulpmiddelen helemaal rechts op de werkbalk, die een menu laat verschijnen waarin u kunt kiezen welke weergave u wilt gebruiken voor de gegeven categorie. merk op dat voor elke categorie een weergave geconfigureerd moet worden - op die manier kunt u bijvoorbeeld een pictogramweergave kiezen voor mensen, maar een gewone lijstweergave voor gebeurtenissen (in het geval u geen goede afbeeldingen voor uw gebeurtenissen hebt).</para>
 
 
 <para

@@ -67,11 +67,11 @@ SPDX-License-Identifier: GFDL-1.2-only
 >, uma descrição da imagem e, o mais importante, várias <emphasis
 >opções</emphasis
 > diferentes para a imagem. No exemplo da tela, estas opções são as <literal
->Pessoas</literal
+>Eventos</literal
 >, os <literal
 >Locais</literal
 > e as <literal
->Palavras-chave</literal
+>Pessoas</literal
 >, mas como poderá ver em <xref linkend="sec-specifying-categories"/>, estes três grupos predefinidos poderão ser alterados de acordo com as suas preferências. </para>
 
     <figure id="fig-image-config-window">
@@ -95,7 +95,7 @@ SPDX-License-Identifier: GFDL-1.2-only
       <title
 >Categorias</title>
       <para
->Em <xref linkend="fig-image-config-window"/> existem três listas combinadas com um campo de texto para indicar as pessoas, os locais e as palavras-chave. Estes itens gráficos são uma parte bastante importante do &kphotoalbum;, uma vez que poderão usá-las uma e outra vez ao indicar dados sobre as suas imagens.</para>
+>Em <xref linkend="fig-image-config-window"/> existem três listas combinadas com um campo de texto para indicar os eventos, os locais e as pessoas. Estes widgets são uma parte bastante importante do &kphotoalbum;, uma vez que poderão usá-las uma e outra vez ao indicar dados sobre as suas imagens.</para>
 
       <para
 >Você poderá indicar uma opção a partir de uma lista, bastando para isso selecioná-la (A seleção indica <literal

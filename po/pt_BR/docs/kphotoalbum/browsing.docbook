@@ -11,11 +11,11 @@ SPDX-License-Identifier: GFDL-1.2-only
 >Navegação</title>
   <para
 >Logo que você tenha indicado as propriedades para as suas imagens e vídeos, o &kphotoalbum; está pronto para deixá-lo navegar pelas suas imagens. Se comparar isto a <xref linkend="fig-empty-browser-window"/>, irá ver que existem agora itens disponíveis em cada uma das categorias <literal
->Pessoas</literal
+>Eventos</literal
 >, <literal
->Locais</literal
+>Pessoas</literal
 > e <literal
->Palavras-chave</literal
+>Locais</literal
 >.</para>
 
   <para
@@ -88,7 +88,7 @@ SPDX-License-Identifier: GFDL-1.2-only
   <para
 >Se olhar para <xref linkend="fig-browser-for-persons"/> irá ver que cada pessoa tem o mesmo ícone à frente do seu nome. O &kphotoalbum; é capaz neste momento de mostrar uma imagem de previsão para cada pessoa individual <footnote
 ><para
->Isto também se aplica, como é óbvio, aos locais, palavras-chave e outros grupos de opções que você próprio tenha definido.</para
+>Isto também se aplica, como é óbvio, aos eventos, locais e outras categorias que você próprio tenha definido.</para
 ></footnote
 > como pode ser visto em <xref linkend="fig-imagesForPersons"/>.</para>
 
@@ -103,8 +103,7 @@ SPDX-License-Identifier: GFDL-1.2-only
   </figure>
 
 <para
->Para mostrar as imagens em conjunto com os nomes, clique no botão do canto direito da barra de ferramentas, o qual irá mostrar um menu de contexto em que poderá escolher qual a vista que deseja usar para o grupo de opções indicado. Repare que as vistas precisam de ser configuradas para cada grupo de opções - desta forma você poderá, por exemplo, usar uma vista em ícones com as imagens das pessoas, enquanto usa uma lista simples para as palavras-chave (no caso de não ter arranjado imagens adequadas para as suas palavras-chave).</para
->  
+>Para mostrar as imagens em conjunto com os nomes, clique no botão do canto direito da barra de ferramentas, o qual irá mostrar um menu de contexto em que poderá escolher qual a vista que deseja usar para o grupo de opções indicado. Repare que as vistas precisam de ser configuradas para cada grupo de opções - desta forma você poderá, por exemplo, usar uma vista em ícones com as imagens das pessoas, enquanto usa uma lista simples para as eventos (no caso de não ter arranjado imagens adequadas para os seus eventos).</para>
 
 
 <para

@@ -67,11 +67,11 @@ SPDX-License-Identifier: GFDL-1.2-only
 >، ووصفًا للعنصر، والأهم من ذلك <emphasis
 >فئات</emphasis
 > مختلفة للعنصر. في لقطة الشاشة، هذه الفئات هي <literal
->أشخاص</literal
+>الأحداث</literal
 > و<literal
 >أماكن</literal
 > و<literal
->كلمات مفتاحية</literal
+>والأشخاص</literal
 >، ولكن كما سترى في <xref linkend="sec-specifying-categories"/>، يمكن تغيير هذه الفئات الثلاث المحددة مسبقًا حسب تفضيلاتك. </para>
 
     <figure id="fig-image-config-window">
@@ -95,7 +95,7 @@ SPDX-License-Identifier: GFDL-1.2-only
       <title
 >الفئات</title>
       <para
->في <xref linkend="fig-image-config-window"/> هناك ثلاثة مربعات قوائم مدمجة مع حقول تحرير لتحديد الأشخاص والأماكن والكلمات المفتاحية. هذه الأدوات هي جزء مهم جدًا من دفتر الصور، حيث ستستخدمها مرارًا وتكرارًا عند تحديد معلومات عن صورك.</para>
+>في <xref linkend="fig-image-config-window"/> هناك ثلاثة مربعات قوائم مدمجة مع حقول تحرير لتحديد الأحداث والأشخاص والأماكن. هذه الأدوات هي جزء مهم جدًا من دفتر الصور، حيث ستستخدمها مرارًا وتكرارًا عند تحديد معلومات عن صورك.</para>
 
       <para
 >يمكنك تحديد خاصية من مربع القائمة، ببساطة باختيارها (اختر مثلًا <literal

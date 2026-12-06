@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: kphotoalbum\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-16 01:03+0000\n"
-"PO-Revision-Date: 2026-11-26 18:14+0300\n"
+"PO-Revision-Date: 2026-12-05 21:41+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1594,7 +1594,7 @@ msgstr ""
 "kde</tt> ile çalıştırdıysanız aşağıdaki çevre değişkeni ayarını "
 "kullanmalısınız (bu örnek Bash ve uyumlu kabuklar için geçerlidir):</"
 "p><p><b>export KDEDIRS=/usr/local/kde</b></p><p>Hâlihazırda KDEDIRS ayarlı "
-"ise <b>PATH</b> çevre değişkenini ayarladığınız yerde bu diziyi ekleyin.</p>"
+"ise <b>PATH</b> çevre değişkenini ayarladığınız yerde bu dizgeyi ekleyin.</p>"
 
 #: DB/XML/FileReader.cpp:541
 #, kde-format
@@ -4907,7 +4907,7 @@ msgstr "Süz… (%1)"
 #: Settings/BirthdayPage.cpp:93
 #, kde-format
 msgid "Remove birthday"
-msgstr "Doğum gününü kaldır"
+msgstr "Yaş gününü kaldır"
 
 #: Settings/BirthdayPage.cpp:99
 #, kde-format
@@ -4926,12 +4926,12 @@ msgstr "Ad"
 #: Settings/BirthdayPage.cpp:157
 #, kde-format
 msgid "Birthday"
-msgstr "Doğum Tarihi"
+msgstr "Yaş Günü"
 
 #: Settings/BirthdayPage.cpp:225
 #, kde-format
 msgid "Birthday of %1:"
-msgstr "%1 kişisinin doğum günü:"
+msgstr "%1 kişisinin yaş günü:"
 
 #: Settings/BirthdayPage.cpp:233
 #, kde-format
@@ -4941,7 +4941,7 @@ msgstr "Tarih gir…"
 #: Settings/BirthdayPage.cpp:297
 #, kde-format
 msgid "<i>Select an item on the left to edit the birthday</i>"
-msgstr "<i>Doğum gününü düzenlemek için soldaki ögeyi seç</i>"
+msgstr "<i>Yaş gününü düzenlemek için soldaki ögeyi seç</i>"
 
 #: Settings/CategoryPage.cpp:48
 #, kde-format
@@ -5368,10 +5368,10 @@ msgid ""
 "string is used to replace the match in the new file's name until an original "
 "file is found or we run out of options.</p>"
 msgstr ""
-"<p>Bu dizi <i>dosya sürümleri arama düzenli ifadesi</i>ndan eşleşeni "
+"<p>Bu dizge, <i>dosya sürümleri arama düzenli ifadesinden</i> eşleşeni "
 "değiştirmek içindir. Bu noktalı virgül (<tt>;</tt>) ile ayrılmış liste "
 "olabilir. Yeni özgün bir dosya bulunana ya da bütün seçenekler tükenene "
-"kadar her dizi yeni dosya adındaki eşleşmeyi değiştirir.</p>"
+"kadar her dizge, yeni dosya adındaki eşleşmeyi değiştirir.</p>"
 
 #: Settings/FileVersionDetectionPage.cpp:139
 #, kde-format

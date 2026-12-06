@@ -1,13 +1,14 @@
-// SPDX-FileCopyrightText: 2003-2013 Jesper K. Pedersen <jesper.pedersen@kdab.com>
+// SPDX-FileCopyrightText: 2003 - 2013 Jesper K. Pedersen <jesper.pedersen@kdab.com>
 // SPDX-FileCopyrightText: 2009 Jan Kundrát <jkt@flaska.net>
-// SPDX-FileCopyrightText: 2011-2012 Miika Turkia <miika.turkia@gmail.com>
+// SPDX-FileCopyrightText: 2011 - 2012 Miika Turkia <miika.turkia@gmail.com>
+// SPDX-FileCopyrightText: 2012 - 2023 Johannes Zarl-Zierl <johannes@zarl-zierl.at>
 // SPDX-FileCopyrightText: 2012 Frederik Schwarzer <schwarzer@kde.org>
 // SPDX-FileCopyrightText: 2012 Tuomas Suutari <tuomas@nepnep.net>
-// SPDX-FileCopyrightText: 2012-2023 Johannes Zarl-Zierl <johannes@zarl-zierl.at>
-// SPDX-FileCopyrightText: 2015-2019 Tobias Leupold <tl@stonemx.de>
+// SPDX-FileCopyrightText: 2015 - 2019 Tobias Leupold <tl@stonemx.de>
 // SPDX-FileCopyrightText: 2016 Luigi Toscano <luigi.toscano@tiscali.it>
 // SPDX-FileCopyrightText: 2017 Robert Krawitz <rlk@alum.mit.edu>
 // SPDX-FileCopyrightText: 2018 Antoni Bella Pérez <antonibella5@yahoo.com>
+// SPDX-FileCopyrightText: 2026 Randall Rude <rsquared42@proton.me>
 //
 // SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -314,7 +315,11 @@ void Browser::OverviewPage::updateImageCount()
     int row = 0;
     for (const DB::CategoryPtr &category : categories()) {
         QMap<QString, DB::CountWithRange> items = DB::ImageDB::instance()->classify(BrowserPage::searchInfo(), category->name(), DB::anyMediaType, DB::ClassificationMode::PartialCount);
-        m_rowHasSubcategories[row] = items.count() > 1;
+        if (category->isSpecialCategory()) {
+            m_rowHasSubcategories[row] = items.count() > 1;
+        } else {
+            m_rowHasSubcategories[row] = items.count() > 0;
+        }
         ++row;
     }
     qCDebug(TimingLog) << "Browser::Overview::updateImageCount(): " << timer.elapsed() << "ms.";

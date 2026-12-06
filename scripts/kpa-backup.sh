@@ -1,22 +1,29 @@
 #!/bin/bash
-# SPDX-FileCopyrightText: 2012-2018 Johannes Zarl-Zierl <johannes@zarl-zierl.at>
+# SPDX-FileCopyrightText: 2012-2026 Johannes Zarl-Zierl <johannes@zarl-zierl.at>
 #
 # SPDX-License-Identifier: BSD-2-Clause
 
-QTPATHS=qtpaths
-if ! $QTPATHS --types >/dev/null
+for p in qtpaths6 qtpaths
+do
+	if "$p" --types >/dev/null
+	then
+		QTPATHS="$p"
+		break
+	fi
+done
+if [[ -z "$QTPATHS" ]]
 then
-	echo "QStandardPaths command line client ($QTPATHS) not usable!" >&2
+	echo "No usable QStandardPaths command line client found!" >&2
 	exit 1
 fi
 
 # default locations:
-KPARC=`$QTPATHS --locate-file ConfigLocation kphotoalbumrc`
-KPAUIRC=`$QTPATHS --locate-file GenericDataLocation kxmlgui5/kphotoalbum/kphotoalbumui.rc`
+KPARC=$($QTPATHS --locate-file ConfigLocation kphotoalbumrc)
+KPAUIRC=$($QTPATHS --locate-file GenericDataLocation kxmlgui5/kphotoalbum/kphotoalbumui.rc)
 if [ -z "$KPAUIRC" ]
 then
 	echo "Info: using old location for ui.rc files..." >&2
-	KPAUIRC=`$QTPATHS --locate-file GenericDataLocation kphotoalbum/kphotoalbumui.rc`
+	KPAUIRC=$($QTPATHS --locate-file GenericDataLocation kphotoalbum/kphotoalbumui.rc)
 fi
 BACKUP_LOCATION=~/kpa-backup
 BACKUP_ID=latest
@@ -113,9 +120,12 @@ sqlite_diff()
 		echo "Warning: sqlite not found." >&2
 		diff -q -s "$1" "$2"
 	else
-		local tmp=`mktemp`
-		local srctmp=`mktemp`
-		local dsttmp=`mktemp`
+		local tmp
+		tmp=$(mktemp)
+		local srctmp
+		srctmp=$(mktemp)
+		local dsttmp
+		dsttmp=$(mktemp)
 		if [ "$src" = "-" ]
 		then
 			src="$tmp"
@@ -169,7 +179,8 @@ visual_diff()
 				if [ -z "$src" ]
 				then
 					src="$param"
-				else if [ -z "$dst" ]
+				else
+					if [ -z "$dst" ]
 					then
 						dst="$param"
 					else
@@ -189,7 +200,7 @@ visual_diff()
 		# just do the quickest thing:
 		diff -q "$src" "$dst" >/dev/null
 	else
-		filename=`basename "$filename"`
+		filename=$(basename "$filename")
 		case "$filename" in
 			exif-info.db)
 				exif_diff "$src" "$dst"
@@ -234,7 +245,8 @@ untar_if_changed()
 		esac
 	done
 	[ -f "$tarfile" ] || return 1
-	local dstfile=`tar -Ptz -f "$tarfile"`
+	local dstfile
+	dstfile=$(tar -Ptz -f "$tarfile")
 	if tar -PxzO -f "$tarfile" | visual_diff $quiet - "$dstfile"
 	then
 		echo "unchanged: $dstfile"
@@ -262,7 +274,7 @@ do_backup()
 		exit 1
 	fi
 	# KPA gets the image directory from the imageDBFile entry
-	INDEXFILE=`get_config_value imageDBFile`
+	INDEXFILE=$(get_config_value imageDBFile)
 	if [ -z "$INDEXFILE" ]
 	then
 		echo "The RC-file ($KPARC) does not define an entry for index.xml!" >&2
@@ -273,7 +285,7 @@ do_backup()
 		echo "KPhotoAlbum index file does not exist!" >&2
 		exit 1
 	fi
-	KPA_FOLDER=`dirname "$INDEXFILE"`
+	KPA_FOLDER=$(dirname "$INDEXFILE")
 	if [ ! -d "$KPA_FOLDER" ]
 	then
 		echo "KPhotoAlbum image directory ($KPA_FOLDER) does not exist!" >&2
@@ -285,7 +297,7 @@ do_backup()
 		echo "Backup location ($BACKUP_LOCATION) is not a directory, creating it." >&2
 		[ -z "$NO_ACT" ] && mkdir "$BACKUP_LOCATION" || exit 1
 	fi
-	BACKUP_LOCATION_WDATE="$BACKUP_LOCATION"/"`date +%Y%m%d-%H%M%S`"
+	BACKUP_LOCATION_WDATE="$BACKUP_LOCATION"/"$(date +%Y%m%d-%H%M%S)"
 	echo "Writing backup to $BACKUP_LOCATION_WDATE"
 	[ -z "$NO_ACT" ] && mkdir "$BACKUP_LOCATION_WDATE"
 	if [ -e "$BACKUP_LOCATION"/latest ]
@@ -299,16 +311,16 @@ do_backup()
 	then
 		for f in "$KPARC" "$INDEXFILE"
 		do
-			tar -Pcvz -f "$BACKUP_LOCATION_WDATE"/`basename "$f"`.tgz "$f"
+			tar -Pcvz -f "$BACKUP_LOCATION_WDATE/$(basename "$f").tgz" "$f"
 		done
 	fi
 	echo "Backing up additional files..."
 	if [ -z "$NO_ACT" ]
 	then
-		[ -f "$KPAUIRC" ] && tar -Pcvz -f "$BACKUP_LOCATION_WDATE"/`basename "$KPAUIRC"`.tgz "$KPAUIRC"
+		[ -f "$KPAUIRC" ] && tar -Pcvz -f "$BACKUP_LOCATION_WDATE/$(basename "$KPAUIRC").tgz" "$KPAUIRC"
 		for f in $ADD_FILES_RELATIVE
 		do
-			[ -f "$KPA_FOLDER/$f" ] && tar -Pcvz -f "$BACKUP_LOCATION_WDATE"/`basename "$f"`.tgz "$KPA_FOLDER/$f"
+			[ -f "$KPA_FOLDER/$f" ] && tar -Pcvz -f "$BACKUP_LOCATION_WDATE/$(basename "$f").tgz" "$KPA_FOLDER/$f"
 		done
 	fi
 }
@@ -334,7 +346,7 @@ show_info()
 # if ANNOTATON is given, is is written next to the backup time
 {
 	backup_dir="$1"
-	backup_name=`basename "$1"`
+	backup_name=$(basename "$1")
 	annotation="$2"
 	echo -n " -$backup_name" | sed 's/\(....\)\(..\)\(..\)-\(..\)\(..\)\(..\)/\0 [\1-\2-\3 \4:\5:\6]/'
 	if [ -n "$annotation" ]
@@ -357,17 +369,18 @@ do_list()
 		echo "Backup location ($BACKUP_LOCATION) is not a directory!" >&2
 		exit 1
 	fi
-	local LATEST=`resolve_link "$BACKUP_LOCATION/latest"`
-	LATEST=`basename "$LATEST"`
-	local action=show_info
-	[ -n "$TERSE" ] && action=basename
+	local LATEST
+	LATEST=$(resolve_link "$BACKUP_LOCATION/latest")
+	LATEST=$(basename "$LATEST")
+	local action="show_info"
+	[ -n "$TERSE" ] && action="basename"
 	echo "$BACKUP_LOCATION:"
 	for d in "$BACKUP_LOCATION"/*
 	do
 		if [ -d "$d" ]
 		then
 			[ -L "$d" ] && continue
-			if [ "`basename "$d"`" = "$LATEST" ]
+			if [ "$(basename "$d")" = "$LATEST" ]
 			then
 				$action "$d" "(*latest*)"
 			else
@@ -384,7 +397,8 @@ do_info()
 		echo "Backup location ($BACKUP_LOCATION) is not a directory!" >&2
 		exit 1
 	fi
-	local LATEST=`resolve_link "$BACKUP_LOCATION/$BACKUP_ID"`
+	local LATEST
+	LATEST=$(resolve_link "$BACKUP_LOCATION/$BACKUP_ID")
 	echo "$BACKUP_LOCATION:"
 	show_info "$LATEST"
 }
@@ -396,11 +410,11 @@ do_purge()
 		echo "Backup location ($BACKUP_LOCATION) is not a directory!" >&2
 		exit 1
 	fi
-	cd "$BACKUP_LOCATION"
+	cd "$BACKUP_LOCATION" || exit 1
 	# list newest entries first, skip KEEP_NUM directories:
-	for d in `ls -t1`
+	for d in $(ls -t1)
 	do
-		if [ -h "$d" -o ! -d "$d" ]
+		if [ -h "$d" ] || [ ! -d "$d" ]
 		then # skip "latest"
 			echo "Skipping non-directory $d"
 			continue
@@ -420,8 +434,8 @@ do_purge()
 # Parse commandline:
 ###
 
-TEMP=`getopt -o hbrlipnd: --long help,backup,restore,list,info,purge,no-act,directory:,keep:,id:,terse \
-     -n 'kpa-backup' -- "$@"`
+TEMP=$(getopt -o hbrlipnd: --long help,backup,restore,list,info,purge,no-act,directory:,keep:,id:,terse \
+	-n 'kpa-backup' -- "$@")
 
 if [ $? != 0 ] ; then echo "Terminating..." >&2 ; exit 1 ; fi
 
@@ -448,7 +462,7 @@ done
 
 if [ "$#" -gt 0 ]
 then
-	echo "Unknown extra parameters: $@" >&2
+	echo "Unknown extra parameters: $*" >&2
 	exit 1
 fi
 

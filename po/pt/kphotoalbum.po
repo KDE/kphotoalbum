@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kphotoalbum\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-16 01:03+0000\n"
+"POT-Creation-Date: 2026-12-07 00:59+0000\n"
 "PO-Revision-Date: 2023-04-28 12:30+0100\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: pt <kde-i18n-pt@kde.org>\n"
@@ -968,55 +968,55 @@ msgctxt "As in 'all pictures'."
 msgid "All"
 msgstr "Tudo"
 
-#: Browser/GeoPositionPage.cpp:53 Browser/OverviewPage.cpp:145
+#: Browser/GeoPositionPage.cpp:53 Browser/OverviewPage.cpp:146
 #, kde-format
 msgid "Geo Position"
 msgstr "Posição Geográfica"
 
-#: Browser/OverviewPage.cpp:157
+#: Browser/OverviewPage.cpp:158
 #, kde-format
 msgid "Exif Info"
 msgstr "Informação do EXIF"
 
-#: Browser/OverviewPage.cpp:169
+#: Browser/OverviewPage.cpp:170
 #, kde-format
 msgctxt "@action Search button in the browser view."
 msgid "Search"
 msgstr "Procurar"
 
-#: Browser/OverviewPage.cpp:180 Settings/UntaggedGroupBox.cpp:22
+#: Browser/OverviewPage.cpp:181 Settings/UntaggedGroupBox.cpp:22
 #, kde-format
 msgid "Untagged Images"
 msgstr "Imagens sem Marcas"
 
-#: Browser/OverviewPage.cpp:191
+#: Browser/OverviewPage.cpp:192
 #, kde-format
 msgid "Show Thumbnails"
 msgstr "Mostrar as Miniaturas"
 
-#: Browser/OverviewPage.cpp:273 Browser/OverviewPage.cpp:293
+#: Browser/OverviewPage.cpp:274 Browser/OverviewPage.cpp:294
 #, kde-format
 msgid "Search did not match any images or videos."
 msgstr "A pesquisa não devolveu nenhumas imagens ou vídeos."
 
-#: Browser/OverviewPage.cpp:273 Browser/OverviewPage.cpp:293
+#: Browser/OverviewPage.cpp:274 Browser/OverviewPage.cpp:294
 #: MainWindow/Window.cpp:1842
 #, kde-format
 msgid "Empty Search Result"
 msgstr "Resultado da Procura em Branco"
 
-#: Browser/OverviewPage.cpp:277
+#: Browser/OverviewPage.cpp:278
 #, kde-format
 msgid "Exif Search"
 msgstr "Pesquisa do EXIF"
 
-#: Browser/OverviewPage.cpp:297
+#: Browser/OverviewPage.cpp:298
 #, kde-format
 msgctxt "Breadcrumb denoting that we 'browsed' to a search result."
 msgid "search"
 msgstr "procurar"
 
-#: Browser/OverviewPage.cpp:334 MainWindow/Window.cpp:1791
+#: Browser/OverviewPage.cpp:339 MainWindow/Window.cpp:1791
 #, kde-format
 msgid ""
 "<p>You have not yet configured which tag to use for indicating untagged "
@@ -1031,7 +1031,7 @@ msgstr ""
 "KPhotoAlbum</b></li><li>Depois, escolha o ícone de <b>Categorias</b></"
 "li><li>De seguida, configure a secção <b>Imagens sem Marcas</b></li></ul></p>"
 
-#: Browser/OverviewPage.cpp:340 MainWindow/Window.cpp:1798
+#: Browser/OverviewPage.cpp:345 MainWindow/Window.cpp:1798
 #, kde-format
 msgid "Feature has not been configured"
 msgstr "A funcionalidade não foi configurada"

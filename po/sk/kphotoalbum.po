@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kphotoalbum\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-16 01:03+0000\n"
+"POT-Creation-Date: 2026-12-07 00:59+0000\n"
 "PO-Revision-Date: 2026-09-14 20:10+0200\n"
 "Last-Translator: Roman Paholík <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-i18n-doc@kde.org>\n"
@@ -926,55 +926,55 @@ msgctxt "As in 'all pictures'."
 msgid "All"
 msgstr "Všetko"
 
-#: Browser/GeoPositionPage.cpp:53 Browser/OverviewPage.cpp:145
+#: Browser/GeoPositionPage.cpp:53 Browser/OverviewPage.cpp:146
 #, kde-format
 msgid "Geo Position"
 msgstr "Geografické umiestnenie"
 
-#: Browser/OverviewPage.cpp:157
+#: Browser/OverviewPage.cpp:158
 #, kde-format
 msgid "Exif Info"
 msgstr "Exif Info"
 
-#: Browser/OverviewPage.cpp:169
+#: Browser/OverviewPage.cpp:170
 #, kde-format
 msgctxt "@action Search button in the browser view."
 msgid "Search"
 msgstr "Hľadať"
 
-#: Browser/OverviewPage.cpp:180 Settings/UntaggedGroupBox.cpp:22
+#: Browser/OverviewPage.cpp:181 Settings/UntaggedGroupBox.cpp:22
 #, kde-format
 msgid "Untagged Images"
 msgstr "Neoznačené obrázky"
 
-#: Browser/OverviewPage.cpp:191
+#: Browser/OverviewPage.cpp:192
 #, kde-format
 msgid "Show Thumbnails"
 msgstr "Zobraziť náhľady"
 
-#: Browser/OverviewPage.cpp:273 Browser/OverviewPage.cpp:293
+#: Browser/OverviewPage.cpp:274 Browser/OverviewPage.cpp:294
 #, kde-format
 msgid "Search did not match any images or videos."
 msgstr "Hľadanie nenašlo žiadne obrázky ani videá."
 
-#: Browser/OverviewPage.cpp:273 Browser/OverviewPage.cpp:293
+#: Browser/OverviewPage.cpp:274 Browser/OverviewPage.cpp:294
 #: MainWindow/Window.cpp:1842
 #, kde-format
 msgid "Empty Search Result"
 msgstr "Prázdny výsledok hľadania"
 
-#: Browser/OverviewPage.cpp:277
+#: Browser/OverviewPage.cpp:278
 #, kde-format
 msgid "Exif Search"
 msgstr "Hľadanie Exif"
 
-#: Browser/OverviewPage.cpp:297
+#: Browser/OverviewPage.cpp:298
 #, kde-format
 msgctxt "Breadcrumb denoting that we 'browsed' to a search result."
 msgid "search"
 msgstr "hľadať"
 
-#: Browser/OverviewPage.cpp:334 MainWindow/Window.cpp:1791
+#: Browser/OverviewPage.cpp:339 MainWindow/Window.cpp:1791
 #, kde-format
 msgid ""
 "<p>You have not yet configured which tag to use for indicating untagged "
@@ -989,7 +989,7 @@ msgstr ""
 "KPhotoAlbum</b></li><li>Teraz vyberte ikonu <b>Kategórie</b></li><li>Teraz "
 "nastavte sekciu <b>Neoznačené obrázky</b></li></ul></p>"
 
-#: Browser/OverviewPage.cpp:340 MainWindow/Window.cpp:1798
+#: Browser/OverviewPage.cpp:345 MainWindow/Window.cpp:1798
 #, kde-format
 msgid "Feature has not been configured"
 msgstr "Funkcia ešte nebola nastavená"

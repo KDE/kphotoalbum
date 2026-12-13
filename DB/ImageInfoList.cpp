@@ -95,8 +95,6 @@ void ImageInfoList::sortAndMergeBackIn(const ImageInfoList &subListToSort)
     for (ImageInfoListConstIterator it = sorted.begin(); it != sorted.end(); ++it)
         remove(*it);
 
-    ImageInfoListIterator insertIt = begin() + insertIndex;
-
     // Ensure the insertIndex is valid for the new size.
     ImageInfoListIterator insertIt = begin() + qMin(insertIndex, size());
 

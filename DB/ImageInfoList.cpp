@@ -1,4 +1,5 @@
 // SPDX-FileCopyrightText: 2005 Stephan Binner <binner@kde.org>
+// SPDX-FileCopyrightText: 2005-2013 Jesper K. Pedersen <jesper.pedersen@kdab.com>
 // SPDX-FileCopyrightText: 2007 - 2008 Laurent Montel <montel@kde.org>
 // SPDX-FileCopyrightText: 2007 Baptiste Mathus <ml@batmat.net>
 // SPDX-FileCopyrightText: 2007 Dirk Mueller <mueller@kde.org>

@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: 2003 - 2020 Jesper K. Pedersen <blackie@kde.org>
-// SPDX-FileCopyrightText: 2021 - 2023 Johannes Zarl-Zierl <johannes@zarl-zierl.at>
+// SPDX-FileCopyrightText: 2003-2020 Jesper K. Pedersen <blackie@kde.org>
+// SPDX-FileCopyrightText: 2021-2023 Johannes Zarl-Zierl <johannes@zarl-zierl.at>
 // SPDX-FileCopyrightText: 2024 Tobias Leupold <tl@stonemx.de>
-// SPDX-FileCopyrightText: 2025 - 2026 Randall Rude <rsquared42@proton.me>
+// SPDX-FileCopyrightText: 2025-2026 Randall Rude <rsquared42@proton.me>
 //
 // SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -171,7 +171,7 @@ bool ImportExport::ImportHandler::copyFilesFromZipFile()
             QString newName = m_fileMapper->uniqNameFor(fileName);
             m_progress->setLabelText(newName);
 
-            qCDebug(ImportExportLog) << "Copying" << fileName.absolute() << " -> " << newName;
+            qCDebug(ImportExportLog) << "Copying" << fileName.absolute() << "to unique name" << newName;
 
             QFile out(newName);
             if (!out.open(QIODevice::WriteOnly)) {
@@ -326,7 +326,7 @@ void ImportExport::ImportHandler::addNewRecord(DB::ImageInfoPtr info)
     updateInfo->setDescription(info->description());
     updateInfo->setDate(info->date());
     updateInfo->setAngle(info->angle());
-    updateInfo->setMD5Sum(DB::MD5Sum(updateInfo->fileName()), DB::ImageInfo::UpdateMetaData::None);
+    updateInfo->setMD5Sum(DB::MD5Sum(updateInfo->fileName()), DB::ImageInfo::UpdateMetaData::All);
     updateInfo->setSize(info->size());
 
     DB::ImageInfoList list;

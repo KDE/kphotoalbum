@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: kphotoalbum\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 00:59+0000\n"
-"PO-Revision-Date: 2026-12-05 21:41+0300\n"
+"PO-Revision-Date: 2026-12-20 13:40+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -5487,7 +5487,7 @@ msgstr ""
 #: Settings/FileVersionDetectionPage.cpp:205
 #, kde-format
 msgid "Calculate MD5 checksum while images are being preloaded"
-msgstr "Görseller önyüklenirken MD5 sağlama toplamını hesapla"
+msgstr "Görseller önden yüklenirken MD5 sağlama toplamını hesapla"
 
 #: Settings/FileVersionDetectionPage.cpp:210
 #, kde-format
@@ -5497,15 +5497,16 @@ msgid ""
 "slow, this degrades performance as the checksum calculation has to wait "
 "longer for the images to be preloaded.</p>"
 msgstr ""
-"<p>Görseller önyüklenirken MD5 sağlama toplamını hesapla. Bu, depolama "
-"ortamı çok hızlıysa (örneğin NVMe sürücü) çok iyi çalışır. Depolama yavaşsa "
-"başarım kötüleşir; çünkü sağlama toplamı hesaplama gibi bir işlem "
-"görsellerin önyüklemesini önemli ölçüde yavaşlatacaktır.</p>"
+"<p>Görseller önden yüklenirken MD5 sağlama toplamını hesaplayın. Bu, "
+"depolama ortamı çok hızlıysa (örneğin NVMe sürücü) çok iyi çalışır. Depolama "
+"yavaşsa başarım kötüleşir; çünkü sağlama toplamı hesaplama gibi bir işlem "
+"görsellerin ön yüklemesini önemli ölçüde yavaşlatacaktır.</p>"
 
 #: Settings/FileVersionDetectionPage.cpp:216
 #, kde-format
 msgid "Number of threads to use for preloading (scouting) images"
-msgstr "Görsel önyüklemek (iz sürmek) için kullanılacak iş parçacığı sayısı"
+msgstr ""
+"Görselleri önden yüklemek (iz sürmek) için kullanılacak iş parçacığı sayısı"
 
 #: Settings/FileVersionDetectionPage.cpp:224
 #, kde-format
@@ -5515,7 +5516,7 @@ msgid ""
 "for faster storage, but not more than the number of cores in your CPU. "
 "Default is 1, which works well for mechanical hard disks.</p>"
 msgstr ""
-"<p>Sağlama toplamları hesaplanırken görselleri belleğe önyüklemek için "
+"<p>Sağlama toplamları hesaplanırken görselleri belleğe önden yüklemek için "
 "kullanılacak iş parçacığı sayısı. Bu, hızlı depolama kullanırken olabilecek "
 "en yüksek sayıda olmalıdır (ancak CPU’nuzun çekirdek sayısından fazla "
 "değil). Varsayılan sayı, mekanik sabit diskler için iyi çalışan 1’dir.</p>"
@@ -5524,7 +5525,8 @@ msgstr ""
 #, kde-format
 msgid "Number of threads to use for thumbnailPreloading (scouting) images"
 msgstr ""
-"Küçük görsel önyüklemek (iz sürmek) için kullanılacak iş parçacığı sayısı"
+"Küçük görselleri önden yüklemek (iz sürmek) için kullanılacak iş parçacığı "
+"sayısı"
 
 #: Settings/FileVersionDetectionPage.cpp:238
 #, kde-format
@@ -5533,7 +5535,7 @@ msgid ""
 "thumbnails.  Normally this should be set to 1; the exception might be if you "
 "have very fast storage.</p>"
 msgstr ""
-"<p>Küçük görsel yüklemeye başlamadan önce görselleri önyüklemek için "
+"<p>Küçük görsel yüklemeye başlamadan önce görselleri önden yüklemek için "
 "kullanılacak iş parçacığı sayısı. Bu, normalde 1 olmalıdır; istisna olarak "
 "çok hızlı bir depolamanız varsa artırabilirsiniz.</p>"
 

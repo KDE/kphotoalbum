@@ -54,6 +54,7 @@ The change log for older releases (before 5.9.0) can be found in CHANGELOG.old.
  - Remove export file size limit (#512199)
  - Fix thumbnail generation for .kim export files
  - Fix ThumbnailViewer drag and drop on Wayland (#528795)
+ - Fix crash when sorting by date and time (#527303)
 
 
 ### Removed

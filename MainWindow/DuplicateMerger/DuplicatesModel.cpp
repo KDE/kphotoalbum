@@ -110,5 +110,3 @@ QVariant DuplicatesModel::headerData(int section, Qt::Orientation orientation, i
 } // namespace MainWindow
 
 // vi:expandtab:tabstop=4 shiftwidth=4:
-
-#include "moc_DuplicatesModel.cpp"

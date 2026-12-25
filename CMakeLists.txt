@@ -644,7 +644,6 @@ set(libRemoteControl_SRCS)
 set(libRemoteControl_LIBS)
 if(KPA_ENABLE_REMOTECONTROL)
     find_package(Qt6 ${MINIMUM_QT6_VERSION} REQUIRED COMPONENTS Network)
-    find_package(Qt6 REQUIRED COMPONENTS MultimediaWidgets)
     # requires cmake 3.12
     add_compile_definitions(KPA_ENABLE_REMOTECONTROL)
     set(libRemoteControl_LIBS Qt6::Network)

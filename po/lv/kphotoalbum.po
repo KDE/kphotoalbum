@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kphotoalbum package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kphotoalbum\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 00:59+0000\n"
-"PO-Revision-Date: 2025-11-11 18:42+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.08.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -61,7 +62,7 @@ msgid ""
 "to or replace the descriptions.)"
 msgstr ""
 "(Katram attēlam ir atsevišķs apraksts. Ierakstiet tekstu, ko pievienot "
-"aprakstiem vai ar kuru aprakstus aizvietot.)"
+"aprakstiem vai ar kuru aprakstus aizstāt.)"
 
 #: AnnotationDialog/Dialog.cpp:135
 #, kde-format
@@ -90,8 +91,8 @@ msgid ""
 "The map widget allows you to view the location of images if GPS coordinates "
 "are found in the Exif information."
 msgstr ""
-"Kartes logdaļa ļauj apskatīt attēlu uzņemšanas vietas, ja tā „Exif“ "
-"informācija satur GPS koordinātas."
+"Kartes logrīks ļauj apskatīt attēlu uzņemšanas vietas, ja to „Exif“ "
+"informācijā ir GPS koordinātas."
 
 #: AnnotationDialog/Dialog.cpp:229
 #, kde-format
@@ -101,12 +102,12 @@ msgstr "Atjaunot šo vienumu"
 #: AnnotationDialog/Dialog.cpp:235 AnnotationDialog/Dialog.cpp:1357
 #, kde-format
 msgid "Clear Form"
-msgstr "Notīrīt veidni"
+msgstr "Notīrīt veidlapu"
 
 #: AnnotationDialog/Dialog.cpp:238 AnnotationDialog/Dialog.cpp:1360
 #, kde-format
 msgid "Options..."
-msgstr "Opcijas..."
+msgstr "Opcijas…"
 
 #: AnnotationDialog/Dialog.cpp:243
 #, kde-format
@@ -147,7 +148,7 @@ msgstr "Laiks: "
 #: AnnotationDialog/Dialog.cpp:353
 #, kde-format
 msgid "Use Fuzzy Date"
-msgstr "Izmanto aptuvenu datumu"
+msgstr "Izmantot aptuvenu datumu"
 
 #: AnnotationDialog/Dialog.cpp:355
 #, kde-format
@@ -160,9 +161,9 @@ msgid ""
 "the photo comes from an analog camera), then you should set <interface>Use "
 "Fuzzy Date</interface>.</para>"
 msgstr ""
-"<para>„KPhotoAlbum“ programmā attēliem var būt precīzs datums un laiks vai "
-"arī <emphasis>aptuvens</emphasis> datums, izmantojot noteiktu laika "
-"intervālu. Parasti ar digitālo kameru uzņemtiem attēliem ir precīzs datums.</"
+"<para>„KPhotoAlbum“ lietotnē attēliem var būt precīzs datums un laiks vai "
+"arī <emphasis>aptuvens</emphasis> datums — jebkurš brīdis noteiktā laika "
+"intervālā. Parasti ar digitālo kameru uzņemtiem attēliem ir precīzs datums.</"
 "para><para>Ja nezināt, kad tieši fotogrāfija ir uzņemta (piemēram, ja "
 "fotogrāfijas avots ir analoga kamera), ieslēdziet iespēju "
 "<interface>Izmantot aptuvenu datumu</interface>.</para>"
@@ -185,7 +186,7 @@ msgstr "Vērtējums:"
 #: AnnotationDialog/Dialog.cpp:401
 #, kde-format
 msgid "Rating search mode:"
-msgstr "Reitinga meklēšanas režīms:"
+msgstr "Vērtējuma meklēšanas režīms:"
 
 #: AnnotationDialog/Dialog.cpp:405
 #, kde-format
@@ -235,12 +236,12 @@ msgstr "Pievienot tekstu katram aprakstam"
 #: AnnotationDialog/Dialog.cpp:440
 #, kde-format
 msgid "Replace"
-msgstr "Aizvietot"
+msgstr "Aizstāt"
 
 #: AnnotationDialog/Dialog.cpp:441
 #, kde-format
 msgid "Replace each description with the new text"
-msgstr "Aizvietot katru aprakstu ar jauno tekstu"
+msgstr "Aizstāt katru aprakstu ar jauno tekstu"
 
 #: AnnotationDialog/Dialog.cpp:450
 #, kde-format
@@ -253,8 +254,8 @@ msgid ""
 msgstr ""
 "<para>Attēlu aprakstošs teksts.</para><para>Ja ir ieslēgts "
 "<emphasis>Izmantot „Exif“ aprakstu</emphasis>, kas atrodams "
-"<interface>Iestatījumi|Konfigurēt „KPhotoAlbum“...|Pamata</interface> "
-"sadaļā, apraksts, kas ir iegults „Exif“ informācijā tiek importēts šajā "
+"<interface>Iestatījumi|Konfigurēt „KPhotoAlbum“…|Vispārīgi</interface> "
+"sadaļā, apraksts, kas ir iegults „Exif“ informācijā, tiek importēts šajā "
 "laukā, ja tas ir pieejams.</para>"
 
 #: AnnotationDialog/Dialog.cpp:641
@@ -283,13 +284,12 @@ msgstr "Anotācijas"
 #: AnnotationDialog/Dialog.cpp:943
 #, kde-format
 msgid "Configure Window Layout..."
-msgstr "Konfigurēt logu izkārtojumu..."
+msgstr "Konfigurēt logu izkārtojumu…"
 
 #: AnnotationDialog/Dialog.cpp:944
-#, fuzzy, kde-format
-#| msgid "Save the current map settings"
+#, kde-format
 msgid "Save current layout"
-msgstr "Saglabāt pašreizējos kartes iestatījumus"
+msgstr "Saglabāt pašreizējo izkārtojumu"
 
 #: AnnotationDialog/Dialog.cpp:946
 #, kde-format
@@ -349,7 +349,7 @@ msgid ""
 "<p>Some changes are made to annotations. Do you really want to discard all "
 "recent changes for each affected file?</p>"
 msgstr ""
-"<p>Anotācijās ir izdarītas izmaiņas. Vai tiešām vēlaties izmest nesen "
+"<p>Anotācijās ir izdarītas izmaiņas. Vai tiešām vēlaties atmest nesen "
 "veiktās izmaiņas katrai izmainītajai datnei?</p>"
 
 #: AnnotationDialog/Dialog.cpp:1096
@@ -368,12 +368,12 @@ msgid ""
 "you can find extra tips on its usage by reading about <a href=\"help:/"
 "kphotoalbum/chp-typingIn.html\">typing in</a>.</p>"
 msgstr ""
-"<p>Jūs tikai atvērāt papildu meklēšanas logu. Lai uzzinātu, kā to vislabāk "
-"izmantot, iesakām izlasīt rokasgrāmatu par <a href=\"help:/kphotoalbum/sect-"
-"general-image-searches.html\">papildu meklēšanu</a>.</p><p>Tāpat šajā "
-"lodziņā varat ierakstīt informāciju par attēliem. Vairāk padomu par tā "
-"lietošanu varat uzzināt, lasot par <a href=\"help:/kphotoalbum/chp-typingIn."
-"html\">ierakstīšana</a>.</p>"
+"<p>Jūs tikko atvērāt papildu meklēšanas dialoglodziņu. Lai uzzinātu, kā to "
+"vislabāk izmantot, iesakām izlasīt rokasgrāmatu par <a href=\"help:/"
+"kphotoalbum/sect-general-image-searches.html\">papildu meklēšanu</a>.</"
+"p><p>Tāpat šajā dialoglodziņā varat ierakstīt informāciju par attēliem. "
+"Vairāk padomu par tā lietošanu varat uzzināt, lasot par <a href=\"help:/"
+"kphotoalbum/chp-typingIn.html\">ierakstīšanu</a>.</p>"
 
 #: AnnotationDialog/Dialog.cpp:1200
 #, kde-format
@@ -383,10 +383,10 @@ msgid ""
 "p><p>It is strongly recommended that you take 5 minutes to read the <a href="
 "\"help:/kphotoalbum/chp-typingIn.html\">documentation for this dialog</a></p>"
 msgstr ""
-"<p>Varat atvērt vienu no svarīgākajiem „KPhotoAlbum“ logiem, kas satur ātrai "
-"lietošanai optimizētu plašu funkcionalitāti.</p><p>Ieteicams pavadīt piecas "
-"minūtes, lai izlasītu <a href=\"help:/kphotoalbum/chp-typingIn.html\">šī "
-"lodziņa dokumentāciju.</a></p>"
+"<p>Jūs tikko atvērāt vienu no svarīgākajiem „KPhotoAlbum“ logiem. Tas satur "
+"ātrai lietošanai optimizētu plašu funkcionalitāti.</p><p>Ieteicams pavadīt "
+"piecas minūtes, lai izlasītu <a href=\"help:/kphotoalbum/chp-typingIn.html"
+"\">šī dialoglodziņa dokumentāciju.</a></p>"
 
 #: AnnotationDialog/Dialog.cpp:1319
 #, kde-format
@@ -416,7 +416,7 @@ msgstr "Anotēt iepriekšējo"
 #: AnnotationDialog/Dialog.cpp:1339
 #, kde-format
 msgid "OK dialog"
-msgstr "„Labi“ lodziņš"
+msgstr "„Labi“ dialoglodziņš"
 
 #: AnnotationDialog/Dialog.cpp:1343
 #, kde-format
@@ -448,8 +448,8 @@ msgid ""
 msgstr ""
 "<p><b>Nevar sasaistīt birku „%2“</b></p><p>Kategorijas „%1“, pie kuras "
 "pieder birka „%2“, nav pozicionējama.</p><p>Ja vēlaties izmantot šo birku, "
-"mainiet to iestatījumu lodziņā. Ja šai birkai vairs nav jābūt atpazīšanas "
-"datubāzē, to var dzēst iestatījumos.</p>"
+"mainiet to iestatījumu dialoglodziņā. Ja šai birkai vairs nav jābūt "
+"atpazīšanas datubāzē, to var dzēst iestatījumos.</p>"
 
 #: AnnotationDialog/ImagePreview.cpp:528
 #, kde-format
@@ -461,8 +461,8 @@ msgid ""
 msgstr ""
 "<p><b>Nevar sasaistīt birku „%2“</b></p><p>Kategorija „%1“, pie kuras pieder "
 "birka „%2“, nepastāv.</p><p>Ja vēlaties izmantot šo birku, pievienojiet šo "
-"kategoriju un atzīmēt to kā pozicionējamu. Ja šai birkai vairs nav jābūt "
-"atpazīšanas datubāzei, to varat dzēst iestatījumu lodziņā.</p>"
+"kategoriju un atzīmējiet to kā pozicionējamu. Ja šai birkai vairs nav jābūt "
+"atpazīšanas datubāzē, to varat dzēst iestatījumu dialoglodziņā.</p>"
 
 #: AnnotationDialog/ImagePreviewWidget.cpp:51
 #, kde-format
@@ -482,7 +482,7 @@ msgid ""
 "date, label, rating, and description are left unchanged.</para>"
 msgstr ""
 "<para>Iestatīt tās pašas birkas šim attēlam, kādas ir iepriekšējam. Attēla "
-"datums, etiķete, reitings un apraksta paliek bez izmaiņām.</para>"
+"datums, etiķete, vērtējums un apraksts paliek bez izmaiņām.</para>"
 
 #: AnnotationDialog/ImagePreviewWidget.cpp:110
 #, kde-format
@@ -503,15 +503,15 @@ msgid ""
 "category in <interface>Settings|Configure KPhotoAlbum...|Categories</"
 "interface>, you can associate specific image areas with tags."
 msgstr ""
-"Ieslēdzot <emphasis>pozicionālas birkas</emphasis> vismaz vienai kategorijai "
-"iestatījums, kas atrodami <interface>Iestatījumi|Konfigurēt „KPhotoAlbum“...|"
-"Kategorijas</interface>, varat sasaistīt noteiktas attēlu zonas ar birkām."
+"Ja vismaz vienai kategorijai ieslēgsiet <emphasis>pozicionējamas birkas</"
+"emphasis> (<interface>Iestatījumi|Konfigurēt „KPhotoAlbum“…|Kategorijas</"
+"interface>), varēsiet sasaistīt noteiktas attēla zonas ar birkām."
 
 #: AnnotationDialog/ImagePreviewWidget.cpp:325
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Areas on an image can only be shown in single-image annotation mode."
-msgstr "Zonas attēlam var redzēt tikai viegla attēla anotācijas režīmā."
+msgstr "Zonas attēlam var redzēt tikai viena attēla anotācijas režīmā."
 
 #: AnnotationDialog/ImagePreviewWidget.cpp:355
 #, kde-format
@@ -547,7 +547,7 @@ msgstr "Dzēst attēlu"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Enter a tag ..."
-msgstr "Ierakstiet birku..."
+msgstr "Ierakstiet birku…"
 
 #: AnnotationDialog/ListSelect.cpp:95 DB/search/ImageSearchInfo.cpp:342
 #, kde-format
@@ -578,7 +578,7 @@ msgid ""
 "selected for this purpose."
 msgstr ""
 "Ierakstītā birka ir birka, kas tiek automātiski pievienota attēliem bez "
-"birkām (sal. <interface>Iestatījumi|Konfigurēt „KPhotoAlbum“...|Kategorijas|"
+"birkām (sal. <interface>Iestatījumi|Konfigurēt „KPhotoAlbum“…|Kategorijas|"
 "Attēli bez birkām</interface>). Tā te nebūs redzama, kamēr tiek izmantota "
 "šādam mērķim."
 
@@ -600,7 +600,7 @@ msgstr "Dzēst"
 #: AnnotationDialog/ListSelect.cpp:368
 #, kde-format
 msgid "Rename..."
-msgstr "Pārdēvēt..."
+msgstr "Pārdēvēt…"
 
 #: AnnotationDialog/ListSelect.cpp:370
 #, kde-format
@@ -615,12 +615,12 @@ msgstr "Birku grupas"
 #: AnnotationDialog/ListSelect.cpp:395
 #, kde-format
 msgid "Add this tag to a new tag group..."
-msgstr "Pievienojiet šo birku jaunai birku grupai..."
+msgstr "Pievienot šo birku jaunai birku grupai…"
 
 #: AnnotationDialog/ListSelect.cpp:398
 #, kde-format
 msgid "Make this tag a tag group and add a tag..."
-msgstr "Padarīt šo birku par birku grupu un pievienot birku..."
+msgstr "Padarīt šo birku par birku grupu un pievienot birku…"
 
 #: AnnotationDialog/ListSelect.cpp:404
 #, kde-format
@@ -645,7 +645,7 @@ msgstr "Alfabētisks (plakans)"
 #: AnnotationDialog/ListSelect.cpp:415
 #, kde-format
 msgid "Alphabetical (Tree)"
-msgstr "alfabētisks (koks)"
+msgstr "Alfabētisks (koks)"
 
 #: AnnotationDialog/ListSelect.cpp:440
 #, kde-format
@@ -711,7 +711,7 @@ msgstr "Pievienot birku"
 #: AnnotationDialog/ListSelect.cpp:520
 #, kde-format
 msgid "Name for the tag to be added to this tag group:"
-msgstr "Šīs birkas nosaukums tiks pievienots šai birku grupai:"
+msgstr "Šai birku grupai pievienojamās birkas nosaukums:"
 
 #: AnnotationDialog/ListSelect.cpp:774
 #, kde-format
@@ -754,19 +754,19 @@ msgid ""
 "continue, the previous tag will be removed...</p>"
 msgstr ""
 "<p>„%1“ ir jau pievienota citai attēla zonai.</p><p>Ja turpināsit, "
-"iepriekšējā birka tiks noņemta...</p>"
+"iepriekšējā birka tiks noņemta…</p>"
 
 #: AnnotationDialog/ResizableFrame.cpp:360
 #, kde-format
 msgid "Replace existing area?"
-msgstr "Vai aizvietot pastāvošo zonu?"
+msgstr "Vai aizstāt pastāvošo zonu?"
 
 #: AnnotationDialog/ResizableFrame.cpp:461
 #, kde-format
 msgctxt ""
 "As in: remove tag %1 in category %2 [from this marked area of the image]"
 msgid "Remove tag %1 (%2)"
-msgstr "Vai noņemt birku „%1“ („%2“)"
+msgstr "Noņemt birku „%1“ („%2“)"
 
 #: AnnotationDialog/ResizableFrame.cpp:472
 #, kde-format
@@ -793,10 +793,9 @@ msgid "Extract Video Thumbnail"
 msgstr "Izvilkt video sīktēlu"
 
 #: BackgroundJobs/ReadVideoMetaDataJob.cpp:38
-#, fuzzy, kde-format
-#| msgid "Read Video Length"
+#, kde-format
 msgid "Read Video Metadata"
-msgstr "Lasīt video garumu"
+msgstr "Lasīt video metadatus"
 
 #: BackgroundJobs/SearchForVideosWithoutLengthInfo.cpp:46
 #, kde-format
@@ -829,7 +828,7 @@ msgstr "Nosaukums"
 #, kde-format
 msgctxt "@title:column Additional information on background job"
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: BackgroundTaskManager/JobModel.cpp:99
 #, kde-format
@@ -865,11 +864,12 @@ msgid ""
 "which is currently shown in the thumbnail viewer)</li></ul></p>"
 msgstr ""
 "<p>Aktīvie darbi: %1<br/>Ierindotie darbi: %2<hr/><br/>Krāsu kodi:"
-"<ul><li><b>mirgo zaļš</b>: aktīvi fona darbi</li><li><b>pelēks</b>: bez "
+"<ul><li><b>mirgojošs zaļš</b>: aktīvi fona darbi</li><li><b>pelēks</b>: bez "
 "aktīviem darbiem</li><li><b>nemirgojošs dzeltens</b>: darbu rinda ir "
 "pauzēta</li><li><b>mirgojošs dzeltens</b>: darbu rinda ir pauzēta fona "
-"darbiem, bet tiek izpildīts priekšplāna darbs (piemēram, notiek video datnes "
-"sīktēla veidošana, kas šobrīd tiek parādīts sīktēlu skatītājā)</li></ul></p>"
+"darbiem, bet tiek izpildīts priekšplāna darbs (piemēram, notiek sīktēla "
+"izvilkšana video datnei, kura šobrīd tiek rādīta sīktēlu skatītājā)</li></"
+"ul></p>"
 
 #: Browser/AbstractCategoryModel.cpp:42 Exif/SearchDialog.cpp:387
 #: lib/kpaexif/SearchInfo.cpp:191
@@ -905,7 +905,7 @@ msgstr[2] "%1 video"
 #: Browser/AbstractCategoryModel.cpp:166
 #, kde-format
 msgid "Images"
-msgstr "attēli"
+msgstr "Attēli"
 
 #: Browser/AbstractCategoryModel.cpp:168
 #, kde-format
@@ -926,7 +926,7 @@ msgstr "Beigu datums"
 #, kde-format
 msgctxt "As in 'all pictures'."
 msgid "All"
-msgstr "Viss"
+msgstr "Visi"
 
 #: Browser/GeoPositionPage.cpp:53 Browser/OverviewPage.cpp:146
 #, kde-format
@@ -963,7 +963,7 @@ msgstr "Meklēšana neatrada atbilstošus attēlus vai video."
 #: MainWindow/Window.cpp:1842
 #, kde-format
 msgid "Empty Search Result"
-msgstr "Iztukšot meklēšanas rezultātus"
+msgstr "Tukšs meklēšanas rezultāts"
 
 #: Browser/OverviewPage.cpp:278
 #, kde-format
@@ -974,7 +974,7 @@ msgstr "„Exif“ meklēšana"
 #, kde-format
 msgctxt "Breadcrumb denoting that we 'browsed' to a search result."
 msgid "search"
-msgstr "meklēt"
+msgstr "meklēšana"
 
 #: Browser/OverviewPage.cpp:339 MainWindow/Window.cpp:1791
 #, kde-format
@@ -985,11 +985,11 @@ msgid ""
 "b></li><li>Now choose the <b>Categories</b> icon</li><li>Now configure "
 "section <b>Untagged Images</b></li></ul></p>"
 msgstr ""
-"<p>Vēl nav konfigurēts, kuru birku izmantot, lai norādītu attēlus bez birkas."
-"</p><p>Lai to izdarīto, veiciet šādas darbības:<ul><li>Izvēļņu joslā "
+"<p>Vēl nav konfigurēts, kuru birku izmantot, lai norādītu attēlus bez birkām."
+"</p><p>Lai to izdarītu, veiciet šādas darbības:<ul><li>Izvēļņu joslā "
 "atlasiet <b>Iestatījumi</b></li><li>No turienes izvēlieties <b>Konfigurēt "
 "„KPhotoAlbum“</b></li><li>Tagad izvēlieties <b>Kategorijas</b> ikonu</"
-"li><li>Tagad konfigurējiet sadaļu <b>Attēli bez birkas</b></li></ul></p>"
+"li><li>Tagad konfigurējiet sadaļu <b>Attēli bez birkām</b></li></ul></p>"
 
 #: Browser/OverviewPage.cpp:345 MainWindow/Window.cpp:1798
 #, kde-format
@@ -1036,29 +1036,29 @@ msgid_plural ""
 "it really your intention to make \"%3\" a tag group and add %2 as members?</"
 "p>"
 msgstr[0] ""
-"<p>Tu ievilki vienu vai vairākus vienumus uz cita vienuma. Tas mērķa vienumu "
-"padarīs par vienumu grupu un definēs ievilkto vienumu kā šīs grupas daļu. "
-"Birku grupas var izmantot, lai atzīmētus tādus faktus kā „Berlīne Eiropā“. "
-"Šajā piemērā varat vilkt „Berlīne“ birku uz „Eiropas“ birkas. Veidojot "
-"birkas grupas, varat, piemēram, redzēt visus ASV attēlos, vienkāršo atlasot "
-"šo vienumu pārlūkā.</p><p>Vai tiešām tava vēlme bija „%3“ par birku grupu un "
-"tai kā locekli pievienot „%2“?</p>"
+"<p>Jūs tikko ievilkāt vienu vienumu uz cita vienuma. Tādējādi mērķa vienums "
+"kļūs par birku grupu, un ievilktais vienums tiks definēts kā šīs grupas "
+"loceklis. Birku grupas var izmantot, lai norādītu tādus faktus kā „Lasvegasa "
+"atrodas ASV“. Šajā piemērā jūs vilktu „Lasvegasa“ uz „ASV“. Kad birku grupas "
+"ir izveidotas, varat, piemēram, redzēt visus attēlus no ASV, vienkārši "
+"atlasot šo vienumu pārlūkā.</p><p>Vai tiešām vēlējāties padarīt „%3“ par "
+"birku grupu un pievienot tai „%2“ kā locekli?</p>"
 msgstr[1] ""
-"<p>Tu ievilki vienu vai vairākus vienumus uz cita vienuma. Tas mērķa vienumu "
-"padarīs par vienumu grupu un definēs ievilkto vienumu kā šīs grupas daļu. "
-"Birku grupas var izmantot, lai atzīmētus tādus faktus kā „Berlīne Eiropā“. "
-"Šajā piemērā varat vilkt „Berlīne“ birku uz „Eiropas“ birkas. Veidojot "
-"birkas grupas, varat, piemēram, redzēt visus ASV attēlos, vienkāršo atlasot "
-"šo vienumu pārlūkā.</p><p>Vai tiešām tava vēlme bija „%3“ par birku grupu un "
-"tai kā locekli pievienot „%2“?</p>"
+"<p>Jūs tikko ievilkāt vairākus vienumus uz cita vienuma. Tādējādi mērķa "
+"vienums kļūs par birku grupu, un ievilktie vienumi tiks definēti kā šīs "
+"grupas locekļi. Birku grupas var izmantot, lai norādītu tādus faktus kā "
+"„Lasvegasa un Ņujorka atrodas ASV“. Šajā piemērā jūs vilktu „Lasvegasa“ un "
+"„Ņujorka“ uz „ASV“. Kad birku grupas ir izveidotas, varat, piemēram, redzēt "
+"visus attēlus no ASV, vienkārši atlasot šo vienumu pārlūkā.</p><p>Vai tiešām "
+"vēlējāties padarīt „%3“ par birku grupu un pievienot tai %2 kā locekļus?</p>"
 msgstr[2] ""
-"<p>Tu ievilki vienu vai vairākus vienumus uz cita vienuma. Tas mērķa vienumu "
-"padarīs par vienumu grupu un definēs ievilkto vienumu kā šīs grupas daļu. "
-"Birku grupas var izmantot, lai atzīmētus tādus faktus kā „Berlīne Eiropā“. "
-"Šajā piemērā varat vilkt „Berlīne“ birku uz „Eiropas“ birkas. Veidojot "
-"birkas grupas, varat, piemēram, redzēt visus ASV attēlos, vienkāršo atlasot "
-"šo vienumu pārlūkā.</p><p>Vai tiešām tava vēlme bija „%3“ par birku grupu un "
-"tai kā locekli pievienot „%2“?</p>"
+"<p>Jūs tikko ievilkāt vairākus vienumus uz cita vienuma. Tādējādi mērķa "
+"vienums kļūs par birku grupu, un ievilktie vienumi tiks definēti kā šīs "
+"grupas locekļi. Birku grupas var izmantot, lai norādītu tādus faktus kā "
+"„Lasvegasa un Ņujorka atrodas ASV“. Šajā piemērā jūs vilktu „Lasvegasa“ un "
+"„Ņujorka“ uz „ASV“. Kad birku grupas ir izveidotas, varat, piemēram, redzēt "
+"visus attēlus no ASV, vienkārši atlasot šo vienumu pārlūkā.</p><p>Vai tiešām "
+"vēlējāties padarīt „%3“ par birku grupu un pievienot tai %2 kā locekļus?</p>"
 
 #: CategoryListView/CheckDropItem.cpp:157
 #, kde-format
@@ -1209,7 +1209,7 @@ msgstr "1 minūte"
 #: DateBar/ViewHandler.cpp:347
 #, kde-format
 msgid "10 Seconds"
-msgstr "10 sekunžu"
+msgstr "10 sekundes"
 
 #: DB/Category.cpp:326
 #, kde-format
@@ -1414,7 +1414,7 @@ msgid ""
 "back, information saved in the newer version will be lost</p>"
 msgstr ""
 "<p>XML datubāzes datne ir izveidota jaunākā „KPhotoAlbum“ versijā!</"
-"p><p>Iespējams, programmai izdosies datni nolasīt, tomēr, to atkal "
+"p><p>Iespējams, lietotnei izdosies datni nolasīt, tomēr, to atkal "
 "saglabājot, būs zudusi papildinformācija, kas atradās tās jaunākajā versijā</"
 "p>"
 
@@ -1434,7 +1434,7 @@ msgstr "Mape"
 #: DB/XML/FileReader.cpp:113 DB/XML/FileReader.cpp:125
 #, kde-format
 msgid "Tokens"
-msgstr "Žetoni"
+msgstr "Marķieri"
 
 #: DB/XML/FileReader.cpp:201
 #, kde-format
@@ -1444,7 +1444,7 @@ msgid ""
 "to quit.</p>"
 msgstr ""
 "<p>%1. rinda, %2. kolonna: dublējas kategorija „%3“</p><p>Izvēlieties, vai "
-"turpināt un ignorēt dublējošos kategoriju un mēģināt to automātiski labot, "
+"turpināt un ignorēt dublējošo kategoriju un mēģināt to automātiski labot, "
 "vai arī atcelt darbību un iziet.</p>"
 
 #: DB/XML/FileReader.cpp:207 DB/XML/FileReader.cpp:312
@@ -1467,15 +1467,15 @@ msgid ""
 msgstr ""
 "<p><b>Šī „KPhotoAlbum“ versija vairs netulko „standarta“ kategorijas.</b></"
 "p><p>Tas var nozīmēt, ka, ja izmantojat citu valodu, kas nav angļu valoda, "
-"dažas kategorijas tagad būs angļu valodā.</p><p>Varat tagad vai vēlā manuāli "
-"pārdēvēt kategorijas un datubāzi saglabāt.</p><p>Dažos gadījumos programma "
-"var izveidot divas tukšas papildu kategorijas — „Folder“ un „Media Type“ —, "
-"kuras varat izdzēst.</p>"
+"dažas kategorijas tagad būs angļu valodā.</p><p>Kategorijas varat jebkurā "
+"laikā manuāli pārdēvēt un pēc tam saglabāt datubāzi.</p><p>Dažos gadījumos "
+"lietotne var izveidot divas tukšas papildu kategorijas — „Folder“ un „Media "
+"Type“ —, kuras varat izdzēst.</p>"
 
 #: DB/XML/FileReader.cpp:275
 #, kde-format
 msgid "Changed standard category names"
-msgstr "Mainīt standarta kategoriju nosaukumus"
+msgstr "Mainīti standarta kategoriju nosaukumi"
 
 #: DB/XML/FileReader.cpp:307
 #, kde-format
@@ -1499,20 +1499,20 @@ msgid ""
 "their dates set, you can execute <b>Maintenance->Sort All by Date & Time</b> "
 "to sort them in the database. </p>"
 msgstr ""
-"<p>Jūsu attēli/videoceliņi nav sakārtoti, kas nozīmē, ka pārvietošanās pa "
-"datumu joslu nedarbosies optimāli.</p><p>Varat atvērt <b>Apkope</b> izvēlni, "
-"tajā atrast iestatījumu <b>Parādīt attēlus ar nepilnīgiem datumiem</b>, kas "
-"ļaus atrast attēlus, kuriem trūkst datuma informācijas.</p><p>Pēc tam varat "
+"<p>Jūsu attēli/video nav sakārtoti, tāpēc pārvietošanās pa datumu joslu "
+"nedarbosies optimāli.</p><p>Izvēlnē <b>Apkope</b> ir atrodama darbība "
+"<b>Parādīt attēlus un video ar nepilnīgiem datumiem</b>, ar kuru varat "
+"atrast attēlus, kuriem trūkst datuma informācijas.</p><p>Pēc tam varat "
 "atlasīt attēlus, kuriem, jūsuprāt, ir pareizs datums „Exif“ datos vai datnē, "
-"un izpildīt <b>Apkope->Nolasīt „Exif“ informāciju</b>, kas no jauna nolasīs "
-"informāciju.</p><p>Pēdīgi, kad visiem attēliem būs norādīti datumi, varat "
-"izpildīt <b> Apkope->Kārtot visu pēc datuma un laika</b>, kas sakārtos visus "
-"datubāzes vienumus. </p>"
+"un izpildīt <b>Apkope->Nolasīt „Exif“ informāciju</b>, lai informāciju "
+"nolasītu no jauna.</p><p>Visbeidzot, kad visiem attēliem būs iestatīti "
+"datumi, varat izpildīt <b>Apkope->Kārtot visu pēc datuma un laika</b>, lai "
+"tos sakārtotu datubāzē. </p>"
 
 #: DB/XML/FileReader.cpp:455
 #, kde-format
 msgid "Images/Videos Are Not Sorted"
-msgstr "Attēli/videoceliņi nav sakārtoti"
+msgstr "Attēli/video nav sakārtoti"
 
 #: DB/XML/FileReader.cpp:467
 #, kde-format
@@ -1524,7 +1524,7 @@ msgid ""
 "doing so will result in extra space around images in the thumbnail view - "
 "that is all - so there is no urgency in doing it.</p>"
 msgstr ""
-"<p>Ne visiem attēliem datubāzē ir informāciju par to izmēriem. Programmai ir "
+"<p>Ne visiem attēliem datubāzē ir informācija par to izmēriem. Lietotnei ir "
 "jāzina izmērs, lai tā labāk darbotos ar sīktēlu skatu. To varat izlabot, "
 "ejot uz <b>Apkope</b> izvēlni un izvēloties <b>Noņemt visus sīktēlus</b>, "
 "bet pēc tam izvēloties <tt>Izveidot sīktēlus</tt>.</p><p>Ja to nedarīsiet, "
@@ -1573,7 +1573,7 @@ msgid ""
 "</ul></p><p>All affected images have also been marked with a tag "
 "<em>KPhotoAlbum - manual repair needed</em>.</p>"
 msgstr ""
-"</ul></p><p>Visi skartie attēli tāpat ir atzīmēti ar birku<em>„KPhotoAlbum“ "
+"</ul></p><p>Visi skartie attēli tāpat ir atzīmēti ar birku <em>„KPhotoAlbum“ "
 "— nepieciešama manuāla labošana</em>.</p>"
 
 #: DB/XML/FileReader.cpp:510
@@ -1594,20 +1594,20 @@ msgid ""
 "you already have KDEDIRS set, simply append the string as if you where "
 "setting the <b>PATH</b> environment variable</p>"
 msgstr ""
-"<p>„KPhotoAlbum“ neizdevās ielādēt noklusējuma instalāciju, kas norāda ir "
-"kļūdu programmas instalācijā.</p><p>Ja „KPhotoAlbum“ instalējāt pats, "
-"atcerieties iestatīt vides mainīgo <b>KDEDIRS</b>, lai tas norādītu uz "
-"instalācijas augstākā līmeņa mapi.</p><p>Ja, piemēram, palaidāt „cmake“ ar "
-"<b>-DCMAKE_INSTALL_PREFIX=/usr/local/kde</b>, izmantojiet šādu vides mainīto "
-"(piemērs darbojas ar „Bash“ un saderīgām čaulām):</p><p><b>export KDEDIRS=/"
-"usr/local/kde</b></p><p>Tādā gadījumā, ja KDEDIRS ir jau iestatīts, "
-"vienkārši pievienojiet šo tekstu it kā jūs iestatītu <b>PATH</b> vides "
-"mainīgo</p>"
+"<p>„KPhotoAlbum“ neizdevās ielādēt noklusējuma iestatījumus, kas norāda uz "
+"kļūdu instalācijā.</p><p>Ja „KPhotoAlbum“ instalējāt pats, atcerieties "
+"iestatīt vides mainīgo <b>KDEDIRS</b>, lai tas norādītu uz instalācijas "
+"augstākā līmeņa mapi.</p><p>Ja, piemēram, palaidāt „cmake“ ar <b>-"
+"DCMAKE_INSTALL_PREFIX=/usr/local/kde</b>, izmantojiet šādu vides mainīgā "
+"iestatījumu (piemērs darbojas ar „Bash“ un saderīgām čaulām):</"
+"p><p><b>export KDEDIRS=/usr/local/kde</b></p><p>Ja KDEDIRS jau ir iestatīts, "
+"vienkārši pievienojiet šo virkni tāpat kā, iestatot vides mainīgo <b>PATH</"
+"b></p>"
 
 #: DB/XML/FileReader.cpp:541
 #, kde-format
 msgid "No default setup file found"
-msgstr "Nav atrasta noklusējuma instalācijas datne"
+msgstr "Nav atrasta noklusējuma iestatījumu datne"
 
 #: DB/XML/FileReader.cpp:547 Settings/BirthdayPage.cpp:135
 #, kde-format
@@ -1651,7 +1651,7 @@ msgstr "%1. rinda, %2. kolonna datnē „%3“: %4"
 #: DB/XML/FileReader.cpp:576
 #, kde-format
 msgid "Failed to recover the backup: %1"
-msgstr "Neizdevās atjaunot dublējumkopiju: %1"
+msgstr "Neizdevās atjaunot dublējumu: %1"
 
 #: DB/XML/FileReader.cpp:587
 #, kde-format
@@ -1670,13 +1670,13 @@ msgid ""
 "<p>Could not save the image database to XML.</p>File %1 could not be opened "
 "because of the following error: %2"
 msgstr ""
-"<p>Neizdevās saglabāt attēlu datubāzi uz XML.</p>Datni „%1“ nevarēja atvērt "
-"šādas kļūdas dēļ: %2"
+"<p>Neizdevās saglabāt attēlu datubāzi XML formātā.</p>Datni „%1“ nevarēja "
+"atvērt šādas kļūdas dēļ: %2"
 
 #: DB/XML/FileWriter.cpp:82 DB/XML/FileWriter.cpp:118 DB/XML/FileWriter.cpp:127
 #, kde-format
 msgid "Error while saving..."
-msgstr "Kļūda saglabājot..."
+msgstr "Kļūda, saglabājot…"
 
 #: DB/XML/FileWriter.cpp:115
 #, kde-format
@@ -1685,7 +1685,7 @@ msgid ""
 "replace the file %1 with file %2 manually!</p>"
 msgstr ""
 "<p>Neizdevās noņemt veco attēlu datubāzes versiju.</p><p>Mēģiniet vēlreiz "
-"vai manuāli aizvietojiet datni „%1“ ar datni „%2“!</p>"
+"vai manuāli aizstājiet datni „%1“ ar datni „%2“!</p>"
 
 #: DB/XML/FileWriter.cpp:124
 #, kde-format
@@ -1693,7 +1693,7 @@ msgid ""
 "<p>Failed to move temporary XML file to permanent location.</p><p>Please try "
 "again or rename file %1 to %2 manually!</p>"
 msgstr ""
-"<p>Neizdevās pārvietot pagaidu XML datni un pastāvīgo vietu.</p><p>Mēģiniet "
+"<p>Neizdevās pārvietot pagaidu XML datni uz pastāvīgo vietu.</p><p>Mēģiniet "
 "vēlreiz vai manuāli pārdēvējiet datni „%1“ par „%2“!</p>"
 
 #: DB/XML/NumberedBackup.cpp:43
@@ -1704,7 +1704,7 @@ msgstr "Kļūda, veidojot ZIP datni „%1“"
 #: DB/XML/NumberedBackup.cpp:43 DB/XML/NumberedBackup.cpp:48
 #, kde-format
 msgid "Error Making Numbered Backup"
-msgstr "Kļūda, veidojot numurētu dublējumkopiju"
+msgstr "Kļūda, veidojot numurētu dublējumu"
 
 #: DB/XML/NumberedBackup.cpp:48
 #, kde-format
@@ -1742,7 +1742,7 @@ msgid ""
 "<p>An error was encountered on line %1, column %2:<nl/><message>%3</"
 "message></p>"
 msgstr ""
-"<p>%1. rindā un %2. kolonnā programma saskārās ar kļūdu:<nl/><message>%3</"
+"<p>%1. rindā un %2. kolonnā lietotne saskārās ar kļūdu:<nl/><message>%3</"
 "message></p>"
 
 #: DB/XML/XmlReader.cpp:90
@@ -1771,7 +1771,7 @@ msgstr "„Exif“ informācija un datnes metadati"
 msgctxt ""
 "@label:textbox The search box allows the user to filter by exif label names"
 msgid "Filter labels ..."
-msgstr "Filtrēt etiķetes..."
+msgstr "Filtrēt etiķetes…"
 
 #: Exif/InfoDialog.cpp:79
 #, kde-format
@@ -1913,12 +1913,13 @@ msgid ""
 "have previously entered manually using the image configuration dialog.</p>"
 msgstr ""
 "<p>Uzmanieties — „Exif“ datu izmantošana var <b>pārrakstīt</b> datus, kurus "
-"iepriekš manuāli ievadījāt, izmantojot attēla konfigurācijas lodziņu.</p>"
+"iepriekš manuāli ievadījāt, izmantojot attēla konfigurācijas dialoglodziņu.</"
+"p>"
 
 #: Exif/ReReadDialog.cpp:127
 #, kde-format
 msgid "Override image dates"
-msgstr "Pārrakstīt attēla datumus"
+msgstr "Pārdefinēt attēlu datumus"
 
 #: Exif/SearchDialog.cpp:31
 #, kde-format
@@ -1961,7 +1962,7 @@ msgstr "Kamera"
 #: Exif/SearchDialog.cpp:103
 #, kde-format
 msgid "Lens"
-msgstr "Lēca"
+msgstr "Objektīvs"
 
 #: Exif/SearchDialog.cpp:108 Settings/GeneralPage.cpp:116
 #, kde-format
@@ -1992,7 +1993,7 @@ msgstr "Ekspozīcijas laiks"
 #: Exif/SearchDialog.cpp:245
 #, kde-format
 msgid "Exposure Program"
-msgstr "Ekspozīcijas režīms"
+msgstr "Ekspozīcijas programma"
 
 #: Exif/SearchDialog.cpp:262 ImportExport/MD5CheckPage.cpp:67
 #, kde-format
@@ -2027,7 +2028,7 @@ msgstr "Datubāzē kameras nav atrastas"
 #: Exif/SearchDialog.cpp:383
 #, kde-format
 msgid "No lenses found in the database"
-msgstr "Datubāzē lēcas nav atrastas"
+msgstr "Datubāzē nav atrasts neviens objektīvs"
 
 #: Exif/SearchDialog.cpp:398
 #, kde-format
@@ -2035,9 +2036,9 @@ msgid ""
 "Not all images in the database have lens information. <note>Recreate the "
 "Exif search database to ensure lens data for all images.</note>"
 msgstr ""
-"Ne visiem datubāzē esošajiem attēliem ir informācija par lēcu. <note>Lai "
-"nodrošinātu lēcu datus visiem attēliem, no jauna izveidojiet „Exif“ "
-"meklēšanas datubāzi.</note>"
+"Ne visiem datubāzē esošajiem attēliem ir informācija par objektīvu. "
+"<note>Lai nodrošinātu objektīva datus visiem attēliem, no jauna izveidojiet "
+"„Exif“ meklēšanas datubāzi.</note>"
 
 #: HTMLGenerator/Generator.cpp:53
 #, kde-format
@@ -2146,7 +2147,7 @@ msgstr "Lapā ievietot pašus video"
 #, kde-format
 msgctxt "Tag as in HTML-tag, not as in image tag"
 msgid "Use HTML5 video tag"
-msgstr "Izmantot HTML5 video birku"
+msgstr "Izmantot HTML5 „video“ elementu"
 
 #: HTMLGenerator/HTMLDialog.cpp:128
 #, kde-format
@@ -2155,7 +2156,7 @@ msgid ""
 "avconv and ffmpeg2theora are required for video file generation.</p>"
 msgstr ""
 "<p>Šī atlase ģenerēs video datnes, kas ir piemērotas attēlošanai internetā. "
-"To ģenerēšanai ir nepieciešams „avconv“ un „ffmpeg2theora“.</p>"
+"To ģenerēšanai ir nepieciešami „avconv“ un „ffmpeg2theora“.</p>"
 
 #: HTMLGenerator/HTMLDialog.cpp:130
 #, kde-format
@@ -2234,8 +2235,8 @@ msgid ""
 "URL.</p><p>This only affects the generated <filename>.kim</filename> file.</"
 "p>"
 msgstr ""
-"<p>Pārvietojot galeriju uz attālu vietu, norādiet šo kā mērķa URL.</p><p>Tas "
-"ietekmē tikai ģenerēto <filename>.kim</filename> datni.</p>"
+"<p>Pārvietojot galeriju uz attālu vietu, norādiet šo kā galamērķa URL.</"
+"p><p>Tas ietekmē tikai ģenerēto <filename>.kim</filename> datni.</p>"
 
 #: HTMLGenerator/HTMLDialog.cpp:341
 #, kde-format
@@ -2250,7 +2251,7 @@ msgstr "Jānorāda vismaz viena izšķirtspēja."
 #: HTMLGenerator/HTMLDialog.cpp:384
 #, kde-format
 msgid "Select base folder..."
-msgstr "Atlasiet pamata mapi..."
+msgstr "Atlasiet pamata mapi…"
 
 #: HTMLGenerator/HTMLDialog.cpp:397
 #, kde-format
@@ -2304,7 +2305,7 @@ msgid ""
 "new folder.</p><p>Should %2 be deleted first?</p>"
 msgstr ""
 "<p>Izvades mape „%1“ jau pastāv. Parasti tas nozīmē, ka ir jānorāda jauna "
-"mape.</p><p>Vai vispirms dzēst „%2“?p>"
+"mape.</p><p>Vai vispirms dzēst „%2“?</p>"
 
 #: HTMLGenerator/HTMLDialog.cpp:441
 #, kde-format
@@ -2402,12 +2403,12 @@ msgid ""
 "(You might need to wait till the video extraction led in your status bar has "
 "stopped blinking, to see all affected videos.)"
 msgstr ""
-"Neizdodas izvilkt video sīktēlus no dažām mapēm. Vai nu mape ir kādā veidā "
-"bojāta, vai arī video ir ārkārtīgi īss. Jūsu ērtībai, šiem video ir "
-"iestatīts marķieris „%1“.\n"
+"Neizdodas izvilkt video sīktēlus no dažām datnēm. Vai nu datne ir kādā veidā "
+"bojāta, vai arī video ir ārkārtīgi īss. Jūsu ērtībai šiem video ir iestatīts "
+"marķieris „%1“.\n"
 "\n"
-"(Iespējams, lai redzētu visus šādus video, jums būs jāpagaida līdz statusa "
-"joslā beidz mirgot video izvilkšanas indikators.)"
+"(Iespējams, lai redzētu visus šādus video, jums būs jāpagaida, līdz statusa "
+"joslā beigs mirgot video izvilkšanas indikators.)"
 
 #: ImageManager/ThumbnailBuilder.cpp:103
 #, kde-format
@@ -2435,20 +2436,18 @@ msgid "KPhotoAlbum import files"
 msgstr "„KPhotoAlbum“ importa datnes"
 
 #: ImportExport/Export.cpp:106
-#, fuzzy, kde-format
-#| msgid "Read Exif Info from Files..."
+#, kde-format
 msgctxt "@title:window"
 msgid "Export Metadata / Copy Files"
-msgstr "Nolasīt „Exif“ informāciju no datnēm..."
+msgstr "Eksportēt metadatus / kopēt datnes"
 
 #: ImportExport/Export.cpp:119
-#, fuzzy, kde-format
-#| msgid "How to Use the Export File"
+#, kde-format
 msgid "How do you want to export one file?"
 msgid_plural "How do you want to export %1 files?"
-msgstr[0] "Kā izmantot eksportēšanas datni"
-msgstr[1] "Kā izmantot eksportēšanas datni"
-msgstr[2] "Kā izmantot eksportēšanas datni"
+msgstr[0] "Kā vēlaties eksportēt %1 datni?"
+msgstr[1] "Kā vēlaties eksportēt %1 datnes?"
+msgstr[2] "Kā vēlaties eksportēt %1 datņu?"
 
 #: ImportExport/Export.cpp:123
 #, kde-format
@@ -2478,12 +2477,12 @@ msgstr "Simboliskā saite pie „.kim“ datnes"
 #: ImportExport/Export.cpp:149
 #, kde-format
 msgid "The exported files are too large to fit in the .kim file."
-msgstr ""
+msgstr "Eksportējamās datnes ir pārāk lielas, lai ietilptu „.kim“ datnē."
 
 #: ImportExport/Export.cpp:156
 #, kde-format
 msgid "Compress export file"
-msgstr "Saspiesta eksportēšanas datne"
+msgstr "Saspiest eksportēšanas datni"
 
 #: ImportExport/Export.cpp:160
 #, kde-format
@@ -2504,9 +2503,9 @@ msgid ""
 "stored in jpg, png or gif; but do check this if your images are stored in "
 "tiff.</p>"
 msgstr ""
-"<p>Šo varat atlasīt, ja attēlus glabājat formātā, kas nesniedz saspiešanu, "
-"pretējā gadījumā tas tikai paildzinās eksportēšanas un importēšanas darbību."
-"</p><p>Citiem vārdiem sakot — neatzīmējiet šo, ja attēlus gabājat „jpg“, "
+"<p>Šo varat atzīmēt, ja attēlus glabājat nesaspiestā datņu formātā; pretējā "
+"gadījumā tas tikai lieki paildzinās eksportēšanas un importēšanas darbību.</"
+"p><p>Citiem vārdiem sakot — neatzīmējiet šo, ja attēlus glabājat „jpg“, "
 "„png“ vai „gif“, bet atzīmējiet, ja attēlus glabājat „tiff“ formātā.</p>"
 
 #: ImportExport/Export.cpp:186
@@ -2546,10 +2545,10 @@ msgstr ""
 "pašus attēlus.</p><p>Attēlus var novietot tajā pašā mapē, kurā atrodas „."
 "kim“ datne, vai nokopēt „.kim“ datnē. Kopēšana „.kim“ datnē labi strādā "
 "saņēmējam, kas vēlas visas vai lielāko daļu no attēliem, tos sūtot kopā, "
-"piemēram, uz e-pastu. Tomēr, saglabājot attēlu tīmeklī, daudzi cilvēki tos "
+"piemēram, uz e-pastu. Tomēr, ievietojot attēlus tīmeklī, daudzi cilvēki tos "
 "var apskatīt, bet visdrīzāk tos lejupielādēs tikai maza daļa no viņiem. Šādā "
-"gadījumā labāka izvēla ir atdalīt „.kim“ datni, to novietojot blakus "
-"attēlam, lai lietotājs var piekļūst uzreiz tikai attiecīgajam attēlam.</p>"
+"gadījumā labāk ir atdalīt attēlus no „.kim“ datnes, novietojot tos blakus, "
+"lai lietotājs varētu piekļūt tikai tiem attēliem, kurus vēlas.</p>"
 
 #: ImportExport/Export.cpp:275
 #, kde-format
@@ -2564,7 +2563,7 @@ msgstr "&Atcelt"
 #: ImportExport/Export.cpp:308
 #, kde-format
 msgid "Creating index file"
-msgstr "Veido indeks datni"
+msgstr "Veido indeksa datni"
 
 #: ImportExport/Export.cpp:320
 #, kde-format
@@ -2596,14 +2595,14 @@ msgid ""
 msgstr ""
 "<p>Citi „KPhotoAlbum“ lietotāji tagad var ielādēt importēšanas datni savā "
 "datubāzē, datnes izvēlnē spiežot uz <b>importēt</b>.</p><p>Ja viņi šo datni "
-"atrod uz pareizi konfigurēta tīmekļa servera, viņiem pietiek uz datnes "
-"noklikšķinot „Konqueror“ programmā. Lai ieslēgtu šo funkciju, tīmekļa "
+"atrod uz pareizi konfigurēta tīmekļa servera, viņiem pietiek uz tās "
+"noklikšķināt „Konqueror“ lietotnē. Lai ieslēgtu šo funkciju, tīmekļa "
 "serveris ir jākonfigurē „KPhotoAlbum“ izmantošanai. To varat izdarīt, "
 "servera <b>/etc/httpd/mime.types</b> datnē (vai analogā) pievienojot rindiņu:"
 "<pre>application/vnd.kde.kphotoalbum-import kim</pre>Tas liks tīmekļa "
-"serverim, uzklikšķinot uz saites, norādīt „Konqueror“ programmai, ka tā ir "
-"„KPhotoAlbum“ datne. Pretējā gadījumā tīmekļa serveris „Konqueror“ "
-"programmai norādīs, ka tā ir neformatēta teksta datne.</p>"
+"serverim, noklikšķinot uz saites, norādīt „Konqueror“ lietotnei, ka tā ir "
+"„KPhotoAlbum“ datne. Pretējā gadījumā tīmekļa serveris „Konqueror“ lietotnei "
+"norādīs, ka tā ir neformatēta teksta datne.</p>"
 
 #: ImportExport/Export.cpp:448
 #, kde-format
@@ -2611,10 +2610,9 @@ msgid "How to Use the Export File"
 msgstr "Kā izmantot eksportēšanas datni"
 
 #: ImportExport/Import.cpp:30
-#, fuzzy, kde-format
-#| msgid "Import file."
+#, kde-format
 msgid "Import Files"
-msgstr "Importēt datni."
+msgstr "Importēt datnes"
 
 #: ImportExport/Import.cpp:62
 #, kde-format
@@ -2653,18 +2651,18 @@ msgid ""
 "not found in your database, or which tokens was only a partial match.</li></"
 "ol>"
 msgstr ""
-"<h1><font size=\"+2\">Laipni lūgti „KPhotoAlbum“ importēšanā</font></h1>Šis "
+"<h1><font size=\"+2\">Laipni lūdzam „KPhotoAlbum“ importēšanā</font></h1>Šis "
 "vednis ļaus pa soļiem veikt importēšanu. Veicamās darbības ir: "
 "<ol><li>Vispirms atlasiet, kurus attēlus vēlaties importēt no eksportēšanas "
 "datnes. Varat to izdarīt, klikšķinot uz izvēles rūtiņas pie attēla.</"
 "li><li>Pēc tam norādiet „KPhotoAlbum“, kurā mapē attēlus ievietot. Šai "
 "mapei, protams, jāatrodas pamata mapē, ko „KPhotoAlbum“ izmanto attēliem. "
-"„KPhotoAlbum“ parūpēsies par nosaukumu sadursmēm</li><li>Nākamais solis ir "
-"norādīt importējamās kategorijas (Cilvēki, Vietas, ... ) un norādīt "
+"„KPhotoAlbum“ parūpēsies, lai nerastos nosaukumu sadursmes</li><li>Nākamais "
+"solis ir norādīt importējamās kategorijas (Cilvēki, Vietas, … ) un norādīt "
 "„KPhotoAlbum“, kā kategorijas no datnes atbilst jūsu kategorijām. "
-"Iedomājieties, ka ielādējat datni, kurā kategorija saucas <b>Blomst<b/> (kas "
-"ir dāņu valodas vārds 'puķei'), bet vēlaties, lai tas atbilstu jūsu albuma "
-"kategorijai, kas saucas <b>Blume</b> (kas ir vācu valodas vārds 'puķei'), jo "
+"Iedomājieties, ka ielādējat datni, kurā kategorija saucas <b>Blomst</b> (kas "
+"ir dāņu valodas vārds „puķe“), bet vēlaties, lai tas atbilstu jūsu albuma "
+"kategorijai, kas saucas <b>Blume</b> (kas ir vācu valodas vārds „puķe“), jo "
 "šajā piemērā jūs būtu vācietis.</li><li>Pēdējais solis ir atrast atbilstošos "
 "kategoriju marķierus. Savā attēlu datubāzē es sevi varbūt saucu par "
 "<b>Jesper</b>, bet citā datubāzē varbūt mani kāds ir nosaucis pilnā vārdā "
@@ -2696,12 +2694,12 @@ msgstr "Atlasiet, kurus attēlus importēt"
 #: ImportExport/ImportDialog.cpp:221
 #, kde-format
 msgid "Destination of images: "
-msgstr "Attēlu atrašanās vieta: "
+msgstr "Attēlu galamērķis: "
 
 #: ImportExport/ImportDialog.cpp:234
 #, kde-format
 msgid "Destination of Images"
-msgstr "Attēlu atrašanās vieta"
+msgstr "Attēlu galamērķis"
 
 #: ImportExport/ImportDialog.cpp:242
 #, kde-format
@@ -2750,23 +2748,21 @@ msgstr "Kā atrisināt sadursmes"
 #, kde-format
 msgctxt "@title:window"
 msgid "Copying Images"
-msgstr "Kopēt attēlus"
+msgstr "Kopē attēlus"
 
 #: ImportExport/ImportHandler.cpp:158
-#, fuzzy, kde-format
-#| msgid "Copying image files"
+#, kde-format
 msgctxt "@title:window"
 msgid "Copying Files"
-msgstr "Kopē attēlu datnes"
+msgstr "Kopē datnes"
 
 #: ImportExport/ImportHandler.cpp:178
 #, kde-format
 msgid "Error when writing image %1"
-msgstr "Kļūda,rakstot attēlu „%1“"
+msgstr "Kļūda, rakstot attēlu „%1“"
 
 #: ImportExport/ImportHandler.cpp:197
-#, fuzzy, kde-format
-#| msgid "Updating Database"
+#, kde-format
 msgctxt "@title:window"
 msgid "Updating Database"
 msgstr "Atjaunina datubāzi"
@@ -2780,7 +2776,7 @@ msgstr "Neizdodas kopēt no šīm vietām:"
 #, kde-format
 msgctxt "@title"
 msgid "Copy failed"
-msgstr "Kopēšanas neizdevās"
+msgstr "Kopēšana neizdevās"
 
 #: ImportExport/ImportHandler.cpp:252
 #, kde-format
@@ -2789,10 +2785,9 @@ msgid "Continue without Asking"
 msgstr "Turpināt nevaicājot"
 
 #: ImportExport/ImportMatcher.cpp:38
-#, fuzzy, kde-format
-#| msgid "Key in file"
+#, kde-format
 msgid "Key in import file"
-msgstr "Atslēga datnē"
+msgstr "Atslēga importēšanas datnē"
 
 #: ImportExport/ImportMatcher.cpp:45
 #, kde-format
@@ -2802,13 +2797,12 @@ msgstr "Atslēga datubāzē"
 #: ImportExport/ImportMatcher.cpp:105
 #, kde-format
 msgid "The import key partially matches this key in your database"
-msgstr ""
+msgstr "Importēšanas atslēga daļēji atbilst šai atslēgai jūsu datubāzē"
 
 #: ImportExport/ImportMatcher.cpp:123
-#, fuzzy, kde-format
-#| msgid "Key in your database"
+#, kde-format
 msgid "This key is not currently in your database"
-msgstr "Atslēga datubāzē"
+msgstr "Šīs atslēgas pašlaik nav jūsu datubāzē"
 
 #: ImportExport/KimFileReader.cpp:27
 #, kde-format
@@ -2839,13 +2833,13 @@ msgid ""
 "Thumbnail item in export file was not a folder, this indicates that the file "
 "is broken."
 msgstr ""
-"Sīktēlu vienu eksportēšanas datnē nebija mape, kas norāda, ka datne ir "
+"Sīktēlu vienums eksportēšanas datnē nebija mape, kas norāda, ka datne ir "
 "bojāta."
 
 #: ImportExport/KimFileReader.cpp:79
 #, kde-format
 msgid "No thumbnail existed in export file for %1"
-msgstr "Eksportēšanas datnē nav atrasts sīktēlus priekš „%1“"
+msgstr "Eksportēšanas datnē nebija sīktēla vienumam „%1“"
 
 #: ImportExport/KimFileReader.cpp:94
 #, kde-format
@@ -2868,7 +2862,7 @@ msgstr ""
 #: ImportExport/KimFileReader.cpp:107
 #, kde-format
 msgid "No image existed in export file for %1"
-msgstr "Neviens attēls nepastāv eksportēšanas datnē priekš „%1“"
+msgstr "Eksportēšanas datnē nebija attēla vienumam „%1“"
 
 #: ImportExport/MD5CheckPage.cpp:40
 #, kde-format
@@ -2879,13 +2873,13 @@ msgid_plural ""
 "%1 images from the import file, have the same MD5 sum as images in the "
 "Database, how should that be resolved?"
 msgstr[0] ""
-"%1 attēlam importēšanas datnē ir vienāda MD5 kontrolsumma ar attēliem "
+"%1 attēlam importēšanas datnē ir tāda pati MD5 kontrolsumma kā attēlam "
 "datubāzē. Kā rīkoties?"
 msgstr[1] ""
-"%1 attēliem importēšanas datnē ir vienāda MD5 kontrolsumma ar attēliem "
+"%1 attēliem importēšanas datnē ir tādas pašas MD5 kontrolsummas kā attēliem "
 "datubāzē. Kā rīkoties?"
 msgstr[2] ""
-"%1 attēliem importēšanas datnē ir vienāda MD5 kontrolsumma ar attēliem "
+"%1 attēliem importēšanas datnē ir tādas pašas MD5 kontrolsummas kā attēliem "
 "datubāzē. Kā rīkoties?"
 
 #: ImportExport/MD5CheckPage.cpp:55
@@ -2975,7 +2969,7 @@ msgstr "Jesper K. Pedersen"
 #: kpa-thumbnailtool/main.cpp:59 main.cpp:101
 #, kde-format
 msgid "Former Maintainer, Project Creator"
-msgstr "Agrākais izstrādātājs, projekta izveidotājs"
+msgstr "Agrākais uzturētājs, projekta izveidotājs"
 
 #: kpa-thumbnailtool/main.cpp:61 main.cpp:103
 #, kde-format
@@ -3011,7 +3005,7 @@ msgstr "Henner Zeller"
 #, kde-format
 msgctxt "@info:shell"
 msgid "The folder containing the .thumbnail folder."
-msgstr "Mape, kas satur „.thumbnail“ mapi."
+msgstr "Direktorija, kas satur „.thumbnail“ direktoriju."
 
 #: kpa-thumbnailtool/main.cpp:71
 #, kde-format
@@ -3030,7 +3024,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:shell"
 msgid "Check thumbnail cache for consistency of thumbnail dimensions."
-msgstr "Pārbaudiet sīktēlu kešatmiņu saistībā ar sīktēlu izmēru konsekvenci."
+msgstr "Pārbaudīt sīktēlu kešatmiņu saistībā ar sīktēlu izmēru konsekvenci."
 
 #: kpa-thumbnailtool/main.cpp:77
 #, kde-format
@@ -3039,15 +3033,14 @@ msgid ""
 "Fix inconsistent thumbnails by removing them from the cache (requires --"
 "check-thumbnail-dimensions)."
 msgstr ""
-"Salabot nekonsekventus sīktēlus, izņemot tos no kešatmiņas (nepieciešamas „--"
+"Salabot nekonsekventus sīktēlus, noņemot tos no kešatmiņas (nepieciešams „--"
 "check-thumbnail-dimensions“)."
 
 #: kpa-thumbnailtool/main.cpp:79
 #, kde-format
 msgctxt "@info:shell"
 msgid "Remove unreferenced thumbnails from the thumbnail data files."
-msgstr ""
-"No sīktēlu aprakstošajām datnēm noņemt atsauces uz neesošiem sīktēliem."
+msgstr "Noņemt no sīktēlu datu datnēm sīktēlus, uz kuriem nav atsauču."
 
 #: kpa-thumbnailtool/main.cpp:81
 #, kde-format
@@ -3065,13 +3058,13 @@ msgstr "Trūkst parametra!\n"
 #, kde-format
 msgctxt "@info:shell"
 msgid "%1 is not a folder!\n"
-msgstr "„%1“ nav datne!\n"
+msgstr "„%1“ nav direktorija!\n"
 
 #: kpa-thumbnailtool/main.cpp:116
 #, kde-format
 msgctxt "@info:shell"
 msgid "Thumbnail cache folder: %1\n"
-msgstr "Sīktēlu kešatmiņas datne: %1\n"
+msgstr "Sīktēlu kešatmiņas direktorija: %1\n"
 
 #: kpa-thumbnailtool/main.cpp:117
 #, kde-format
@@ -3083,13 +3076,13 @@ msgstr "Sīktēlu indeksa datnes versija: %1\n"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Maximum supported thumbnailindex file version: %1\n"
-msgstr "Maksimāla atbalstītā „thumbnailindex“ datnes versija: %1\n"
+msgstr "Maksimālā atbalstītā „thumbnailindex“ datnes versija: %1\n"
 
 #: kpa-thumbnailtool/main.cpp:119
 #, kde-format
 msgctxt "@info:shell"
 msgid "Thumbnail storage dimensions: %1 pixels\n"
-msgstr "Sīkdatņu glabāšanas izmērs: %1 pikseļi\n"
+msgstr "Sīktēlu glabāšanas izmērs: %1 pikseļi\n"
 
 #: kpa-thumbnailtool/main.cpp:121
 #, kde-format
@@ -3098,14 +3091,14 @@ msgid ""
 "Note: Thumbnail storage dimensions are defined in the configuration file "
 "prior to v5.\n"
 msgstr ""
-"Piezīme: pirms 5. versijas sīkdatņu glabāšanas izmēri ir definēti "
+"Piezīme: pirms 5. versijas sīktēlu glabāšanas izmēri ir definēti "
 "konfigurācijas datnē.\n"
 
 #: kpa-thumbnailtool/main.cpp:123
 #, kde-format
 msgctxt "@info:shell"
 msgid "Number of thumbnails: %1\n"
-msgstr "Sīkdatņu skaits: %1\n"
+msgstr "Sīktēlu skaits: %1\n"
 
 #: kpa-thumbnailtool/main.cpp:129
 #, kde-format
@@ -3153,14 +3146,14 @@ msgstr "Neizdevās rakstīšanai atvērt pagaidu datni!\n"
 #, kde-format
 msgctxt "@info:shell"
 msgid "Could not back up file `thumbnailindex`!\n"
-msgstr "Neizdevās izveidot „thumbnailindex“ datnes rezerves kopiju!\n"
+msgstr "Neizdevās izveidot „thumbnailindex“ datnes dublējumu!\n"
 
 #: kpa-thumbnailtool/ThumbnailCacheConverter.cpp:40
 #, kde-format
 msgctxt "@info:shell"
 msgid "Could not copy temporary thumbnail index file to final location!\n"
 msgstr ""
-"Neizdevās nokopēt pagaidu sīktēlu indeksa datni uz tās beigu atrašanās "
+"Neizdevās nokopēt pagaidu sīktēlu indeksa datni uz tās galīgo atrašanās "
 "vietu!\n"
 
 #: kpa-thumbnailtool/ThumbnailCacheConverter.cpp:41
@@ -3203,7 +3196,7 @@ msgstr "Spraudņi"
 #: kphotoalbumui.rc:103
 #, kde-format
 msgid "Main Toolbar"
-msgstr "Pamata rīkjosla"
+msgstr "Galvenā rīkjosla"
 
 #: lib/kpabase/SettingsData.cpp:248
 #, kde-format
@@ -3217,15 +3210,15 @@ msgid ""
 msgstr ""
 "Nosakot informāciju par to, kad fotogrāfija ir uzņemta, tiek izmantoti tās "
 "„Exif“ dati. Tomēr jūsu „KPhotoAlbum“ instalācija var neatbalstīt „Exif“ "
-"informāciju vai arī datne var nesaturēt nepieciešamo informāciju. Gadījumos, "
-"kad „Exif“ dati nedarbojas, „KPhotoAlbum“ var izmantot attēla laika zīmogu, "
-"tomēr skenētiem attēliem tā var nebūt derīga. Tāpēc jautājums ir: vai "
-"„KPhotoAlbum“ uzticēties attēlā esošajiem laika zīmogiem?"
+"informāciju vai arī datne var nesaturēt derīgu informāciju. Tādā gadījumā "
+"„KPhotoAlbum“ var izmantot attēla laikspiedolu, tomēr skenētiem attēliem tas "
+"var nebūt derīgs. Tāpēc jautājums ir: vai „KPhotoAlbum“ uzticēties jūsu "
+"attēlu laikspiedoliem?"
 
 #: lib/kpabase/SettingsData.cpp:255
 #, kde-format
 msgid "Trust Time Stamps?"
-msgstr "Vai uzticēties laika zīmogiem?"
+msgstr "Vai uzticēties laikspiedoliem?"
 
 #: lib/kpaexif/Database.cpp:173
 #, kde-format
@@ -3238,14 +3231,14 @@ msgid ""
 msgstr ""
 "<p>Radās kļūda, piekļūstot „Exif“ meklēšanas datubāzei. Iespējams, tās "
 "pamatā ir bojāta datubāzes datne.</p><p>Lai problēmu novērstu, palaidiet "
-"„Apkope“—>„No jauna izveidot „Exif“ meklēšanas datubāzi“.</p><hr/"
-"><p>Atkļūdošanai: programma mēģināja izpildīt šādu komandu:<br/>%1</"
+"„Apkope“ -> „No jauna izveidot „Exif“ meklēšanas datubāzi“.</p><hr/"
+"><p>Atkļūdošanai: lietotne mēģināja izpildīt šādu komandu:<br/>%1</"
 "p><p>Iegūtais kļūdas ziņojums bija:<br/>%2</p>"
 
 #: lib/kpaexif/Database.cpp:188
 #, kde-format
 msgid "Error in Exif database"
-msgstr "Kļūda, „Exif“ datubāzē"
+msgstr "Kļūda „Exif“ datubāzē"
 
 #: lib/kpaexif/Database.cpp:209
 #, kde-format
@@ -3255,8 +3248,8 @@ msgid ""
 "error message obtained was:<br/>%1</p>"
 msgstr ""
 "<p>Atverot „Exif“ meklēšanas datubāzi, notika kļūda.</p> <p>Lai problēmu "
-"novērstu, palaidiet „Apkope“—>„No jauna izveidot „Exif“ meklēšanas datubāzi“."
-"</p><hr/><p>Iegūtais kļūdas ziņojums bija:<br/>%1</p>"
+"novērstu, palaidiet „Apkope“ -> „No jauna izveidot „Exif“ meklēšanas "
+"datubāzi“.</p><hr/><p>Iegūtais kļūdas ziņojums bija:<br/>%1</p>"
 
 #: lib/kpaexif/Database.cpp:259
 #, kde-format
@@ -3265,8 +3258,8 @@ msgid ""
 "problem run Maintenance->Recreate Exif Search database.</p>"
 msgstr ""
 "<p>„Exif“ meklēšanas datubāze ir bojāta un nesatur datus.</p> <p>Lai "
-"problēmu novērstu, palaidiet „Apkope“—>„No jauna izveidot „Exif“ meklēšanas "
-"datubāzi“.</p>"
+"problēmu novērstu, palaidiet „Apkope“ -> „No jauna izveidot „Exif“ "
+"meklēšanas datubāzi“.</p>"
 
 #: main.cpp:85
 #, kde-format
@@ -3291,7 +3284,7 @@ msgstr "Marco Caldarelli"
 #: main.cpp:113
 #, kde-format
 msgid "Patch for making it possible to reread Exif info using a nice dialog."
-msgstr "Ielāps, lai ļautu pārlasīt „Exif“ informāciju ērtā lodziņā."
+msgstr "Ielāps, lai ļautu pārlasīt „Exif“ informāciju ērtā dialoglodziņā."
 
 #: main.cpp:116
 #, kde-format
@@ -3325,7 +3318,7 @@ msgstr "Wes Hardaker"
 #: main.cpp:126
 #, kde-format
 msgid "Some very useful features to improve workflow"
-msgstr "Dažas ļoti noderīgs iespējas darbplūsmas uzlabošanai"
+msgstr "Dažas ļoti noderīgas iespējas darbplūsmas uzlabošanai"
 
 #: main.cpp:129
 #, kde-format
@@ -3373,7 +3366,7 @@ msgid ""
 "reading time info out of Exif images for existing images"
 msgstr ""
 "Ielāps attēlu kārtošanai sīktēlu skatā,\n"
-"laika informācijas lasīšana no attēlu „Exif“ jau esošajiem attēliem"
+"laika informācijas nolasīšana no „Exif“ datiem jau esošajiem attēliem"
 
 #: main.cpp:147
 #, kde-format
@@ -3383,7 +3376,7 @@ msgstr "Clytie Siddall"
 #: main.cpp:148
 #, kde-format
 msgid "Tremendous help with the English text in the application."
-msgstr "Milzīga palīdzība ar angļu valodas tekstu programmā."
+msgstr "Milzīga palīdzība ar angļu valodas tekstu lietotnē."
 
 #: main.cpp:151
 #, kde-format
@@ -3407,7 +3400,7 @@ msgid ""
 "preview in image property dialog."
 msgstr ""
 "Ielāps, kas paātrina sīktēlu ielādi,\n"
-"priekšskatījums attēlu īpašību lodziņā."
+"priekšskatījums attēlu īpašību dialoglodziņā."
 
 #: MainWindow/AutoStackImages.cpp:46
 #, kde-format
@@ -3418,12 +3411,12 @@ msgstr "Automātiski grēdot attēlus"
 #: MainWindow/AutoStackImages.cpp:56
 #, kde-format
 msgid "Stack images with identical MD5 sum"
-msgstr "Grēdot attēlos ar identisku MD5 kontrolsummu"
+msgstr "Grēdot attēlus ar identisku MD5 kontrolsummu"
 
 #: MainWindow/AutoStackImages.cpp:64
 #, kde-format
 msgid "Stack images based on file version detection"
-msgstr "Grēdot attēlus par pamatu ņemot datnes versiju atrašanu"
+msgstr "Grēdot attēlus, pamatojoties uz datņu versiju noteikšanu"
 
 #: MainWindow/AutoStackImages.cpp:68
 #, kde-format
@@ -3450,7 +3443,7 @@ msgstr "Automātiskās grēdošanas opcijas"
 #: MainWindow/AutoStackImages.cpp:94
 #, kde-format
 msgid "Include matching image to appropriate stack (if one exists)"
-msgstr "Iekļauj atbilstošas grēdas atrašanu attēlam (ja tāda pastāv)"
+msgstr "Iekļaut atbilstošo attēlu attiecīgajā grēdā (ja tāda pastāv)"
 
 #: MainWindow/AutoStackImages.cpp:98
 #, kde-format
@@ -3478,18 +3471,18 @@ msgstr "Izveidot kategorijas attēlu"
 msgctxt "@title:window"
 msgid "Copy image to ..."
 msgid_plural "Copy images to ..."
-msgstr[0] "Kopēt attēlu uz..."
-msgstr[1] "Kopēt attēlus uz..."
-msgstr[2] "Kopēt attēlus uz..."
+msgstr[0] "Kopēt attēlu uz…"
+msgstr[1] "Kopēt attēlus uz…"
+msgstr[2] "Kopēt attēlus uz…"
 
 #: MainWindow/CopyLinkEngine.cpp:42
 #, kde-format
 msgctxt "@title:window"
 msgid "Link image to ..."
 msgid_plural "Link images to ..."
-msgstr[0] "Saitēt attēlu uz..."
-msgstr[1] "Saitēt attēlus uz..."
-msgstr[2] "Saitēt attēlus uz..."
+msgstr[0] "Saitēt attēlu uz…"
+msgstr[1] "Saitēt attēlus uz…"
+msgstr[2] "Saitēt attēlus uz…"
 
 #: MainWindow/DeleteDialog.cpp:24
 #, kde-format
@@ -3548,26 +3541,20 @@ msgstr[1] "Šīs %1 datnes noņemt tikai no datubāzes"
 msgstr[2] "Šīs %1 datnes noņemt tikai no datubāzes"
 
 #: MainWindow/DuplicateMerger/DuplicateMerger.cpp:74
-#, fuzzy, kde-format
-#| msgid "Merge duplicates"
+#, kde-format
 msgid "Merge Duplicates"
-msgstr "Apvienot dublējošās datnes"
+msgstr "Apvienot dublētās datnes"
 
 #: MainWindow/DuplicateMerger/DuplicateMerger.cpp:84
-#, fuzzy, kde-format
-#| msgid ""
-#| "<p>Below is a list of all images that are duplicate in your database.<br/"
-#| ">Select which you want merged, and which of the duplicates should be kept."
-#| "<br/>The tag and description from the deleted images will be transferred "
-#| "to the kept image</p>"
+#, kde-format
 msgid ""
 "<p>Below is a list of all files that are duplicated in your database.<br/"
 ">Select the files you want to keep.<br/>Annotations from the deleted files "
 "will be merged to the kept image.</p>"
 msgstr ""
-"<p>Tālāk ir norādīti visi attēli, kuri datubāzē atkārtojas.<br/>Atlasiet, "
-"kurus vēlaties apvienot un kuras attēlu versijas paturēt.<br/>Dzēsto attēlu "
-"birkas un apraksti tiks nodoti uz paturēto attēlu.</p>"
+"<p>Tālāk ir saraksts ar visām datnēm, kas jūsu datubāzē ir dublētas.<br/"
+">Atlasiet datnes, kuras vēlaties paturēt.<br/>Dzēsto datņu anotācijas tiks "
+"apvienotas paturētajā attēlā.</p>"
 
 #: MainWindow/DuplicateMerger/DuplicateMerger.cpp:93
 #, kde-format
@@ -3585,46 +3572,40 @@ msgid "&Block from database"
 msgstr "&Izslēgt no datubāzes"
 
 #: MainWindow/DuplicateMerger/DuplicateMerger.cpp:112
-#, fuzzy, kde-format
-#| msgctxt "@label:textedit"
-#| msgid "Filter ... (%1)"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Filter ..."
-msgstr "Filtrēt... (%1)"
+msgstr "Filtrēt…"
 
 #: MainWindow/DuplicateMerger/DuplicateMerger.cpp:113
 #, kde-format
 msgid "Filter duplicates by filename"
-msgstr ""
+msgstr "Filtrēt dublētās datnes pēc datnes nosaukuma"
 
 #: MainWindow/DuplicateMerger/DuplicateMerger.cpp:137
-#, fuzzy, kde-format
-#| msgid ">="
+#, kde-format
 msgid ">"
-msgstr ">="
+msgstr ">"
 
 #: MainWindow/DuplicateMerger/DuplicateMerger.cpp:139
 #, kde-format
 msgid "Add files to keep"
-msgstr ""
+msgstr "Pievienot paturamajām datnēm"
 
 #: MainWindow/DuplicateMerger/DuplicateMerger.cpp:144
-#, fuzzy, kde-format
-#| msgid "<="
+#, kde-format
 msgid "<"
-msgstr "<="
+msgstr "<"
 
 #: MainWindow/DuplicateMerger/DuplicateMerger.cpp:146
-#, fuzzy, kde-format
-#| msgid "Select image to keep:"
+#, kde-format
 msgid "Remove files to keep"
-msgstr "Atlasiet attēlu, kuru paturēt:"
+msgstr "Noņemt no paturamajām datnēm"
 
 #: MainWindow/DuplicateMerger/DuplicateMerger.cpp:154
-#, fuzzy, kde-format
-#| msgid "Select image to keep:"
+#, kde-format
 msgid "Files to keep:"
-msgstr "Atlasiet attēlu, kuru paturēt:"
+msgstr "Paturamās datnes:"
 
 #: MainWindow/DuplicateMerger/DuplicateMerger.cpp:164
 #, kde-format
@@ -3632,17 +3613,16 @@ msgid "Select &None"
 msgstr "&Neatlasīt neko"
 
 #: MainWindow/DuplicateMerger/DuplicatesModel.cpp:105
-#, fuzzy, kde-format
-#| msgid "Image Preview"
+#, kde-format
 msgctxt "@title:column Image preview"
 msgid "Preview"
-msgstr "Attēla priekšskatījums"
+msgstr "Priekšskatījums"
 
 #: MainWindow/DuplicateMerger/DuplicatesModel.cpp:107
 #, kde-format
 msgctxt "@title:column Duplicate file"
 msgid "Duplicate %1"
-msgstr ""
+msgstr "Dublēta datne %1"
 
 #: MainWindow/ExternalPopup.cpp:55
 #, kde-format
@@ -3662,7 +3642,7 @@ msgstr "Kopēt un atvērt"
 #: MainWindow/ExternalPopup.cpp:85
 #, kde-format
 msgid "Open With..."
-msgstr "Atvērt ar..."
+msgstr "Atvērt ar…"
 
 #: MainWindow/ExternalPopup.cpp:100
 #, kde-format
@@ -3672,13 +3652,13 @@ msgstr "Jūsu komandrinda"
 #: MainWindow/ExternalPopup.cpp:163
 #, kde-format
 msgid "Invoke External Program"
-msgstr "Palaist ārēju programmu"
+msgstr "Palaist ārēju lietotni"
 
 #: MainWindow/FeatureDialog.cpp:55
 #, kde-format
 msgctxt "@title:window"
 msgid "Feature Status"
-msgstr "Iespējas statuss"
+msgstr "Iespēju statuss"
 
 #: MainWindow/FeatureDialog.cpp:59
 #, kde-format
@@ -3704,9 +3684,9 @@ msgstr ""
 "community.kde.org/KPhotoAlbum/build_instructions\">būvēšanas norādījumus</"
 "a>. Ja ir nepieciešama palīdzība ar „KPhotoAlbum“ kompilēšanu, lūdziet "
 "palīdzību <a href=\"https://mail.kde.org/cgi-bin/mailman/listinfo/kphotoalbum"
-"\">„KPhotoAlbum“ adresātu sarakstā</a>.</p><p>Ja instalējāt „KPhotoAlbum“ no "
-"pakotņu pārvaldnieka vai lietotņu veikala, varat pakotnes piegādātājam "
-"iesniegt kļūdas ziņojumu.</>"
+"\">„KPhotoAlbum“ vēstkopā</a>.</p><p>Ja instalējāt „KPhotoAlbum“ no pakotņu "
+"pārvaldnieka vai lietotņu veikala, varat pakotnes piegādātājam iesniegt "
+"kļūdas ziņojumu.</>"
 
 #: MainWindow/FeatureDialog.cpp:79
 #, kde-format
@@ -3726,8 +3706,8 @@ msgid ""
 "images with GPS information on a map.</p>"
 msgstr ""
 "<h2><a name=\"geomap\">Kartes skats attēliem ar uzņemšanas vietas "
-"informāciju</a></h2><p>Ja „KPhotoAlbum“ ir būvētas ar „Marble“ atbalstu, "
-"„KPhotoAlbum“ varēsiet redzēt karti ar attēliem un GPS informāciju.</p>"
+"informāciju</a></h2><p>Ja „KPhotoAlbum“ ir būvēts ar „Marble“ atbalstu, "
+"„KPhotoAlbum“ var parādīt kartē attēlus ar GPS informāciju.</p>"
 
 #: MainWindow/FeatureDialog.cpp:88
 #, kde-format
@@ -3738,8 +3718,8 @@ msgid ""
 msgstr ""
 "<h1>Palaišanas laika iespējas</h1><p>Palaišanas laika iespējas ir izvēles "
 "iespējas, kuru pieejamība ir atkarīga no citas pakotnes vai programmas "
-"pieejamības programmas darbināšanas laikā. Proti, šīs iespējas varat "
-"ieslēgt, ieinstalējot attiecīgo pakotni.</p>"
+"pieejamības lietotnes darbināšanas laikā. Proti, šīs iespējas varat ieslēgt, "
+"instalējot attiecīgo pakotni.</p>"
 
 #: MainWindow/FeatureDialog.cpp:94
 #, kde-format
@@ -3771,14 +3751,14 @@ msgid ""
 msgstr ""
 "<h2><a name=\"video\">Video atbalsts</a></h2><p>„KPhotoAlbum“ video "
 "atskaņošanai izmanto „phonon“ vai VLC</p><h2><a name=\"videoPreview\">Video "
-"sīktēlu atbalsts</a></h2><p>„KPhotoAlbum“ sīktēlu izveidošanai no izmanto "
-"<tt>ffmpeg</tt>. Šie sīktēli tiek izmantoti videoceliņu priekšskatīšanai "
-"sīktēlu skatā.</p><p>Šī iespēja darbojas tikai tad, ja ir instalēts „FFmpeg“."
-"</p><h2><a name=\"videoInfo\">Video meatadatu atbalsts</a></h2><p>Video "
-"garuma uzzināšanai „KPhotoAlbum“ izmanto <tt>ffprobe</tt>. Lai pareizi "
-"izveidotu video sīktēlus, programmai ir jāzina video garums.</p><p>Šī "
-"iespēja ir pieejama tikai tad, ja ir instalēts „ffprobe“. Parasti „ffprobe“ "
-"ir daļa no „FFmpeg“ pakotnes.</p>"
+"sīktēlu atbalsts</a></h2><p>„KPhotoAlbum“ var izmantot <tt>ffmpeg</tt>, lai "
+"izvilktu sīktēlus no video. Šie sīktēli tiek izmantoti video "
+"priekšskatīšanai sīktēlu skatā.</p><p>Šī iespēja darbojas tikai tad, ja ir "
+"instalēts „FFmpeg“.</p><h2><a name=\"videoInfo\">Video metadatu atbalsts</"
+"a></h2><p>Video garuma uzzināšanai „KPhotoAlbum“ izmanto <tt>ffprobe</tt>. "
+"Lai pareizi izveidotu video sīktēlus, lietotnei ir jāzina video garums.</"
+"p><p>Šī iespēja ir pieejama tikai tad, ja ir instalēts „ffprobe“. Parasti "
+"„ffprobe“ ir daļa no „FFmpeg“ pakotnes.</p>"
 
 #: MainWindow/FeatureDialog.cpp:135
 #, kde-format
@@ -3790,7 +3770,7 @@ msgstr "„Purpose“ spraudņa atbalsts"
 #, kde-format
 msgctxt "This should match the heading in the text above"
 msgid "Map view for geotagged images."
-msgstr "Kartes skates attēliem ar saglabātām koordinātēm."
+msgstr "Kartes skats attēliem ar uzņemšanas vietas informāciju."
 
 #: MainWindow/FeatureDialog.cpp:141
 #, kde-format
@@ -3802,7 +3782,7 @@ msgstr "„SQLite“ datubāzes atbalsts"
 #, kde-format
 msgctxt "This should match the heading in the text above"
 msgid "Video thumbnail support"
-msgstr "Video sīktēla atbalsts"
+msgstr "Video sīktēlu atbalsts"
 
 #: MainWindow/FeatureDialog.cpp:147
 #, kde-format
@@ -3826,9 +3806,9 @@ msgstr "Nē"
 #, kde-format
 msgid "Showing 1 thumbnail"
 msgid_plural "Showing %1 thumbnails"
-msgstr[0] "Rādīt %1 sīktēlu"
-msgstr[1] "Rādīt %1 sīktēlus"
-msgstr[2] "Rādīt %1 sīktēlu"
+msgstr[0] "Rāda %1 sīktēlu"
+msgstr[1] "Rāda %1 sīktēlus"
+msgstr[2] "Rāda %1 sīktēlu"
 
 #: MainWindow/ImageCounter.cpp:26
 #, kde-format
@@ -3863,7 +3843,7 @@ msgstr "Kurus attēlus un video parādīt"
 #, kde-format
 msgid ""
 "Search for images and videos with a valid date but an invalid time stamp"
-msgstr "Meklēt attēlus un video ar derīgu datumu, bet nederīgu laika zīmogu"
+msgstr "Meklēt attēlus un video ar derīgu datumu, bet nederīgu laikspiedolu"
 
 #: MainWindow/InvalidDateFinder.cpp:45
 #, kde-format
@@ -3913,7 +3893,7 @@ msgstr "datubāzesDatne"
 #: MainWindow/Options.cpp:31
 #, kde-format
 msgid "Application rc file."
-msgstr "Pielietojuma „rc“ datne."
+msgstr "Lietotnes „rc“ datne."
 
 #: MainWindow/Options.cpp:32
 #, kde-format
@@ -3948,7 +3928,7 @@ msgstr "Klausīties tīkla savienojumus."
 #: MainWindow/Options.cpp:54
 #, kde-format
 msgid "Listen for network connections on address <interface_address>."
-msgstr "Klausīties tīkla savienojumus adresē <saskarknes_adrese>."
+msgstr "Klausīties tīkla savienojumus adresē <saskarnes_adrese>."
 
 #: MainWindow/Options.cpp:55
 #, kde-format
@@ -3958,12 +3938,12 @@ msgstr "saskarnes_adrese"
 #: MainWindow/Options.cpp:58
 #, kde-format
 msgid "Save the database and immediately quit after showing the main window."
-msgstr "Saglabāt datubāzi un nekavējoties iziet pēc pamata loga parādīšanas."
+msgstr "Saglabāt datubāzi un nekavējoties iziet pēc galvenā loga parādīšanas."
 
 #: MainWindow/Options.cpp:59
 #, kde-format
 msgid "Search for new images on startup."
-msgstr "Palaižot programmu, meklēt jaunus attēlus"
+msgstr "Palaižot lietotni, meklēt jaunus attēlus."
 
 #: MainWindow/RunDialog.cpp:31
 #, no-c-format, kde-format
@@ -3985,7 +3965,7 @@ msgid ""
 msgstr ""
 "<p>Norādiet komandu, ko vēlaties palaist uz attēla datni(-ēm). „KPhotoAlbum“ "
 "palaidīs norādīto komandu un aizstās visus „%all“ marķierus ar datņu "
-"sarakstu. Piemēram ja norādījāt:</p><ul><li>cp %all /tmp</li></ul><p>Tad "
+"sarakstu. Piemēram, ja norādījāt:</p><ul><li>cp %all /tmp</li></ul><p>Tad "
 "atlasītās datnes tiks nokopētas uz „/tmp“ mapi</p><p>Tāpat varat izmantot "
 "„%each“, lai komandu palaistu katrai datnei atsevišķi.</p>"
 
@@ -4015,7 +3995,7 @@ msgstr "Meklēšanas josla"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Search ..."
-msgstr "Meklēt..."
+msgstr "Meklēt…"
 
 #: MainWindow/StatisticsDialog.cpp:35
 #, kde-format
@@ -4035,12 +4015,13 @@ msgstr ""
 "skaits kategorijā</td></tr><tr><td>Birku kopā</td><td>Šis ir izveidoto birku "
 "skaits,<br/>proti, vienkārša birku saskaitīšana visos attēlos</td></"
 "tr><tr><td>Birku uz attēlu</td><td>Parāda, cik daudz vidēji katram attēlam "
-"ir birku</td></tr></table><br/><br/>Pārāk nepaļaujieties uz šo lodziņu, jo "
-"tas diemžēl skaita kategorijas UN apakškategorijas,<br/>tāpēc, ja "
-"fotogrāfija ir uzņemta Lasvegasā, Nevadā, ASV, tad šai fotogrāfijai jau tiks "
-"ieskaitītas trīs birkas,<br/>lai gan patiesībā vajadzētu būt vienai.<br/>Man "
-"nav skaidrs, vai šo nepilnību ir vērts novērst, jo to izdarīt ir diezgan "
-"sarežģīti,<br/>tāpēc, iespējams, šis lodziņš drīzumā pazudīs"
+"ir birku</td></tr></table><br/><br/>Pārāk nepaļaujieties uz šo "
+"dialoglodziņu, jo tas diemžēl skaita kategorijas UN apakškategorijas,<br/"
+">tāpēc, ja fotogrāfija ir uzņemta Lasvegasā, Nevadā, ASV, tad šai "
+"fotogrāfijai jau tiks ieskaitītas trīs birkas,<br/>lai gan patiesībā "
+"vajadzētu būt vienai.<br/>Man nav skaidrs, vai šo nepilnību ir vērts "
+"novērst, jo to izdarīt ir diezgan sarežģīti,<br/>tāpēc, iespējams, šis "
+"dialoglodziņš drīzumā pazudīs"
 
 #: MainWindow/StatisticsDialog.cpp:52
 #, kde-format
@@ -4103,7 +4084,7 @@ msgstr "Nav"
 #, kde-format
 msgctxt "As in 'all images'"
 msgid "All"
-msgstr "Visas"
+msgstr "Visi"
 
 #: MainWindow/StatisticsDialog.cpp:213
 #, kde-format
@@ -4113,7 +4094,7 @@ msgstr "Kopā"
 #: MainWindow/StatusBar.cpp:104
 #, kde-format
 msgid "Thumbnail settings..."
-msgstr "Sīktēlu iestatījumi..."
+msgstr "Sīktēlu iestatījumi…"
 
 #: MainWindow/TokenEditor.cpp:36
 #, kde-format
@@ -4143,20 +4124,20 @@ msgid ""
 "</p><p>If you feel safer first trying out KPhotoAlbum with prebuilt set of "
 "images, press the Load Demo button.</p>"
 msgstr ""
-"<h1>Laipni lūgti „KPhotoAlbum“!</h1><p>„KPhotoAlbum“ ir jaudīga brīva "
-"programma, kas ļauj arhivēt, birkot un pārvaldīt fotogrāfijas un video. Tā "
+"<h1>Laipni lūdzam „KPhotoAlbum“!</h1><p>„KPhotoAlbum“ ir jaudīga brīva "
+"lietotne, kas ļauj arhivēt, birkot un pārvaldīt fotogrāfijas un video. Tā "
 "neveiks nekādas izmaiņas pašās attēlu un video datnēs, bet tikai tās "
 "uzskaitīs, ļaus tās vieglāk atrast un pārvaldīt.</p><p>Sāciet darbu, parādot "
 "„KPhotoAlbum“, kur glabājas jūsu fotogrāfijas, spiežot uz „Izveidot manu "
 "datubāzi“. Spiediet šo pogu arī tad, ja jums jau ir „KPhotoAlbum“ datubāze, "
 "ko vēlaties turpināt lietot.</p><p>Ja vēlaties vispirms izmēģināt "
-"„KPhotoAlbum“ ar ne saviem, bet programmā iepriekš iebūvētiem izmēģinājuma "
+"„KPhotoAlbum“ ar ne saviem, bet lietotnē iepriekš iebūvētiem izmēģinājuma "
 "attēliem, spiediet „Ielādēt demonstrāciju“ pogu.</p>"
 
 #: MainWindow/WelcomeDialog.cpp:60
 #, kde-format
 msgid "Create My Own Database..."
-msgstr "Izveidot savu datubāzi..."
+msgstr "Izveidot savu datubāzi…"
 
 #: MainWindow/WelcomeDialog.cpp:63
 #, kde-format
@@ -4166,7 +4147,7 @@ msgstr "Ielādēt demonstrāciju"
 #: MainWindow/WelcomeDialog.cpp:66
 #, kde-format
 msgid "Check My Feature Set"
-msgstr "Pārbaudīt programmas iespējas"
+msgstr "Pārbaudīt lietotnes iespējas"
 
 #: MainWindow/WelcomeDialog.cpp:100
 #, kde-format
@@ -4184,10 +4165,10 @@ msgstr ""
 "<h1>„KPhotoAlbum“ datubāzes izveide</h1><p>Norādiet, kur „KPhotoAlbum“ "
 "meklēt fotogrāfijas un video. Tiem visiem jābūt ietvertiem vienā mapē, "
 "piemēram, „/home/lietotājs/Attēli“. Šajā mapē varat glabāt tik apakšmapju, "
-"cik vēlaties, bet „KPhotoAlbum“ tās visas atradīs.</p><p>Varat justies droši "
+"cik vēlaties, un „KPhotoAlbum“ tās visas atradīs.</p><p>Varat justies droši "
 "— „KPhotoAlbum“ neizmainīs un nerediģēs jūsu attēlus, tāpēc varat droši "
-"norādīt uz mapi, kurā visi attēli glabājas.</p><p>Ja ierīce jau ir kāda "
-"„KPhotoAlbum“ datubāze un attēlu mapi, norādiet KPhotoAlbum uz šo mapi, lai "
+"norādīt uz mapi, kurā visi attēli glabājas.</p><p>Ja jums kaut kur jau ir "
+"„KPhotoAlbum“ datubāze un attēlu mape, norādiet „KPhotoAlbum“ šo mapi, lai "
 "atsāktu to lietot.</p>"
 
 #: MainWindow/WelcomeDialog.cpp:115
@@ -4208,7 +4189,7 @@ msgstr "Neizdevās izveidot mapi „%1“"
 #: MainWindow/WelcomeDialog.cpp:170
 #, kde-format
 msgid "%1 exists, but is not a folder"
-msgstr "„%1“ pastāv, bet man mape"
+msgstr "„%1“ pastāv, bet nav mape"
 
 #: MainWindow/WelcomeDialog.cpp:186
 #, kde-format
@@ -4236,7 +4217,7 @@ msgstr "Lieliski: visas dinamiskās iespējas ir ieslēgtas."
 #: MainWindow/Window.cpp:274
 #, kde-format
 msgid "Searching for New Files"
-msgstr "Meklēt jaunas datnes"
+msgstr "Meklē jaunas datnes"
 
 #: MainWindow/Window.cpp:317
 #, kde-format
@@ -4278,7 +4259,7 @@ msgid ""
 "them from their stacks and create a completely new one?"
 msgstr ""
 "Daži no atlasītajiem attēliem jau pieder pie grēdas. Vai vēlaties tos noņemt "
-"no savas grēdas un izveidot jaunu?"
+"no to grēdām un izveidot pilnīgi jaunu?"
 
 #: MainWindow/Window.cpp:399
 #, kde-format
@@ -4311,12 +4292,12 @@ msgstr "Nav atlases"
 #: MainWindow/Window.cpp:541
 #, kde-format
 msgid "Saving..."
-msgstr "Saglabā..."
+msgstr "Saglabā…"
 
 #: MainWindow/Window.cpp:546
 #, kde-format
 msgid "Saving... Done"
-msgstr "Saglabā... Pabeigts"
+msgstr "Saglabā… Pabeigts"
 
 #: MainWindow/Window.cpp:694
 #, kde-format
@@ -4336,17 +4317,17 @@ msgstr "Nav atlasīts neviens attēls!"
 #: MainWindow/Window.cpp:781
 #, kde-format
 msgid "Generate HTML..."
-msgstr "Ģenerēt HTML..."
+msgstr "Ģenerēt HTML…"
 
 #: MainWindow/Window.cpp:785
 #, kde-format
 msgid "Import..."
-msgstr "Importēt..."
+msgstr "Importēt…"
 
 #: MainWindow/Window.cpp:788
 #, kde-format
 msgid "Export/Copy Images..."
-msgstr "Eksportēt/kopēt attēlus..."
+msgstr "Eksportēt/kopēt attēlus…"
 
 #: MainWindow/Window.cpp:817
 #, kde-format
@@ -4357,12 +4338,12 @@ msgstr "Dzēst atlasīto"
 #: MainWindow/Window.cpp:825
 #, kde-format
 msgid "Remove Tokens..."
-msgstr "Noņemt marķierus..."
+msgstr "Noņemt marķierus…"
 
 #: MainWindow/Window.cpp:828
 #, kde-format
 msgid "Open List of Files..."
-msgstr "Atvērt datņu sarakstu..."
+msgstr "Atvērt datņu sarakstu…"
 
 #: MainWindow/Window.cpp:831
 #, kde-format
@@ -4382,7 +4363,7 @@ msgstr "Apvienot attēlus grēdā"
 #: MainWindow/Window.cpp:843
 #, kde-format
 msgid "Remove Images from Stack"
-msgstr "Izņemt attēlus no grēdas"
+msgstr "Noņemt attēlus no grēdas"
 
 #: MainWindow/Window.cpp:846
 #, kde-format
@@ -4420,10 +4401,9 @@ msgid "Expand all stacks"
 msgstr "Izvērst visas grēdas"
 
 #: MainWindow/Window.cpp:896
-#, fuzzy, kde-format
-#| msgid "Collapse all stacks"
+#, kde-format
 msgid "Toggle all stacks"
-msgstr "Sakļaut visas grēdas"
+msgstr "Pārslēgt visas grēdas"
 
 #: MainWindow/Window.cpp:902
 #, kde-format
@@ -4488,12 +4468,12 @@ msgstr "Ikonas"
 #: MainWindow/Window.cpp:966
 #, kde-format
 msgid "Use natural sort order"
-msgstr "Lietot dabīgu kārtošanas secību"
+msgstr "Lietot dabisku kārtošanas secību"
 
 #: MainWindow/Window.cpp:976
 #, kde-format
 msgid "Show Tooltips in Thumbnails Window"
-msgstr "Sīktēlu logā rādīt paskaidres"
+msgstr "Sīktēlu logā rādīt rīkpadomus"
 
 #: MainWindow/Window.cpp:981
 #, kde-format
@@ -4518,18 +4498,17 @@ msgstr "Parādīt attēlus un video, kas neatrodas uz diska"
 #: MainWindow/Window.cpp:1018
 #, kde-format
 msgid "Display Images and Videos with Incomplete Dates..."
-msgstr "Parādīt attēlus un video ar nepilnīgiem datumiem..."
+msgstr "Parādīt attēlus un video ar nepilnīgiem datumiem…"
 
 #: MainWindow/Window.cpp:1021
-#, fuzzy, kde-format
-#| msgid "Merge duplicates"
+#, kde-format
 msgid "Merge duplicates..."
-msgstr "Apvienot dublējošās datnes"
+msgstr "Apvienot dublētās datnes…"
 
 #: MainWindow/Window.cpp:1023 MainWindow/Window.cpp:1078
 #, kde-format
 msgid "Refresh Selected Thumbnails and Checksums"
-msgstr "Pārlādēt atlasītos sīktēlus un kontrolsummas"
+msgstr "Atsvaidzināt atlasītos sīktēlus un kontrolsummas"
 
 #: MainWindow/Window.cpp:1027
 #, kde-format
@@ -4542,10 +4521,9 @@ msgid "Recreate Exif Search Database"
 msgstr "No jauna izveidot „Exif“ meklēšanas datubāzi"
 
 #: MainWindow/Window.cpp:1033
-#, fuzzy, kde-format
-#| msgid "Read Exif Info from Files..."
+#, kde-format
 msgid "Read Metadata from Files..."
-msgstr "Nolasīt „Exif“ informāciju no datnēm..."
+msgstr "Nolasīt metadatus no datnēm…"
 
 #: MainWindow/Window.cpp:1036
 #, kde-format
@@ -4555,7 +4533,7 @@ msgstr "Kārtot visu pēc datuma un laika"
 #: MainWindow/Window.cpp:1040
 #, kde-format
 msgid "Automatically Stack Selected Images..."
-msgstr "Automātiski grēdot atlasītos attēlus..."
+msgstr "Automātiski grēdot atlasītos attēlus…"
 
 #: MainWindow/Window.cpp:1043
 #, kde-format
@@ -4565,7 +4543,7 @@ msgstr "Veidot sīktēlus"
 #: MainWindow/Window.cpp:1046
 #, kde-format
 msgid "Statistics..."
-msgstr "Statistika..."
+msgstr "Statistika…"
 
 #: MainWindow/Window.cpp:1050
 #, kde-format
@@ -4611,27 +4589,27 @@ msgstr "Lietot iepriekšējo video sīktēlu"
 #, kde-format
 msgid "Copy image to ..."
 msgid_plural "Copy images to ..."
-msgstr[0] "Kopēt attēlu(-us) uz..."
-msgstr[1] "Kopēt attēlu(-us) uz..."
-msgstr[2] "Kopēt attēlu(-us) uz..."
+msgstr[0] "Kopēt attēlu(-us) uz…"
+msgstr[1] "Kopēt attēlu(-us) uz…"
+msgstr[2] "Kopēt attēlu(-us) uz…"
 
 #: MainWindow/Window.cpp:1093 MainWindow/Window.cpp:1326
 #, kde-format
 msgid "Link image to ..."
 msgid_plural "Link images to ..."
-msgstr[0] "Saitēt attēlu(-us) uz..."
-msgstr[1] "Saitēt attēlu(-us) uz..."
-msgstr[2] "Saitēt attēlu(-us) uz..."
+msgstr[0] "Saitēt attēlu(-us) uz…"
+msgstr[1] "Saitēt attēlu(-us) uz…"
+msgstr[2] "Saitēt attēlu(-us) uz…"
 
 #: MainWindow/Window.cpp:1117
 #, kde-format
 msgid "Auto saving...."
-msgstr "Notiek automātiskā saglabāšana..."
+msgstr "Notiek automātiskā saglabāšana…"
 
 #: MainWindow/Window.cpp:1120
 #, kde-format
 msgid "Auto saving.... Done"
-msgstr "Automātiskā saglabāšana... pabeigta"
+msgstr "Automātiskā saglabāšana… pabeigta"
 
 #: MainWindow/Window.cpp:1220
 #, kde-format
@@ -4652,15 +4630,15 @@ msgid ""
 "untagged tag setting under <interface>Settings|Configure KPhotoAlbum...|"
 "Categories</interface></p>"
 msgstr ""
-"<p>Jūs konfigurējāt birku attēliem bez birkas, tomēr pati birka vai tās "
-"kategorija datubāzē nepastāv.</p><p>Lūdzu, pārskatiet nebirkoto birku "
-"iestatījumu izvēlnē <interface>Iestatījumi|Konfigurēt „KPhotoAlbum“...|"
+"<p>Jūs konfigurējāt birku attēliem bez birkām, tomēr pati birka vai tās "
+"kategorija datubāzē nepastāv.</p><p>Lūdzu, pārskatiet birkas attēliem bez "
+"birkām iestatījumu sadaļā <interface>Iestatījumi|Konfigurēt „KPhotoAlbum“…|"
 "Kategorijas</interface></p>"
 
 #: MainWindow/Window.cpp:1393 Settings/SettingsDialog.cpp:46
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: MainWindow/Window.cpp:1394 Settings/SettingsDialog.cpp:52
 #, kde-format
@@ -4676,7 +4654,7 @@ msgstr "Datumu josla"
 #: MainWindow/Window.cpp:1398
 #, kde-format
 msgid "Annotation Dialog"
-msgstr "Anotācijas lodziņš"
+msgstr "Anotācijas dialoglodziņš"
 
 #: MainWindow/Window.cpp:1399 Settings/SettingsDialog.cpp:48
 #, kde-format
@@ -4690,13 +4668,13 @@ msgid ""
 "show-again check box?</p>"
 msgstr ""
 "<p>Vai tiešām ieslēgt visus ziņojumu lauciņus vietās, kur norādījāt, lai "
-"programma tos vairāk nerāda?</p>"
+"lietotne tos vairāk nerāda?</p>"
 
 #: MainWindow/Window.cpp:1544
 #, kde-format
 msgctxt "@title"
 msgid "Reset hidden dialogs"
-msgstr "Atiestatīt slēptos lodziņus"
+msgstr "Atiestatīt slēptos dialoglodziņus"
 
 #: MainWindow/Window.cpp:1558
 #, kde-format
@@ -4710,9 +4688,9 @@ msgid ""
 msgstr ""
 "<p>„KPhotoAlbum“ saskārās ar iekšēju kļūdu (trūkst spraudņa izvēlnes vietā: "
 "MainWindow::Window::setupPluginMenu). Tas nozīmē, ka aizmirsāt veikt „make "
-"install“. Ja „KPhotoAlbum“ kompilējāt šajā ierīce, palaidiet „make install“. "
-"Ja ne, ziņojiet par šo kļūdu.</p><p>„KPhotoAlbum“ turpinās darboties, bet ir "
-"ļoti iespējams, ka tas kādā brīdī avarēs, jo tam trūkst „make install“.</p>"
+"install“. Ja „KPhotoAlbum“ kompilējāt pats, palaidiet „make install“. Ja ne, "
+"ziņojiet par šo kļūdu.</p><p>„KPhotoAlbum“ turpinās darboties, bet ir "
+"iespējams, ka tas kādā brīdī avarēs, jo tam trūkst „make install“.</p>"
 
 #: MainWindow/Window.cpp:1558
 #, kde-format
@@ -4722,7 +4700,7 @@ msgstr "Iekšēja kļūda"
 #: MainWindow/Window.cpp:1569
 #, kde-format
 msgid "Successfully shared image(s). Copying location to clipboard..."
-msgstr "Veiksmīgi kopīgots attēls(-i). Kopē atrašanās vietu starpliktuvē..."
+msgstr "Veiksmīgi kopīgots attēls(-i). Kopē atrašanās vietu starpliktuvē…"
 
 #: MainWindow/Window.cpp:1572
 #, kde-format
@@ -4745,13 +4723,12 @@ msgid ""
 "You can open a set of files in KPhotoAlbum's database by listing the files "
 "here."
 msgstr ""
-"Varat „KPhotoAlbum“ programmā atvērt uzreiz vairākas datnes, tās uzskaitot "
-"te."
+"Varat „KPhotoAlbum“ lietotnē atvērt uzreiz vairākas datnes, tās uzskaitot te."
 
 #: MainWindow/Window.cpp:1643
 #, kde-format
 msgid "No images matching your input were found."
-msgstr "Nav atrasti attēlu, kas atbilstu ievadei."
+msgstr "Nav atrasts neviens attēls, kas atbilstu ievadei."
 
 #: MainWindow/Window.cpp:1643
 #, kde-format
@@ -4764,16 +4741,15 @@ msgid "Rereading Exif information from all images"
 msgstr "No jauna nolasa „Exif“ informāciju no visiem attēliem"
 
 #: MainWindow/Window.cpp:1842
-#, fuzzy, kde-format
-#| msgid "No duplicates found"
+#, kde-format
 msgid "No duplicate files were found."
-msgstr "Dublējošies vienumi nav atrasti"
+msgstr "Dublētas datnes netika atrastas."
 
 #: MainWindow/Window.cpp:1852
 #, no-c-format, kde-format
 msgctxt "@info:status"
 msgid "Thumbnail width: %1px (storage size: %2px)"
-msgstr "Sīktēlu skats: %1 piks. (glabāšanas izmērs: %2 piks.)"
+msgstr "Sīktēla platums: %1 piks. (glabāšanas izmērs: %2 piks.)"
 
 #: MainWindow/Window.cpp:1905
 #, kde-format
@@ -4783,7 +4759,7 @@ msgid ""
 "the ffmpeg package</p>"
 msgstr ""
 "<p>Neizdodas sistēmā atrast „ffmpeg“.</p><p>Bez tā „KPhotoAlbum“ nespēs "
-"parādīt video sīktēlus un noteikt video garumu. Ieinstalējiet „ffmpeg“ "
+"parādīt video sīktēlus un noteikt video garumu. Instalējiet „ffmpeg“ "
 "pakotni</p>"
 
 #: MainWindow/Window.cpp:1908
@@ -4805,7 +4781,7 @@ msgstr "Saglabāt pašreizējos kartes iestatījumus"
 #: Map/MapView.cpp:175
 #, kde-format
 msgid "Go to last map position"
-msgstr "Iet uz kartes vietu"
+msgstr "Iet uz pēdējo kartes vietu"
 
 #: Map/MapView.cpp:182
 #, kde-format
@@ -4840,7 +4816,7 @@ msgstr "Kartes skats"
 #: Map/MapView.cpp:387
 #, kde-format
 msgid "<i>Loading coordinates from the images ...</i>"
-msgstr "<i>Ielādē koordinātas no attēliem...</i>"
+msgstr "<i>Ielādē koordinātas no attēliem…</i>"
 
 #: Map/MapView.cpp:403
 #, kde-format
@@ -4880,10 +4856,10 @@ msgid ""
 "android device's address.\n"
 "The android client can be downloaded from google play."
 msgstr ""
-"Šī ikona norāda, a „KPhotoAlbum“ ir savienots ar „Android“ ierīci.\n"
+"Šī ikona norāda, vai „KPhotoAlbum“ ir savienots ar „Android“ ierīci.\n"
 "Klikšķiniet uz ikonas, lai ieslēgtu vai izslēgtu klientu meklēšanu lokālajā "
 "tīklā.\n"
-"Ja lokālais tīkls neļauj pārraidīt pakotnes starp „Android“ klientu un "
+"Ja lokālais tīkls neļauj apraides paketes starp „Android“ klientu un "
 "„KPhotoAlbum“, spiediet ar peles labo pogu uz ikonas un norādiet „Android“ "
 "ierīces adresi.\n"
 "„Android“ klientu varat lejupielādēt no „Google Play“."
@@ -4905,7 +4881,7 @@ msgid ""
 "have another KPhotoAlbum application running."
 msgstr ""
 "Neizdodas klausīties attālus „Android“ savienojumus. Iespējams, sistēmā ir "
-"palaista vēl viena „KPhotoAlbum“ programmas instance."
+"palaista vēl viena „KPhotoAlbum“ lietotnes instance."
 
 #: RemoteControl/Server.cpp:67
 #, kde-format
@@ -4919,15 +4895,15 @@ msgid ""
 "Desktop protocol version: %1\n"
 "Remote Control protocol version: %2"
 msgstr ""
-"Versiju neatbilstība starp attālā klienta un „KPhotoAlbum“ datora versiju.\n"
+"Versiju neatbilstība starp attālo klientu un „KPhotoAlbum“ datorā.\n"
 "Darbvirsmas protokola versija: %1\n"
-"Attālās kontroles protokola versija: %2"
+"Tālvadības protokola versija: %2"
 
 #: Settings/BirthdayPage.cpp:59
 #, kde-format
 msgctxt "@label:textedit"
 msgid "Filter ... (%1)"
-msgstr "Filtrēt... (%1)"
+msgstr "Filtrēt… (%1)"
 
 #: Settings/BirthdayPage.cpp:93
 #, kde-format
@@ -4961,7 +4937,7 @@ msgstr "%1 dzimšanas diena:"
 #: Settings/BirthdayPage.cpp:233
 #, kde-format
 msgid "Enter a date..."
-msgstr "Norādiet datumu..."
+msgstr "Norādiet datumu…"
 
 #: Settings/BirthdayPage.cpp:297
 #, kde-format
@@ -5036,13 +5012,13 @@ msgid ""
 "added.</font>"
 msgstr ""
 "<font color='red'>Datubāze satur nesaglabātas izmaiņas. Kamēr tās nav "
-"saglabātas<br/>kategoriju nosaukumus nevar mainīt, kā arī nevar pievienot "
+"saglabātas,<br/>kategoriju nosaukumus nevar mainīt, kā arī nevar pievienot "
 "jaunas kategorijas.</font>"
 
 #: Settings/CategoryPage.cpp:165
 #, kde-format
 msgid "Save the DB now"
-msgstr "Saglabāt DB"
+msgstr "Saglabāt datubāzi tagad"
 
 #: Settings/CategoryPage.cpp:205
 #, kde-format
@@ -5086,8 +5062,8 @@ msgid ""
 "pending rename action on the category \"%2\". Please save this change first."
 "</p>"
 msgstr ""
-"<p>Neizdodas pārdēvēt „%1“ kategoriju par „%2“:</p><p>Kategorijā „%2“ jau "
-"rindā ir pārdēvēšanas darbība. Vispirms nomainiet nosaukumu.</p>"
+"<p>Neizdodas pārdēvēt „%1“ kategoriju par „%2“:</p><p>Kategorijai „%2“ ir "
+"gaidoša pārdēvēšanas darbība. Vispirms saglabājiet šīs izmaiņas.</p>"
 
 #: Settings/CategoryPage.cpp:295
 #, kde-format
@@ -5101,7 +5077,7 @@ msgid ""
 "linked against this category will be discarded!</p>"
 msgstr ""
 "<p>Vai tiešām vēlaties „%1“ padarīt par nepozicionējamu?</p><p>Visas zonas, "
-"kas sasaistītas ar šo kategoriju, tiks izmestas!</p>"
+"kas sasaistītas ar šo kategoriju, tiks atmestas!</p>"
 
 #: Settings/CategoryPage.cpp:334
 #, kde-format
@@ -5132,7 +5108,7 @@ msgstr "<i>Izvēlieties rediģējamo kategoriju</i>"
 #: Settings/DatabaseBackendPage.cpp:23
 #, kde-format
 msgid "Choose speed over readability for the XML database file"
-msgstr "Izvēlēties ātrumu pāri nolasamībai XML datubāzes datnei"
+msgstr "XML datubāzes datnei dot priekšroku ātrumam, nevis lasāmībai"
 
 #: Settings/DatabaseBackendPage.cpp:27
 #, kde-format
@@ -5152,7 +5128,7 @@ msgstr " min."
 #: Settings/DatabaseBackendPage.cpp:45
 #, kde-format
 msgid "Number of backups to keep:"
-msgstr "Paturamo dublējumkopiju skaits:"
+msgstr "Paturamo dublējumu skaits:"
 
 #: Settings/DatabaseBackendPage.cpp:50
 #, kde-format
@@ -5171,14 +5147,14 @@ msgid ""
 "images, and in that case it is useful to ask KPhotoAlbum to zip the backup "
 "files to preserve disk space.</p>"
 msgstr ""
-"<p>„KPhotoAlbum“ var izveidot XML datubāzes rezerves kopijas (piemēram, "
-"datubāzes datnei ar nosaukumu „index.xml“ dublējumkopijas datnes tiks "
-"nosauktas „index.xml~0001~“, „index.xml~0002~“ utt.), kā arī skaitļu rūtiņā "
-"varat norādīt paturamo dublējumu datņu skaitu. Sasniedzot maksimālo "
-"dublējumu datņu skaitu, „KPhotoAlbum“ izdzēsīs vecāko dublējuma datni.</"
-"p><p>XML datubāzes datne var strauji pieaugt, ja jums ir daudz attēlu. Šādā "
-"gadījumā ir lietderīgi lūgt „KPhotoAlbum“ saspiest dublējumu datnes, lai "
-"ietaupītu vietu.</p>"
+"<p>„KPhotoAlbum“ var izveidot XML datubāzes dublējumus (piemēram, datubāzes "
+"datnei ar nosaukumu „index.xml“ dublējumu datnes tiks nosauktas „index."
+"xml~0001~“, „index.xml~0002~“ utt.), kā arī skaitļu rūtiņā varat norādīt "
+"paturamo dublējumu datņu skaitu. Sasniedzot maksimālo dublējumu datņu "
+"skaitu, „KPhotoAlbum“ izdzēsīs vecāko dublējuma datni.</p><p>XML datubāzes "
+"datne var strauji pieaugt, ja jums ir daudz attēlu. Šādā gadījumā ir "
+"lietderīgi lūgt „KPhotoAlbum“ saspiest dublējumu datnes, lai ietaupītu vietu."
+"</p>"
 
 #: Settings/DatabaseBackendPage.cpp:68
 #, kde-format
@@ -5201,7 +5177,7 @@ msgstr "„Exif“/IPTC informācija parādīšanai skatītājā"
 #: Settings/ExifPage.cpp:40
 #, kde-format
 msgid "Exif/IPTC info to show in the Exif dialog"
-msgstr "„Exif“/IPTC informācija parādīšanai „Exif“ lodziņā"
+msgstr "„Exif“/IPTC informācija parādīšanai „Exif“ dialoglodziņā"
 
 #: Settings/ExifPage.cpp:43
 #, kde-format
@@ -5211,12 +5187,12 @@ msgstr "Rakstzīmju kopa attēlu metadatiem:"
 #: Settings/FileVersionDetectionPage.cpp:31
 #, kde-format
 msgid "New File Searches"
-msgstr "Jaunu datņu meklēšanas"
+msgstr "Jaunu datņu meklēšana"
 
 #: Settings/FileVersionDetectionPage.cpp:36
 #, kde-format
 msgid "Search for new images and videos on startup"
-msgstr "Palaižot programmu, meklēt jaunus attēlus un video"
+msgstr "Palaižot lietotni, meklēt jaunus attēlus un video"
 
 #: Settings/FileVersionDetectionPage.cpp:39
 #, kde-format
@@ -5231,12 +5207,12 @@ msgstr "Meklējot jaunus attēlus, izlaist simboliskās saites"
 #: Settings/FileVersionDetectionPage.cpp:45
 #, kde-format
 msgid "Do not read RAW files if a matching JPEG/TIFF file exists"
-msgstr "Ja pastāv atbilstošs JPEG/TIFF, nelasīt attiecīgās RAW datnes."
+msgstr "Nelasīt RAW datnes, ja pastāv atbilstoša JPEG/TIFF datne"
 
 #: Settings/FileVersionDetectionPage.cpp:49
 #, kde-format
 msgid "Directories to exclude from new file search:"
-msgstr "Mapes, ko izlaist no jaunas datnes meklēšanas:"
+msgstr "Mapes, ko izlaist, meklējot jaunas datnes:"
 
 #: Settings/FileVersionDetectionPage.cpp:56
 #, kde-format
@@ -5248,7 +5224,7 @@ msgid ""
 msgstr ""
 "<p>Norādiet ar komatu atdalītu mapju sarakstu, kuras ignorēt.</"
 "p><p>Piemēram, te norādot „<tt>.thumbs,.thumbnails</tt>“, „KPhotoAlbum“ "
-"ignorēs mapes ar šādiem diviem nosaukumiem jebkurā vietā, kur programma "
+"ignorēs mapes ar šādiem diviem nosaukumiem jebkurā vietā, kur lietotne "
 "meklēs attēlus.</p>"
 
 #: Settings/FileVersionDetectionPage.cpp:61
@@ -5259,10 +5235,10 @@ msgid ""
 "manually tell KPhotoAlbum to search for new images using <b>Maintenance-"
 ">Rescan for new images</b></p>"
 msgstr ""
-"<p>„KPhotoAlbum“ var programmas atvēršanas laikā pārskatīt, vai norādītajās "
+"<p>„KPhotoAlbum“ var lietotnes atvēršanas laikā pārskatīt, vai norādītajās "
 "mapēs nav jaunu video un attēlu, tomēr tas var prasīt laiku, tāpēc tā vietā "
 "varat izvēlēties likt „KPhotoAlbum“ jaunus attēlus meklēt tikai tad, kad to "
-"norādāt, izmantojot <b>Apkope—>Pārskenēt mapes</b></p>"
+"norādāt, izmantojot <b>Apkope->Pārskenēt attēlus un video</b></p>"
 
 #: Settings/FileVersionDetectionPage.cpp:66
 #, kde-format
@@ -5273,9 +5249,9 @@ msgid ""
 "their extension. This will take significantly longer than finding files by "
 "extension!</p>"
 msgstr ""
-"<p>Parasti „KPhotoAlbum“ jaunus attēlus un datnes meklēs pēc datņu "
+"<p>Parasti „KPhotoAlbum“ jaunus attēlus un video meklēs pēc datņu "
 "paplašinājuma. Atlasot šo opciju, <em>visas</em> datnes, kas nav datubāzē un "
-"bloķēšanas sarakstā tiks pārskatītas pēc to MIME tipa, neskatoties uz to "
+"bloķēšanas sarakstā, tiks pārskatītas pēc to MIME tipa, neskatoties uz to "
 "paplašinājumu. Tas aizņems daudz vairāk laika nekā meklēšana pēc "
 "paplašinājuma!</p>"
 
@@ -5287,11 +5263,10 @@ msgid ""
 "This is useful if for some reason you have e.g. both the original files and "
 "symbolic links to these files within your image folder.</p>"
 msgstr ""
-"<p>Parasti „KPhotoAlbum“ jaunus attēlus un datnes meklēs pēc datņu "
-"paplašinājuma. Atlasot šo opciju, <em>visas</em> datnes, kas nav datubāzē un "
-"bloķēšanas sarakstā tiks pārskatītas pēc to MIME tipa, neskatoties uz to "
-"paplašinājumu. Tas aizņems daudz vairāk laika nekā meklēšana pēc "
-"paplašinājuma!</p>"
+"<p>„KPhotoAlbum“ mēģina nolasīt visas attēlu datnes — gan īstas datnes, gan "
+"simboliskās saites. Ja vēlaties simboliskās saites ignorēt, atzīmējiet šo "
+"opciju. Tas ir noderīgi, ja kāda iemesla dēļ attēlu mapē ir, piemēram, gan "
+"oriģinālās datnes, gan simboliskās saites uz tām.</p>"
 
 #: Settings/FileVersionDetectionPage.cpp:77
 #, kde-format
@@ -5304,9 +5279,9 @@ msgid ""
 msgstr ""
 "<p>„KPhotoAlbum“ spēj nolasīt noteikta veida RAW attēlus. Dažas fotokameras "
 "saglabā gan RAW attēlu, gan tam atbilstošu JPEG vai TIFF attēlu. Tas var "
-"novest pie dublējošos attēlu uzglabāšanas „KPhotoAlbum“, kas var nebū "
-"vēlams. Atzīmējot šo opciju, „KPhotoAlbum“ nelasīs RAW datnes, kurām pastāv "
-"arī attiecīga attēla datne.</p>"
+"novest pie dublētu attēlu glabāšanas „KPhotoAlbum“, kas var nebūt vēlams. "
+"Atzīmējot šo opciju, „KPhotoAlbum“ nelasīs RAW datnes, kurām pastāv arī "
+"attiecīga attēla datne.</p>"
 
 #: Settings/FileVersionDetectionPage.cpp:83
 #, kde-format
@@ -5315,7 +5290,7 @@ msgid ""
 "searching for new photos. Thumbnail directories of different tools should be "
 "configured here. E.g. <tt>xml,ThumbNails,.thumbs,.thumbnails</tt>.</p>"
 msgstr ""
-"<p>Te varat definēt mapes (atdalot ar komatu <tt>,</tt>), kuras programma "
+"<p>Te varat definēt mapes (atdalot ar komatu <tt>,</tt>), kuras lietotne "
 "izlaidīs, meklējot jaunus attēlus. Te ir konfigurējamas dažādu rīku sīktēlu "
 "mapes. Piemēram, <tt>xml,ThumbNails,.thumbs,.thumbnails</tt>.</p>"
 
@@ -5342,7 +5317,7 @@ msgstr "Oriģinālās datnes aizstāšanas teksts:"
 #: Settings/FileVersionDetectionPage.cpp:110
 #, kde-format
 msgid "Move meta-data (i.e. delete tags from the original)"
-msgstr "Pārvietot metadatus (piemēram, dzēst birkas oriģinālajā datnē)"
+msgstr "Pārvietot metadatus (proti, dzēst birkas no oriģinālās datnes)"
 
 #: Settings/FileVersionDetectionPage.cpp:113
 #, kde-format
@@ -5360,11 +5335,11 @@ msgid ""
 "moved from the original file to the new one.</p>"
 msgstr ""
 "<p>Kad „KPhotoAlbum“ meklē jaunas datnes un atrod datni, kas atbilst "
-"<i>modificētās datnes meklēšanas regulārajai izteiksmei</i>, programma "
-"pieņem, ka pastāv šī attēla oriģinālā versija. Regulārās izteiksmes paraugu "
-"aizstās <i>oriģinālās datnes aizstāšanas teksts</i> un ja šāda datne pastāv, "
-"visi saistītie metadati (kategorijas informācija, reitings u.c.) tiks "
-"nokopēti vai pārvietoti no oriģinālās datnes uz jauno.</p>"
+"<i>mainītās datnes meklēšanas regulārajai izteiksmei</i>, lietotne pieņem, "
+"ka pastāv šī attēla oriģinālā versija. Regulārās izteiksmes paraugu aizstās "
+"<i>oriģinālās datnes aizstāšanas teksts</i>, un, ja šāda datne pastāv, visi "
+"saistītie metadati (kategorijas informācija, vērtējums u.c.) tiks nokopēti "
+"vai pārvietoti no oriģinālās datnes uz jauno.</p>"
 
 #: Settings/FileVersionDetectionPage.cpp:123
 #, kde-format
@@ -5393,11 +5368,10 @@ msgid ""
 "string is used to replace the match in the new file's name until an original "
 "file is found or we run out of options.</p>"
 msgstr ""
-"<p>Virkne, kas tiek izmantota, lai aizvietotu atbilsmi no <i>Datņu versiju "
-"meklēšanas regulārās izteiksmes</i>. Tā var būt ar semikolu (<tt>;</tt>) "
-"atdalīts saraksts. Katra virkne tiek izmantota, lai aizvietotu atbilsmi "
-"jaunās datnes nosaukuma līdz tiek atrasta oriģinālā datne vai izbeidzas "
-"opciju.</p>"
+"<p>Virkne, ar kuru aizstāt atbilsmi, kas atrasta ar <i>Datņu versiju "
+"meklēšanas regulāro izteiksmi</i>. Tā var būt ar semikolu (<tt>;</tt>) "
+"atdalīts saraksts. Katra virkne tiek izmantota, lai aizstātu atbilsmi jaunās "
+"datnes nosaukumā, līdz tiek atrasta oriģinālā datne vai beidzas iespējas.</p>"
 
 #: Settings/FileVersionDetectionPage.cpp:139
 #, kde-format
@@ -5405,7 +5379,7 @@ msgid ""
 "<p>The tagging is moved from the original file to the new file. This way "
 "only the latest version of an image is tagged.</p>"
 msgstr ""
-"<p>Birkas ir pārvietotas no oriģinālās datnes uz jauno datni. Tādējādi "
+"<p>Birkas tiek pārvietotas no oriģinālās datnes uz jauno datni. Tādējādi "
 "birkas satur tikai attēla pēdējā versija.</p>"
 
 #: Settings/FileVersionDetectionPage.cpp:143
@@ -5417,7 +5391,7 @@ msgid ""
 msgstr ""
 "<p>Ja ir ieslēgta šī opcija, jaunās attēlu versijas tiek automātiski "
 "grēdotas un novietotas grēdas augšpusē. Tādējādi jaunais attēls ir redzams, "
-"kad grēda ir izvērstā stāvoklī — „KPhotoAlbum“ noklusējuma stāvoklī.</p>"
+"kad grēda ir sakļautā stāvoklī — „KPhotoAlbum“ noklusējuma stāvoklī.</p>"
 
 #: Settings/FileVersionDetectionPage.cpp:151
 #, kde-format
@@ -5425,17 +5399,17 @@ msgctxt ""
 "Configure the feature to make a copy of a file first and then open the "
 "copied file with an external application"
 msgid "Copy File and Open with an External Application"
-msgstr "Kopēt datni un atvērt ārējā programmā"
+msgstr "Kopēt datni un atvērt ārējā lietotnē"
 
 #: Settings/FileVersionDetectionPage.cpp:155
 #, kde-format
 msgid "Copy file search regexp:"
-msgstr "Kopēt datnes meklēšanas regulāro izteiksmi:"
+msgstr "Kopējamās datnes meklēšanas regulārā izteiksme:"
 
 #: Settings/FileVersionDetectionPage.cpp:161
 #, kde-format
 msgid "Copy file replacement text:"
-msgstr "Kopēt datnes aizvietošanas tekstu:"
+msgstr "Kopijas datnes aizstāšanas teksts:"
 
 #: Settings/FileVersionDetectionPage.cpp:167
 #, kde-format
@@ -5448,17 +5422,17 @@ msgid ""
 "test-mod.jpg and open the new file in selected application.</p>"
 msgstr ""
 "<p>„KPhotoAlbum“ var izveidot attēla kopiju pirms tā atvēršanas ārējā "
-"programmā. Šī konfigurācija nosaka, kā tiks nosaukts jaunais attēls.</"
-"p><p>Regulārā izteiksme definēt daļu no oriģinālās datnes nosaukuma, kas ir "
-"aizstāts ar <i>aizstāšanas tekstu</i>. Piemēram, regulārā izteiksme <i>\"\\."
+"lietotnē. Šī konfigurācija nosaka, kā tiks nosaukta jaunā datne.</"
+"p><p>Regulārā izteiksme definē daļu no oriģinālās datnes nosaukuma, kas tiek "
+"aizstāta ar <i>aizstāšanas tekstu</i>. Piemēram, regulārā izteiksme <i>\"\\."
 "(jpg|png)\"</i> un aizstāšanas teksts <i>\"-mod.\\1\"</i> nokopētu datni "
-"„test.jpg“ uz „test-mod.jpg“ un atvērtu jauno datni atlasītajā programmā.</p>"
+"„test.jpg“ uz „test-mod.jpg“ un atvērtu jauno datni atlasītajā lietotnē.</p>"
 
 #: Settings/FileVersionDetectionPage.cpp:178
 #, kde-format
 msgid "EXPERIMENTAL: Tune new image loading for best performance."
 msgstr ""
-"EKSPERIMENTĀLI: pielāgojiet jaunu attēlu ielādēšanu ātrākai programmas "
+"EKSPERIMENTĀLI: pielāgojiet jaunu attēlu ielādēšanu ātrākai lietotnes "
 "darbībai."
 
 #: Settings/FileVersionDetectionPage.cpp:184
@@ -5484,12 +5458,12 @@ msgstr "SATA SSD"
 #: Settings/FileVersionDetectionPage.cpp:192
 #, kde-format
 msgid "Slow PCIe/NVMe"
-msgstr "Lēna „PCIe“/„NVMe“ karte"
+msgstr "Lēns PCIe/NVMe disks"
 
 #: Settings/FileVersionDetectionPage.cpp:193
 #, kde-format
 msgid "Fast PCIe/NVMe"
-msgstr "Ātra „PCIe“/„NVMe“ karte"
+msgstr "Ātrs PCIe/NVMe disks"
 
 #: Settings/FileVersionDetectionPage.cpp:194
 #, kde-format
@@ -5524,13 +5498,13 @@ msgid ""
 msgstr ""
 "<p>Aprēķināt MD5 kontrolsummas laikā, kad attēli tiek priekšielādēti.  Tas "
 "darbojas labi, ja krātuve ir ļoti ātra, piemēram, „NVMe“ diskdzinis.  Ja "
-"krātuvē trūkst vietas, tas samazina veiktspēju, jo kontrolsummas "
-"aprēķināšanai ir jāgaida rindā līdz tiek priekšielādēti attēli.</p>"
+"krātuve ir lēna, tas samazina veiktspēju, jo kontrolsummas aprēķināšanai ir "
+"jāgaida rindā līdz tiek priekšielādēti attēli.</p>"
 
 #: Settings/FileVersionDetectionPage.cpp:216
 #, kde-format
 msgid "Number of threads to use for preloading (scouting) images"
-msgstr "Priekšielādēšanai (izpētei) izmantoto pavedienu skaits"
+msgstr "Attēlu priekšielādēšanai (izpētei) izmantoto pavedienu skaits"
 
 #: Settings/FileVersionDetectionPage.cpp:224
 #, kde-format
@@ -5541,10 +5515,9 @@ msgid ""
 "Default is 1, which works well for mechanical hard disks.</p>"
 msgstr ""
 "<p>Pavedienu skaits, ko izmantot attēlu priekšielādēšanai, lai tos paturētu "
-"atmiņa kontrolsummu aprēķināšanas laikā.  Ātrākām krātuvēm parasti šim "
-"iestatījumam jābūt augstākam, bet tas nedrīkst pārsniegt CPU pavedienu "
-"skaitu. Noklusējums ir viens, kas ir piemērots mehāniskajiem cietajiem "
-"diskiem.</p>"
+"atmiņā kontrolsummu aprēķināšanas laikā.  Ātrākām krātuvēm parasti šim "
+"iestatījumam jābūt augstākam, bet tas nedrīkst pārsniegt CPU kodolu skaitu. "
+"Noklusējums ir viens, kas ir piemērots mehāniskajiem cietajiem diskiem.</p>"
 
 #: Settings/FileVersionDetectionPage.cpp:230
 #, kde-format
@@ -5578,10 +5551,10 @@ msgid ""
 msgstr ""
 "<p>Pavedienu skaits, ko izmantot sīktēlu būvēšanai.  Ja ir norādīta nulle, "
 "tad šis iestatījums automātiski tiks iestatīts par ciparu, kas ir par vienu "
-"mazāks par kodolu skaitu, bet ne lielāks par trīs. Gadījumā, ja jums ir ātra "
-"krātuve un CPU ar daudziem kodoliem, varat paātrināt programmas darbību, "
-"norādot lielāku vērtību.</p><p>Lai izmaiņas stātos spēkā „KPhotoAlbum“ ir "
-"jāpārstartē.</p>"
+"mazāks par kodolu skaitu, bet ne mazāks par vienu un ne lielāks par trīs. "
+"Gadījumā, ja jums ir ātra krātuve un CPU ar daudziem kodoliem, varat "
+"paātrināt lietotnes darbību, norādot lielāku vērtību.</p><p>Lai izmaiņas "
+"stātos spēkā, „KPhotoAlbum“ ir jāpārstartē.</p>"
 
 #: Settings/GeneralPage.cpp:29
 #, kde-format
@@ -5659,7 +5632,7 @@ msgstr "Histogrammas kolonnu izmērs datumu joslā:"
 #: Settings/GeneralPage.cpp:124
 #, kde-format
 msgid "Show splash screen"
-msgstr "Rādīt izlecošo attēlu"
+msgstr "Rādīt sākuma ekrānu"
 
 #: Settings/GeneralPage.cpp:128
 #, kde-format
@@ -5678,14 +5651,14 @@ msgid ""
 "b>, otherwise reply <b>ask</b>. This will allow you to decide whether the "
 "images are from the scanner or the camera, from session to session.</p>"
 msgstr ""
-"<p>„KPhotoAlbum“ mēģinās nolasīt attēlu datus no to „Exif“ informācijas. Ja "
-"tas neizdosies, programma mēģinās iegūt datumu un datnes laika zīmoga.</"
-"p><p>Tomēr šī informācija būs nepareiza, ja attēls ir skenēts (jums "
-"visdrīzāk interesē datums, ka attēls ir uzņemts, bet ne skenēts).</p><p>Ja "
-"tikai skenējat attēlus, bet retāk lietojat digitālās kameras, norādiet "
-"<b>nē</b>. Ja nekad neskenējat attēlus, atbildiet <b>jā</b>, bet citos "
-"gadījumos — <b>jautāt</b>. Tas ļaus katrā sesijā norādīt, vai pievienotie "
-"attēli ir skenēti vai fotografēti ar digitālo kameru.</p>"
+"<p>„KPhotoAlbum“ mēģinās nolasīt attēla datumu no tā „Exif“ informācijas. Ja "
+"tas neizdosies, lietotne mēģinās iegūt datumu no datnes laikspiedola.</"
+"p><p>Tomēr šī informācija būs nepareiza, ja attēls ir skenēts (jums vajag "
+"datumu, kad attēls tika uzņemts, nevis skenēšanas datumu).</p><p>Ja tikai "
+"skenējat attēlus un nekad nelietojat digitālo kameru, atbildiet <b>nē</b>. "
+"Ja nekad neskenējat attēlus, atbildiet <b>jā</b>, citādi atbildiet "
+"<b>jautāt</b>. Tas ļaus katrā sesijā izlemt, vai attēli ir no skenera vai no "
+"kameras.</p>"
 
 #: Settings/GeneralPage.cpp:148
 #, kde-format
@@ -5712,7 +5685,7 @@ msgstr ""
 #: Settings/GeneralPage.cpp:159
 #, kde-format
 msgid "Show the KPhotoAlbum splash screen on start up"
-msgstr "Palaižot rādīt „KPhotoAlbum“ izlecošo ekrānu"
+msgstr "Palaižot rādīt „KPhotoAlbum“ sākuma ekrānu"
 
 #: Settings/GeneralPage.cpp:163
 #, kde-format
@@ -5725,9 +5698,9 @@ msgid ""
 "in the status bar to start listening."
 msgstr ""
 "<p>„KPhotoAlbum“ spēj parādīt attēlus „Android“ ierīcēs. „KPhotoAlbum“ "
-"automātiski sapārosies ar programmu „Android“ ierīcē. Tomēr, lai tas "
-"darbotos „KPhotoAlbum“ jūsu datorā ir jāklausās multiraides ziņas. Šīs "
-"rūtiņās atzīmēšana liks „KPhotoAlbum“ to automātiski darīt programmas "
+"automātiski sapārosies ar lietotni „Android“ ierīcē. Tomēr, lai tas "
+"darbotos, „KPhotoAlbum“ jūsu datorā ir jāklausās multiraides ziņas. Šīs "
+"rūtiņas atzīmēšana liks „KPhotoAlbum“ to automātiski darīt lietotnes "
 "palaišanas laikā. Tāpat arī, lai sāktu klausīties, varat spiest savienojuma "
 "ikonu statusa joslā."
 
@@ -5801,13 +5774,13 @@ msgid ""
 "the changes before working on tag groups.</strong>"
 msgstr ""
 "<strong>Kategoriju lapā ir neapstiprinātas izmaiņas.<nl> Saglabājiet "
-"izmaiņas pirms strādājat ar birku grupām.</strong>"
+"izmaiņas, pirms strādājat ar birku grupām.</strong>"
 
 #: Settings/TagGroupsPage.cpp:66
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Add group ..."
-msgstr "Pievienot grupu..."
+msgstr "Pievienot grupu…"
 
 #: Settings/TagGroupsPage.cpp:229
 #, kde-format
@@ -5861,7 +5834,7 @@ msgstr "Pārdēvēt grupu"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "New group name:"
-msgstr "Jauns grupas nosaukums"
+msgstr "Jauns grupas nosaukums:"
 
 #: Settings/TagGroupsPage.cpp:449
 #, kde-kuit-format
@@ -5946,7 +5919,7 @@ msgstr "Vai tiešām dzēst „%1“?"
 #: Settings/ThumbnailsPage.cpp:28
 #, kde-format
 msgid "Tooltip preview image size:"
-msgstr "Paskaidres priekšskatījuma attēla izmērs:"
+msgstr "Rīkpadoma priekšskatījuma attēla izmērs:"
 
 #: Settings/ThumbnailsPage.cpp:32
 #, kde-format
@@ -5956,7 +5929,7 @@ msgstr "Nav attēla priekšskatījuma"
 #: Settings/ThumbnailsPage.cpp:38
 #, kde-format
 msgid "Thumbnail image size:"
-msgstr "Siktēlu attēlu izmērs:"
+msgstr "Sīktēlu izmērs:"
 
 #: Settings/ThumbnailsPage.cpp:47
 #, kde-format
@@ -6042,9 +6015,9 @@ msgid ""
 "thumbnails. This window includes a small preview image. This option "
 "configures the image size.</p>"
 msgstr ""
-"<p>Ja sīktēlu skatā atlasījāt <b>Iestatījumi—&gt;Rādīt paskaidres</b>, tad "
-"redzēsiet mazu paskaidres logu ar informāciju par sīktēlu. Šis logs satur "
-"mazu attēla priekšskatījumu. Šī opcija nosaka attēla izmēru.</p>"
+"<p>Ja sīktēlu skatā atlasāt <b>Iestatījumi -&gt; Rādīt rīkpadomus</b>, "
+"redzēsiet nelielu rīkpadoma logu ar informāciju par sīktēliem. Šis logs "
+"satur mazu attēla priekšskatījumu. Šī opcija nosaka šī attēla izmēru.</p>"
 
 #: Settings/ThumbnailsPage.cpp:104
 #, kde-format
@@ -6052,8 +6025,8 @@ msgid ""
 "<p>Thumbnail image size. Changing the thumbnail size here triggers a rebuild "
 "of the thumbnail database.</p>"
 msgstr ""
-"<p>Sīktēlu attēla izmērs. Sīktēlu izmēra izmainīšana liks programmai "
-"pārbūvēt visu sīktēlu datubāzi.</p>"
+"<p>Sīktēlu attēla izmērs. Sīktēlu izmēra izmainīšana liks lietotnei pārbūvēt "
+"visu sīktēlu datubāzi.</p>"
 
 #: Settings/ThumbnailsPage.cpp:108
 #, kde-format
@@ -6067,13 +6040,13 @@ msgid ""
 "immediately build thumbnails for them and you won't have a delay later while "
 "browsing.</p>"
 msgstr ""
-"<p>Šo ieslēdzot, sīktēlu tiks būvēti pēc pieprasījuma. Pārlūkojot attēlu "
+"<p>Šo ieslēdzot, sīktēli tiks būvēti pēc pieprasījuma. Pārlūkojot attēlu "
 "datubāzi, sīktēli tiks būvēti tikai attēliem, kuriem tie nepieciešami. Tas "
 "nozīmē, ka, ja izmainīsiet sīktēlu izmēru, „KPhotoAlbum“ turpinās reaģēt uz "
 "darbībām arī tad, ja datubāzē ir daudz attēlu.</p><p>Ja nav norādīts, "
-"„KPhotoAlbum“ vienmēr būvēs sīktēlus visiem attēliem tiklīdz tas būs "
-"iespējams. Tas nozīme, ka, atrodot jaunus attēlus, „KPhotoAlbum“ "
-"nekavējoties tiem būvēs sīktēlus, laik vēlāk, pārlūkojot attēlus, nebūtu "
+"„KPhotoAlbum“ vienmēr būvēs sīktēlus visiem attēliem, tiklīdz tas būs "
+"iespējams. Tas nozīmē, ka, atrodot jaunus attēlus, „KPhotoAlbum“ "
+"nekavējoties tiem būvēs sīktēlus, lai vēlāk, pārlūkojot attēlus, nebūtu "
 "aiztures.</p>"
 
 #: Settings/ThumbnailsPage.cpp:117
@@ -6085,7 +6058,7 @@ msgstr "<p>Izvēlieties malu attiecību šūnām, kurās tiks iezīmēti sīktē
 #: Settings/ThumbnailsPage.cpp:120
 #, kde-format
 msgid "<p>How thick the cell padding should be.</p>"
-msgstr "<p>Cik biežām jābūt šūnu malām.</p>"
+msgstr "<p>Cik platai jābūt atstarpei ap šūnām.</p>"
 
 #: Settings/ThumbnailsPage.cpp:123
 #, kde-format
@@ -6119,8 +6092,8 @@ msgid ""
 "the thumbnails will be shown automatically. The alternative is to continue "
 "showing the browser until you press <i>Show Images</i></p>"
 msgstr ""
-"<p>Kad pārlūkosiet attēlus un to skaits būs zem te norādītā, sīktēlu tiks "
-"parādīti automātiski. Alternatīva ir turpināt rādīt pārlūku līdz nospiežat "
+"<p>Kad pārlūkosiet attēlus un to skaits būs zem te norādītā, sīktēli tiks "
+"parādīti automātiski. Alternatīva ir turpināt rādīt pārlūku, līdz nospiežat "
 "<i>Rādīt attēlus</i></p>"
 
 #: Settings/UntaggedGroupBox.cpp:24
@@ -6131,13 +6104,13 @@ msgid ""
 "as the image has been annotated."
 msgstr ""
 "Te atlasot birku, tā tiks automātiski pievienota jauniem (nebirkotiem) "
-"attēliem, lai tos būtu vieglāk atrast. Tā tiks noņemta tiklīdz attēls būs "
+"attēliem, lai tos būtu vieglāk atrast. Tā tiks noņemta, tiklīdz attēls būs "
 "anotēts."
 
 #: Settings/UntaggedGroupBox.cpp:45
 #, kde-format
 msgid "Show the untagged images tag as a normal tag"
-msgstr "Nebirkoto attēlu birku rādīt kā normālu birku"
+msgstr "Rādīt attēlu bez birkām birku kā parastu birku"
 
 #: Settings/UntaggedGroupBox.cpp:54
 #, kde-format
@@ -6159,7 +6132,7 @@ msgid ""
 msgstr ""
 "<p>Jaunā birka „%1“ ir pievienota „%2“ kategorijai un tiks izmantota "
 "attēliem bez birkām.</p><p>Saglabājiet darbu, lai šī birka tiktu saglabāta "
-"datubāzē. Pretējā gadījumā tā būs pazudusi un, nākamreiz palaižot programmu, "
+"datubāzē. Pretējā gadījumā tā būs pazudusi un, nākamreiz palaižot lietotni, "
 "jūs saņemsit kļūdu par to, ka šī birka nepastāv.</p>"
 
 #: Settings/VideoPlayerSelectorDialog.cpp:30
@@ -6168,21 +6141,7 @@ msgid "<h1>Choose a Video Player</h1>"
 msgstr "<h1>Izvēlieties video atskaņotāju</h1>"
 
 #: Settings/VideoPlayerSelectorDialog.cpp:33
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><p>Unfortunately, there is no video player which just works out of "
-#| "the box for everyone.</p><p>KPhotoAlbum therefore comes with two "
-#| "different back-ends, choose the one that works the best for you</"
-#| "p><p><b>VLC</b> seems to be the best supported video player back-end, "
-#| "meaning it can play most video formats. It has one drawback though, it "
-#| "requires X11. If you use Wayland, then you will find that the videos "
-#| "shows up in a window of their own, and in this case VLC is likely not a "
-#| "very good fit for you. If on the other hand you do use X11 then VLC is "
-#| "likely your best choice.</p><p>Traditionally KPhotoAlbum has been using "
-#| "<b>Phonon</b> as the video player back-end. We've unfortunately seen it "
-#| "crash on many different video formats - possibly because our system "
-#| "wasn't correctly configured.</p><p><b><font color=red>You can at any time "
-#| "change the backend from Settings -> Viewer</font></b></p></html>"
+#, kde-format
 msgid ""
 "<html><p>Unfortunately, there is no video player which just works out of the "
 "box for everyone.</p><p>KPhotoAlbum therefore comes with three different "
@@ -6200,19 +6159,22 @@ msgid ""
 "maybe only back-end.</p><p><b><font color=red>You can at any time change the "
 "backend from Settings -> Viewer</font></b></p></html>"
 msgstr ""
-"<html><p>Diemžēl nav tāda videoceliņu atskaņotāja, kas darbotos bez "
-"problēmām visās sistēmās.</p><p>Līdz ar to „KPhotoAlbum“ nāk ar divām "
-"dažādām aizmugursistēmām, ļaujot izvēlēties, kura no tām darbojas labāk jums."
-"</p><p><b>VLC</b>, iespējams, ir vislabāk atskaņotā video aizmugursistēma, "
-"kas nozīmē, ka tā ļauj atskaņot lielāko daļu video formātu. Tomēr tai ir "
-"viens trūkums — tai nepieciešams X11. Ja izmantojat „Wayland“, video "
-"atvērsies paši savos logos, bet šāda programmas darbība var nebūt ērta. No "
-"otras puses, ja izmantojat X11, tad VLC varētu būt labākā izvēle.</"
-"p><p>Tradicionāli kā video atskaņošanas aizmugursistēmu „KPhotoAlbum“ "
-"izmanto <b>Phonon</b>. Diemžēl pieredze rāda, ka tā avarē, mēģinot atskaņot "
-"dažādos video formātus, bet, iespējams, mūsu sistēma nebija korekti "
-"konfigurēta.</p><p><b><font color=red>Aizmugursistēmu varat mainīt jebkurā "
-"brīdī, ejot uz Iestatījumi—>Skatītājs</font></b></p></html>"
+"<html><p>Diemžēl nav tāda video atskaņotāja, kas bez problēmām darbotos "
+"ikvienam.</p><p>Tāpēc „KPhotoAlbum“ piedāvā trīs dažādas aizmugursistēmas — "
+"izvēlieties to, kura jums darbojas vislabāk.</p><p><b>VLC</b>, šķiet, ir "
+"vislabāk atbalstītā video atskaņošanas aizmugursistēma, proti, tā spēj "
+"atskaņot lielāko daļu video formātu. Tomēr tai ir viens trūkums — tai "
+"nepieciešams X11. Ja izmantojat „Wayland“, video tiks rādīti atsevišķos "
+"logos, un šādā gadījumā VLC, visticamāk, jums nebūs piemērota. Savukārt, ja "
+"izmantojat X11, VLC, visticamāk, ir labākā izvēle.</p><p>Tradicionāli "
+"„KPhotoAlbum“ kā video atskaņošanas aizmugursistēmu izmantoja <b>Phonon</b>. "
+"Diemžēl esam redzējuši, ka tā avarē ar daudziem dažādiem video formātiem — "
+"iespējams, tāpēc, ka mūsu sistēma nebija pareizi konfigurēta.</"
+"p><p><b>QtMultimedia</b> ir jaunākā no šīm trim video atskaņošanas "
+"aizmugursistēmām. Tā ir standarta Qt sastāvdaļa. Paredzams, ka tā kļūs par "
+"jauno noklusējuma un, iespējams, vienīgo aizmugursistēmu.</p><p><b><font "
+"color=red>Aizmugursistēmu jebkurā brīdī varat mainīt sadaļā Iestatījumi -> "
+"Skatītājs</font></b></p></html>"
 
 #: Settings/VideoPlayerSelectorDialog.cpp:59
 #: Settings/VideoPlayerSelectorDialog.cpp:68
@@ -6236,12 +6198,10 @@ msgstr ""
 "instalējāt no sistēmas, tad sazinieties ar pakotnes uzturētāju.</html>"
 
 #: Settings/VideoPlayerSelectorDialog.cpp:158
-#, fuzzy, kde-format
-#| msgctxt "A friendly name for the video backend"
-#| msgid "QtAV video backend"
+#, kde-format
 msgctxt "A friendly name for the video backend"
 msgid "QtMultimedia video backend"
-msgstr "„QtAV“ video aizmugursistēma"
+msgstr "„QtMultimedia“ video aizmugursistēma"
 
 #: Settings/VideoPlayerSelectorDialog.cpp:161
 #, kde-format
@@ -6275,7 +6235,7 @@ msgstr "Nav konfigurēta"
 #: Settings/ViewerPage.cpp:44
 #, kde-format
 msgid "Running Slide Show From Thumbnail View"
-msgstr "Slīdrādes paišana no sīktēlu skata"
+msgstr "Slīdrādes palaišana no sīktēlu skata"
 
 #: Settings/ViewerPage.cpp:47
 #, kde-format
@@ -6315,12 +6275,12 @@ msgstr "Pilns skatītāja izmērs"
 #: Settings/ViewerPage.cpp:77
 #, kde-format
 msgid "Natural Image Size"
-msgstr "Dabīgais attēla izmērs"
+msgstr "Dabiskais attēla izmērs"
 
 #: Settings/ViewerPage.cpp:77
 #, kde-format
 msgid "Natural Image Size If Possible"
-msgstr "Dabīgais attēla izmērs, ja iespējams"
+msgstr "Dabiskais attēla izmērs, ja iespējams"
 
 #: Settings/ViewerPage.cpp:82
 #, kde-format
@@ -6335,11 +6295,11 @@ msgid ""
 msgstr ""
 "<p>Norādīt skatītājā parādāmo attēlu standarta izmēru.</p> <p><b>Pilns "
 "skatītāja izmērs</b> nozīmē, ka attēls tiks izstiepts vai saspiests, lai to "
-"ietilpinātu skatītāja logā.</p> <p><b>Dabīgais attēla izmērs</b> nozīmē, ka "
-"attēls tiks parādīts pikseli pret pikseli.</p> <p><b>Dabīgais attēla izmērs, "
-"ja iespējams</b> nozīmē, ka attēls tiks parādīts pikseli pret pikseli, ja "
-"tas ietilps logā, bet pretējā gadījumā tas tiks saspiests, lai ietilptu "
-"skatītājā.</p>"
+"ietilpinātu skatītāja logā.</p> <p><b>Dabiskais attēla izmērs</b> nozīmē, ka "
+"attēls tiks parādīts pikseli pret pikseli.</p> <p><b>Dabiskais attēla "
+"izmērs, ja iespējams</b> nozīmē, ka attēls tiks parādīts pikseli pret "
+"pikseli, ja tas ietilps logā, bet pretējā gadījumā tas tiks saspiests, lai "
+"ietilptu skatītājā.</p>"
 
 #: Settings/ViewerPage.cpp:89
 #, kde-format
@@ -6363,9 +6323,9 @@ msgid ""
 "the image. If this option is not set, KPhotoAlbum will use a faster but less "
 "smooth scaling method.</p>"
 msgstr ""
-"<p>Parādot attēlus, „KPhotoAlbum“ parasti veic attēlu līdzeno mērogošanu. Ja "
-"šī opcija nav ieslēgta, „KPhotoAlbum“ izmanto ātrāku, bet mazāk viendabīgu "
-"metodi.</p>"
+"<p>Parādot attēlus, „KPhotoAlbum“ parasti veic attēlu gludo mērogošanu. Ja "
+"šī opcija nav ieslēgta, „KPhotoAlbum“ izmanto ātrāku, bet mazāk gludu "
+"mērogošanas metodi.</p>"
 
 #: Settings/ViewerPage.cpp:101
 #, kde-format
@@ -6373,31 +6333,24 @@ msgid "Video Backend:"
 msgstr "Video aizmugursistēma:"
 
 #: Settings/ViewerPage.cpp:112
-#, fuzzy, kde-format
-#| msgid "Annotation Mode"
+#, kde-format
 msgid "Default Annotation Mode"
-msgstr "Anotēšanas režīms"
+msgstr "Noklusējuma anotēšanas režīms"
 
 #: Settings/ViewerPage.cpp:114
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Locked"
+#, kde-format
 msgid "Locked"
 msgstr "Slēgts"
 
 #: Settings/ViewerPage.cpp:114
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Assign Tags"
+#, kde-format
 msgid "Assign tags"
 msgstr "Piešķirt birkas"
 
 #: Settings/ViewerPage.cpp:114
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Assign Tokens"
+#, kde-format
 msgid "Assign tokens"
-msgstr "Piešķirt žetonus"
+msgstr "Piešķirt marķierus"
 
 #: Settings/ViewerSizeConfig.cpp:19
 #, kde-format
@@ -6428,21 +6381,21 @@ msgstr "Pārslēgt filtru"
 #: ThumbnailView/FilterWidget.cpp:25
 #, kde-kuit-format
 msgid "Press <shortcut>Escape</shortcut> to clear filter."
-msgstr "Spiediet <shortcut>Escape</shortcut> pogu, lai filtru notīrītu."
+msgstr "Spiediet <shortcut>Escape</shortcut> taustiņu, lai filtru notīrītu."
 
 #: ThumbnailView/FilterWidget.cpp:32
 #, kde-format
 msgid "Filter view by rating: %1 star"
 msgid_plural "Filter view by rating: %1 stars"
-msgstr[0] "Filtrēt skatu pēc reitinga: %1 zvaigzne"
-msgstr[1] "Filtrēt skatu pēc reitinga: %1 zvaigznes"
-msgstr[2] "Filtrēt skatu pēc reitinga: %1 zvaigžņu"
+msgstr[0] "Filtrēt skatu pēc vērtējuma: %1 zvaigzne"
+msgstr[1] "Filtrēt skatu pēc vērtējuma: %1 zvaigznes"
+msgstr[2] "Filtrēt skatu pēc vērtējuma: %1 zvaigžņu"
 
 #: ThumbnailView/FilterWidget.cpp:62
 #, kde-format
 msgctxt "The label gives a textual description of the active filter"
 msgid "Filter: %1"
-msgstr "Filtrēt: %1"
+msgstr "Filtrs: %1"
 
 #: ThumbnailView/FilterWidget.cpp:85
 #, kde-kuit-format
@@ -6462,11 +6415,11 @@ msgid ""
 "have valid timestamps, you should use <b>Maintenance -&gt; Sort All By Date "
 "and Time</b> or <b>View -&gt; Sort Selected By Date and Time</b>.</p>"
 msgstr ""
-"<p>Vai tiešām pārkārtot sīktēlus?</p><p>Velkot attēlus sīktēlu skatītājā, "
-"varat tos pārkārtot. Tas ir ļoti noderīgi, ja nezināt precīzu attēlu datumu. "
-"Tomēr, ja attēliem ir derīgi laika zīmogi, izmantojiet iespēju <b>Apkope—"
-">Kārtot visu pēc datuma un laika</b> vai <b>Skatīt —&gt; Kārtot atlasīto pēc "
-"datuma un laika</b>.</p>"
+"<p><b>Vai tiešām pārkārtot sīktēlus?</b></p><p>Velkot attēlus sīktēlu "
+"skatītājā, jūs tos faktiski pārkārtojat. Tas ir ļoti noderīgi, ja nezināt "
+"precīzu attēlu datumu. Tomēr, ja attēliem ir derīgi laikspiedoli, "
+"izmantojiet <b>Apkope -&gt; Kārtot visu pēc datuma un laika</b> vai <b>Skats "
+"-&gt; Kārtot atlasītos pēc datuma un laika</b>.</p>"
 
 #: ThumbnailView/ThumbnailDND.cpp:100
 #, kde-format
@@ -6487,7 +6440,7 @@ msgstr "Neizdodas nokopēt „%1“ uz „%2“."
 #: Utilities/DemoUtil.cpp:49 Utilities/DemoUtil.cpp:88
 #, kde-format
 msgid "Unable to create folder '%1' needed for demo."
-msgstr "Neizdodas izveidot datni „%1“, kas nepieciešama demonstrācijai."
+msgstr "Neizdodas izveidot mapi „%1“, kas nepieciešama demonstrācijai."
 
 #: Utilities/DemoUtil.cpp:58
 #, kde-format
@@ -6626,7 +6579,7 @@ msgstr " (pirms %1)"
 #, kde-format
 msgctxt "Like \"6 to 7 years ago\""
 msgid " (%1 to %2 ago)"
-msgstr " (pirms starp %1 un %2)"
+msgstr " (pirms %1–%2)"
 
 #: Utilities/Timespan.cpp:192
 #, kde-format
@@ -6656,28 +6609,22 @@ msgstr[1] "%1 nedēļām"
 msgstr[2] "%1 nedēļām"
 
 #: Utilities/Timespan.cpp:216
-#, fuzzy, kde-format
-#| msgctxt "Like \"This happened 'ca. 6 weeks' ago\""
-#| msgid "ca. %1 week"
-#| msgid_plural "ca. %1 weeks"
+#, kde-format
 msgctxt "Like \"This happened 'about 6 weeks' ago\""
 msgid "about %1 week"
 msgid_plural "about %1 weeks"
-msgstr[0] "apt. %1 nedēļas"
-msgstr[1] "apt. %1 nedēļām"
-msgstr[2] "apt. %1 nedēļām"
+msgstr[0] "aptuveni %1 nedēļas"
+msgstr[1] "aptuveni %1 nedēļām"
+msgstr[2] "aptuveni %1 nedēļām"
 
 #: Utilities/Timespan.cpp:229
-#, fuzzy, kde-format
-#| msgctxt "Like \"This happened 'ca. 2 months' ago\""
-#| msgid "ca. %1 month"
-#| msgid_plural "ca. %1 months"
+#, kde-format
 msgctxt "Like \"This happened 'about 2 months' ago\""
 msgid "about %1 month"
 msgid_plural "about %1 months"
-msgstr[0] "apt. %1 mēneša"
-msgstr[1] "apt. %1 mēnešiem"
-msgstr[2] "apt. %1 mēnešiem"
+msgstr[0] "aptuveni %1 mēneša"
+msgstr[1] "aptuveni %1 mēnešiem"
+msgstr[2] "aptuveni %1 mēnešiem"
 
 #: Utilities/Timespan.cpp:256 Utilities/Timespan.cpp:259
 #, kde-format
@@ -6758,7 +6705,7 @@ msgstr "Iestatīt"
 #: Viewer/ImageDisplay.cpp:391
 #, kde-format
 msgid "Insufficient color depth for this filter"
-msgstr "Nepietiekams filtra krāsu dziļums"
+msgstr "Šim filtram nepietiekams krāsu dziļums"
 
 #: Viewer/ImageDisplay.cpp:460
 #, kde-format
@@ -6805,7 +6752,7 @@ msgstr "Notīrīt piešķiršanu"
 #: Viewer/SelectCategoryAndValue.ui:14
 #, kde-format
 msgid "Dialog"
-msgstr "Lodziņš"
+msgstr "Dialoglodziņš"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: Viewer/SelectCategoryAndValue.ui:24
@@ -6841,13 +6788,13 @@ msgstr "Iestatīt kā pirmo attēlu grēdā"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy image to ..."
-msgstr "Kopēt attēlu uz..."
+msgstr "Kopēt attēlu uz…"
 
 #: Viewer/ViewerWidget.cpp:208
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Link image to ..."
-msgstr "Saitēt attēlu uz..."
+msgstr "Saitēt attēlu uz…"
 
 #: Viewer/ViewerWidget.cpp:216
 #, kde-format
@@ -6889,13 +6836,13 @@ msgstr "Izlaist"
 #, kde-format
 msgctxt "@action:inmenu Go to first image"
 msgid "First"
-msgstr "Pirmā"
+msgstr "Pirmais"
 
 #: Viewer/ViewerWidget.cpp:312
 #, kde-format
 msgctxt "@action:inmenu Go to last image"
 msgid "Last"
-msgstr "Pēdējā"
+msgstr "Pēdējais"
 
 #: Viewer/ViewerWidget.cpp:319
 #, kde-format
@@ -6985,7 +6932,7 @@ msgstr "Pilns skats"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Pixel for Pixel View"
-msgstr "Pikselis pret pikseli skats"
+msgstr "Skats „pikselis pret pikseli“"
 
 #: Viewer/ViewerWidget.cpp:415
 #, kde-format
@@ -7043,27 +6990,22 @@ msgstr "Pauzēt"
 #: Viewer/ViewerWidget.cpp:632 Viewer/ViewerWidget.cpp:1156
 #, kde-format
 msgid "Tags and tokens locked"
-msgstr ""
+msgstr "Birkas un marķieri ir slēgti"
 
 #: Viewer/ViewerWidget.cpp:634
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Assign Tags"
+#, kde-format
 msgid "Assigning tags"
-msgstr "Piešķirt birkas"
+msgstr "Birku piešķiršana"
 
 #: Viewer/ViewerWidget.cpp:636
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Assign Tokens"
+#, kde-format
 msgid "Assigning tokens"
-msgstr "Piešķirt žetonus"
+msgstr "Marķieru piešķiršana"
 
 #: Viewer/ViewerWidget.cpp:641
-#, fuzzy, kde-format
-#| msgid "Annotation Mode"
+#, kde-format
 msgid "Annotation mode: %1"
-msgstr "Anotēšanas režīms"
+msgstr "Anotēšanas režīms: %1"
 
 #: Viewer/ViewerWidget.cpp:914
 #, kde-format
@@ -7107,13 +7049,13 @@ msgstr "Attēla apraksts"
 #, kde-format
 msgctxt "@title:inmenu"
 msgid "Seek"
-msgstr "Pārlēkt"
+msgstr "Pārtīt"
 
 #: Viewer/ViewerWidget.cpp:1285
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "10 minutes backward"
-msgstr "10 minūšu atpakaļ"
+msgstr "10 minūtes atpakaļ"
 
 #: Viewer/ViewerWidget.cpp:1286
 #, kde-format
@@ -7125,7 +7067,7 @@ msgstr "1 minūti atpakaļ"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "10 seconds backward"
-msgstr "10 sekunžu atpakaļ"
+msgstr "10 sekundes atpakaļ"
 
 #: Viewer/ViewerWidget.cpp:1288
 #, kde-format
@@ -7137,13 +7079,13 @@ msgstr "1 sekundi atpakaļ"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "100 milliseconds backward"
-msgstr "100 milisekunžu atpakaļ"
+msgstr "100 milisekundes atpakaļ"
 
 #: Viewer/ViewerWidget.cpp:1290
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "100 milliseconds forward"
-msgstr "100 milisekunžu uz priekšu"
+msgstr "100 milisekundes uz priekšu"
 
 #: Viewer/ViewerWidget.cpp:1291
 #, kde-format
@@ -7155,7 +7097,7 @@ msgstr "1 sekundi uz priekšu"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "10 seconds forward"
-msgstr "10 sekunžu uz priekšu"
+msgstr "10 sekundes uz priekšu"
 
 #: Viewer/ViewerWidget.cpp:1293
 #, kde-format
@@ -7167,7 +7109,7 @@ msgstr "1 minūti uz priekšu"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "10 minutes forward"
-msgstr "10 minūšu uz priekšu"
+msgstr "10 minūtes uz priekšu"
 
 #: Viewer/ViewerWidget.cpp:1302
 #, kde-format
@@ -7179,7 +7121,7 @@ msgstr "Apturēt"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Use current frame in thumbnail view"
-msgstr "Izmantot pašreizējo kadru sīktēla skatam"
+msgstr "Izmantot pašreizējo kadru sīktēlu skatā"
 
 #: Viewer/ViewerWidget.cpp:1321
 #, kde-format
@@ -7203,25 +7145,25 @@ msgstr "Noņemt visus filtrus"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Apply Grayscale Filter"
-msgstr "Pielietot pelēktoņu filtru"
+msgstr "Lietot pelēktoņu filtru"
 
 #: Viewer/ViewerWidget.cpp:1349
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Apply Contrast Stretching Filter"
-msgstr "Pielietot kontrasta izstiepšanas filtru"
+msgstr "Lietot kontrasta izstiepšanas filtru"
 
 #: Viewer/ViewerWidget.cpp:1354
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Apply Histogram Equalization Filter"
-msgstr "Pielietot histogrammas izlīdzināšanas filtru"
+msgstr "Lietot histogrammas izlīdzināšanas filtru"
 
 #: Viewer/ViewerWidget.cpp:1359
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Apply Monochrome Filter"
-msgstr "Pielietot vienas krāsas filtru"
+msgstr "Lietot vienas krāsas filtru"
 
 #: Viewer/ViewerWidget.cpp:1415
 #, kde-format
@@ -7232,8 +7174,7 @@ msgid ""
 msgstr ""
 "<p>Izskatās, ka „KPhotoAlbum“ iepriekš avarēja video atskaņošanas laikā. "
 "Dažās platformās tā ir bieža video atskaņotāju problēma.</p><p>Spiediet "
-"<i>Turpināt</i>, lai ļautu „KPhotoAlbum“ izmēģināt citu aizmugursistēmu...</"
-"p>"
+"<i>Turpināt</i>, lai ļautu „KPhotoAlbum“ izmēģināt citu aizmugursistēmu…</p>"
 
 #: Viewer/ViewerWidget.cpp:1419
 #, kde-format
@@ -7251,8 +7192,8 @@ msgid ""
 "crashed at some point.</p><p>Crash detection is now turned off.</p>"
 msgstr ""
 "<p>„KPhotoAlbum“ ir izmēģinājis visas pieejamās video aizmugursistēmas, bet "
-"visas kādā brīdī ir avarējušas.</p><p>Avāriju konstatēšana tagad tiks "
-"izslēgta.</p>"
+"visas kādā brīdī ir avarējušas.</p><p>Avāriju konstatēšana tagad ir izslēgta."
+"</p>"
 
 #: Viewer/ViewerWidget.cpp:1493
 #, kde-format
@@ -7269,7 +7210,7 @@ msgstr "Palīdzība"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Annotation Dialog"
-msgstr "Anotācijas lodziņš"
+msgstr "Anotācijas dialoglodziņš"
 
 #: Viewer/ViewerWidget.cpp:1515
 #, kde-format
@@ -7287,7 +7228,7 @@ msgstr "CTRL+a"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Data from Previous Image"
-msgstr "Kopēt datnes no iepriekšējā attēla"
+msgstr "Kopēt datus no iepriekšējā attēla"
 
 #: Viewer/ViewerWidget.cpp:1519
 #, kde-format
@@ -7340,7 +7281,7 @@ msgstr "F2"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Assign Tokens"
-msgstr "Piešķirt žetonus"
+msgstr "Piešķirt marķierus"
 
 #: Viewer/ViewerWidget.cpp:1539
 #, kde-format
@@ -7351,12 +7292,12 @@ msgstr "CTRL+t"
 #: Viewer/ViewerWidget.cpp:1703
 #, kde-format
 msgid "Token %1"
-msgstr "Žetons „%1“"
+msgstr "Marķieris „%1“"
 
 #: Viewer/VisibleOptionsMenu.cpp:24
 #, kde-format
 msgid "Show..."
-msgstr "Rādīt..."
+msgstr "Rādīt…"
 
 #: Viewer/VisibleOptionsMenu.cpp:27
 #, kde-format
@@ -7406,7 +7347,7 @@ msgstr "Rādīt attēla izmēru"
 #: Viewer/VisibleOptionsMenu.cpp:74
 #, kde-format
 msgid "Show Rating"
-msgstr "Rādīt reitingu"
+msgstr "Rādīt vērtējumu"
 
 #~ msgid "KPhotoAlbum Export Files"
 #~ msgstr "„KPhotoAlbum“ eksportēšanas datnes"

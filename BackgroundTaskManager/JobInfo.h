@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: 2003-2026 The KPhotoAlbum Development Team
 // SPDX-FileCopyrightText: 2012-2022 Jesper K. Pedersen <blackie@kde.org>
 //
 // SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
@@ -39,7 +40,7 @@ protected Q_SLOTS:
     void stop();
 
 Q_SIGNALS:
-    void changed() const;
+    void changed();
 
 private:
     BackgroundTaskManager::Priority m_priority;

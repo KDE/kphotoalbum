@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: 2003-2026 The KPhotoAlbum Development Team
 // SPDX-FileCopyrightText: 2009-2022 Jesper K. Pedersen <jesper.pedersen@kdab.com>
 // SPDX-FileCopyrightText: 2010 Jan Kundrát <jkt@flaska.net>
 // SPDX-FileCopyrightText: 2012 Miika Turkia <miika.turkia@gmail.com>
@@ -317,7 +318,7 @@ void Settings::TagGroupsPage::slotAddGroup()
     DB::CategoryPtr category = getCategoryObject(m_currentCategory);
     QStringList groups = m_memberMap.groups(m_currentCategory);
     QStringList tags;
-    for (QString tag : category->items()) {
+    for (const QString &tag : category->items()) {
         if (!groups.contains(tag)) {
             tags << tag;
         }
@@ -424,7 +425,7 @@ void Settings::TagGroupsPage::slotRenameGroup()
     DB::CategoryPtr category = getCategoryObject(m_currentCategory);
     QStringList groups = m_memberMap.groups(m_currentCategory);
     QStringList tags;
-    for (QString tag : category->items()) {
+    for (const QString &tag : category->items()) {
         if (!groups.contains(tag)) {
             tags << tag;
         }

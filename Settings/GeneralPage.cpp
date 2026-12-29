@@ -1,4 +1,4 @@
-// SPDX-FileCopyrightText: 2003-2020 The KPhotoAlbum Development Team
+// SPDX-FileCopyrightText: 2003-2026 The KPhotoAlbum Development Team
 // SPDX-FileCopyrightText: 2024 Tobias Leupold <tl@stonemx.de>
 //
 // SPDX-License-Identifier: GPL-2.0-or-later
@@ -220,7 +220,7 @@ void Settings::GeneralPage::saveSettings(Settings::SettingsData *opt)
     opt->setEXIFCommentsToStrip(commentsToStrip);
 
     QString commentsToStripString;
-    for (QString comment : commentsToStrip) {
+    for (QString comment : commentsToStrip) { // clazy:exclude=range-loop-reference
         // separate comments with "-,-" and escape existing commas by doubling
         if (!comment.isEmpty())
             commentsToStripString += comment.replace(QString::fromLatin1(","), QString::fromLatin1(",,")) + QString::fromLatin1("-,-");

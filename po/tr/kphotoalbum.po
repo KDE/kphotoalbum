@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: kphotoalbum\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-07 00:59+0000\n"
-"PO-Revision-Date: 2026-12-20 13:40+0300\n"
+"PO-Revision-Date: 2026-12-29 23:29+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -192,7 +192,7 @@ msgstr "Derecelendirme:"
 #: AnnotationDialog/Dialog.cpp:401
 #, kde-format
 msgid "Rating search mode:"
-msgstr "Derecelendirma arama kipi:"
+msgstr "Derecelendirme arama kipi:"
 
 #: AnnotationDialog/Dialog.cpp:405
 #, kde-format
@@ -389,7 +389,7 @@ msgid ""
 "\"help:/kphotoalbum/chp-typingIn.html\">documentation for this dialog</a></p>"
 msgstr ""
 "<p>K Fotoğraf Albümü’ndeki en önemli pencerelerden birini açtınız. Bu "
-"pencere, hızlı kullanım için birçok özellik içerir</p>.<p>Bu pencere için <a "
+"pencere, hızlı kullanım için birçok özellik içerir.</p><p>Bu pencere için <a "
 "href=\"help:/kphotoalbum/chp-typingIn.html\">belgelerini okumanız tavsiye "
 "edilir</a></p>"
 
@@ -487,8 +487,8 @@ msgid ""
 "<para>Set the same tags on this image than on the previous one. The image "
 "date, label, rating, and description are left unchanged.</para>"
 msgstr ""
-"<para>Bir önceki görseldeki bütün künyeleri buna da ayarla. Görsel tarihi, "
-"künye, derecelendirme ve açıklama değişmemiş kalacaktır.</para>"
+"<para>Bir önceki görseldeki bütün künyeleri buna da ayarlayın. Görsel "
+"tarihi, etiket, derecelendirme ve açıklama değişmemiş kalacaktır.</para>"
 
 #: AnnotationDialog/ImagePreviewWidget.cpp:110
 #, kde-format
@@ -542,7 +542,7 @@ msgstr "Saat yönünde döndür"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy tags from previously tagged image"
-msgstr "Künyeleri daha önce künye eklenmemiş görselden kopyala"
+msgstr "Künyeleri daha önce künye eklenmiş görselden kopyala"
 
 #: AnnotationDialog/ImagePreviewWidget.cpp:359
 #, kde-format
@@ -660,7 +660,7 @@ msgid ""
 "<p>Do you really want to delete \"%1\"?<br/>Deleting the item will remove "
 "any information about it from any image containing the item.</p>"
 msgstr ""
-"<p>“%1” ögesini gerçekten silmek istiyor musunuz?<br/>Bu ögeyi silmek, bu bu "
+"<p>“%1” ögesini silmeyi gerçekten istiyor musunuz?<br/>Bu ögeyi silmek, bu "
 "ögeyi içeren tüm görsellerdeki bilgiyi de kaldırır.</p>"
 
 #: AnnotationDialog/ListSelect.cpp:444
@@ -961,13 +961,13 @@ msgstr "Küçük Görselleri Göster"
 #: Browser/OverviewPage.cpp:274 Browser/OverviewPage.cpp:294
 #, kde-format
 msgid "Search did not match any images or videos."
-msgstr "Arama hiçbir görsele veya videoya ile eşleşmedi."
+msgstr "Arama, hiçbir görsel veya videoyla eşleşmedi."
 
 #: Browser/OverviewPage.cpp:274 Browser/OverviewPage.cpp:294
 #: MainWindow/Window.cpp:1842
 #, kde-format
 msgid "Empty Search Result"
-msgstr "Arama Sonuçlarını Sil"
+msgstr "Boş Arama Sonucu"
 
 #: Browser/OverviewPage.cpp:278
 #, kde-format
@@ -1435,7 +1435,7 @@ msgid ""
 "to quit.</p>"
 msgstr ""
 "<p>%1. satır, %2. sütun: Yinelenen kategori “%3”</p><p>Yinelenen kategoriyi "
-"yok saymak için Sürdür’e tıklayın ve kendilğinden onarma deneyin. Çıkmak "
+"yok saymak için Sürdür’e tıklayın ve kendiliğinden onarma deneyin. Çıkmak "
 "için İptal’i seçin.</p>"
 
 #: DB/XML/FileReader.cpp:207 DB/XML/FileReader.cpp:312
@@ -1589,12 +1589,12 @@ msgid ""
 msgstr ""
 "<p>K Fotoğraf Albümü, varsayılan bir ayar dosyası yükleyemedi. Bu, kurulum "
 "hatası olduğunu gösterir</p><p>K Fotoğraf Albümü’nü kendiniz kurduysanız "
-"çevre değişkeni <b>KDEDIRS</b>’ı en üst kurulum klasörünü gösterecek şekilde "
+"ortam değişkeni <b>KDEDIRS</b>’ı en üst kurulum klasörünü gösterecek şekilde "
 "ayarlamayı unutmayın.</p><p>cmake komutunu, örneğin <tt>--prefix=/usr/local/"
-"kde</tt> ile çalıştırdıysanız aşağıdaki çevre değişkeni ayarını "
+"kde</tt> ile çalıştırdıysanız aşağıdaki ortam değişkeni ayarını "
 "kullanmalısınız (bu örnek Bash ve uyumlu kabuklar için geçerlidir):</"
 "p><p><b>export KDEDIRS=/usr/local/kde</b></p><p>Hâlihazırda KDEDIRS ayarlı "
-"ise <b>PATH</b> çevre değişkenini ayarladığınız yerde bu dizgeyi ekleyin.</p>"
+"ise <b>PATH</b> ortam değişkenini ayarladığınız yerde bu dizgeyi ekleyin.</p>"
 
 #: DB/XML/FileReader.cpp:541
 #, kde-format
@@ -1643,7 +1643,7 @@ msgstr "%3 dosyasındaki %1 satırı %2 sütunu: %4"
 #: DB/XML/FileReader.cpp:576
 #, kde-format
 msgid "Failed to recover the backup: %1"
-msgstr "Yedeğı kurtarma başarısız: %1"
+msgstr "Yedek kurtarılamadı: %1"
 
 #: DB/XML/FileReader.cpp:587
 #, kde-format
@@ -1734,7 +1734,7 @@ msgstr "Başlangıç ögesi “%1” bekleniyordu"
 msgid ""
 "<p>An error was encountered on line %1, column %2:<nl/><message>%3</"
 "message></p>"
-msgstr "<p>%1. satır, %2. sütünda hata oluştu:<nl/><message>%3</message></p>"
+msgstr "<p>%1. satır, %2. sütunda hata oluştu:<nl/><message>%3</message></p>"
 
 #: DB/XML/XmlReader.cpp:90
 #, kde-format
@@ -2028,7 +2028,7 @@ msgid ""
 "Exif search database to ensure lens data for all images.</note>"
 msgstr ""
 "Veri tabanındaki tüm görsellerde mercek bilgisi yok. <note>Tüm görsellerin "
-"mercek bilgisine iye olduğundan emin olmak için Exif arama veri tabanını "
+"mercek bilgisine sahip olduğundan emin olmak için Exif arama veri tabanını "
 "yeniden oluşturun.</note>"
 
 #: HTMLGenerator/Generator.cpp:53
@@ -2396,7 +2396,7 @@ msgid ""
 "stopped blinking, to see all affected videos.)"
 msgstr ""
 "Video küçük görselleri bazı dosyalardan çıkarılamadı. Dosya bir şekilde "
-"hasarlı olabilri ya da video çok kısa olabilir. Kolaylık için bu videolara "
+"hasarlı olabilir ya da video çok kısa olabilir. Kolaylık için bu videolara "
 "“%1” işareti eklenmiştir.\n"
 "\n"
 "(Tüm etkilenmiş videoları görmek için durum çubuğunuzdaki video çıkarma "
@@ -2792,7 +2792,7 @@ msgstr "Veri tabanınızdaki anahtar"
 #, kde-format
 msgid "The import key partially matches this key in your database"
 msgstr ""
-"Bu içe aktarılacak anahtar, veri tabanınızdaki anahtarla kısmî olarak "
+"Bu içe aktarılacak anahtar, veri tabanınızdaki anahtarla kısmi olarak "
 "eşleşiyor."
 
 #: ImportExport/ImportMatcher.cpp:123
@@ -2928,7 +2928,7 @@ msgstr ""
 #: kpa-thumbnailtool/main.cpp:48
 #, kde-format
 msgid "Copyright (C) 2020-2025 The KPhotoAlbum Development Team"
-msgstr "© 2003–2025 K Fotoğraf Albümü Geliştirme Takımı"
+msgstr "© 2020–2025 K Fotoğraf Albümü Geliştirme Takımı"
 
 #: kpa-thumbnailtool/main.cpp:56 main.cpp:98
 #, kde-format
@@ -3421,7 +3421,7 @@ msgstr "Dosya sürümü algılaması tabanlı olarak görselleri yığ"
 #: MainWindow/AutoStackImages.cpp:68
 #, kde-format
 msgid "Original to top"
-msgstr "Özgünden en başa"
+msgstr "Özgün olan en üste"
 
 #: MainWindow/AutoStackImages.cpp:79
 #, kde-format
@@ -3593,7 +3593,7 @@ msgstr "<"
 #: MainWindow/DuplicateMerger/DuplicateMerger.cpp:146
 #, kde-format
 msgid "Remove files to keep"
-msgstr "Tutulacak dosyaları seç"
+msgstr "Tutulacak dosyaları kaldır"
 
 #: MainWindow/DuplicateMerger/DuplicateMerger.cpp:154
 #, kde-format
@@ -3615,12 +3615,12 @@ msgstr "Ön İzleme"
 #, kde-format
 msgctxt "@title:column Duplicate file"
 msgid "Duplicate %1"
-msgstr "Çoğalt: %1"
+msgstr "Yinelenen %1"
 
 #: MainWindow/ExternalPopup.cpp:55
 #, kde-format
 msgid "Current Item"
-msgstr "Mevcut Öge"
+msgstr "Geçerli Öge"
 
 #: MainWindow/ExternalPopup.cpp:58
 #, kde-format
@@ -3703,7 +3703,7 @@ msgid ""
 "images with GPS information on a map.</p>"
 msgstr ""
 "<h2><a name=\"geomap\">Konum künyelenmiş görseller için harita görünümü</a></"
-"h2><p>K Fotoğraf Albümü, dahili Bilye desteği ile derlenmişse GPS bilgisi "
+"h2><p>K Fotoğraf Albümü, dâhilî Bilye desteği ile derlenmişse GPS bilgisi "
 "içeren görselleri bir haritada gösterebilir.</p>"
 
 #: MainWindow/FeatureDialog.cpp:88
@@ -4358,7 +4358,7 @@ msgstr "Birden Çok Ögeye Ek Açıklama Ekle"
 #: MainWindow/Window.cpp:839
 #, kde-format
 msgid "Merge Images into a Stack"
-msgstr "Görselleri Yığına Ekle"
+msgstr "Görselleri Bir Yığında Birleştir"
 
 #: MainWindow/Window.cpp:843
 #, kde-format
@@ -4368,7 +4368,7 @@ msgstr "Görselleri Yığından Kaldır"
 #: MainWindow/Window.cpp:846
 #, kde-format
 msgid "Set as First Image in Stack"
-msgstr "Yığın İçindeki İlk Görseli Ayarla"
+msgstr "Yığındaki İlk Görsel Olarak Ayarla"
 
 #: MainWindow/Window.cpp:859
 #, kde-format
@@ -4423,7 +4423,7 @@ msgstr "Seçiliyi Tarih ve Zamana Göre Sırala"
 #: MainWindow/Window.cpp:920
 #, kde-format
 msgid "Jump to Context"
-msgstr "İçeriğe Git"
+msgstr "Bağlamına Git"
 
 #: MainWindow/Window.cpp:928
 #, kde-format
@@ -4665,7 +4665,7 @@ msgid ""
 "<p>Really enable all message boxes where you previously checked the do-not-"
 "show-again check box?</p>"
 msgstr ""
-"<p>Daha önceden “Bunu bir daha gösterme’ kutusunu işaretlediğiniz bütün "
+"<p>Daha önceden “Bunu bir daha gösterme” kutusunu işaretlediğiniz bütün "
 "iletileri yeniden etkinleştirmek istiyor musunuz?</p>"
 
 #: MainWindow/Window.cpp:1544
@@ -4857,7 +4857,7 @@ msgid ""
 msgstr ""
 "Bu simge, K Fotoğraf Albümü’nün bir Android aygıta bağlanıp bağlanmadığını "
 "gösterir.\n"
-"Yerel dağdaki istemcileri dinlemeyi değiştirmek için simgeye tıklayın.\n"
+"Yerel ağdaki istemcileri dinlemeyi değiştirmek için simgeye tıklayın.\n"
 "Eğer yerel ağ Android istemcisi ile K Fotoğraf Albümü arasındaki yayın "
 "paketlerine izin vermiyorsa simgeye tıklayın ve Android aygıtın adresini "
 "belirtin.\n"
@@ -4961,7 +4961,7 @@ msgstr "Yeniden Adlandır"
 #: Settings/CategoryPage.cpp:110
 #, kde-format
 msgid "Positionable tags:"
-msgstr "Konumlandırılabilir etikeetler:"
+msgstr "Konumlandırılabilir künyeler:"
 
 #: Settings/CategoryPage.cpp:112
 #, kde-format
@@ -5672,7 +5672,7 @@ msgid ""
 "information into the images at all.</p>"
 msgstr ""
 "<p>JPEG görselleri yön hakkında bilgi içerebilir. Bu bilgiyi kullanmamak "
-"için bir nedenininz varsa bu kutucuğu işaretleyin.</p><p>Not: Sayısal "
+"için bir nedeniniz varsa bu kutucuğu işaretleyin.</p><p>Not: Sayısal "
 "fotoğraf makineniz görsellere bu bilgiyi yazmıyor olabilir.</p>"
 
 #: Settings/GeneralPage.cpp:154
@@ -5722,7 +5722,7 @@ msgstr ""
 #: Settings/SettingsDialog.cpp:47
 #, kde-format
 msgid "File Searching & Versions"
-msgstr "Dosya Arama & Sürümler"
+msgstr "Dosya Arama ve Sürümler"
 
 #: Settings/SettingsDialog.cpp:49
 #, kde-format
@@ -6027,7 +6027,7 @@ msgid ""
 "of the thumbnail database.</p>"
 msgstr ""
 "<p>Küçük görsel boyutu. Küçük görsel boyutunu buradan değiştirmek küçük "
-"görsel veri tabanını yeniden oluşturulmasını tetikler.</p>"
+"görsel veri tabanının yeniden oluşturulmasını tetikler.</p>"
 
 #: Settings/ThumbnailsPage.cpp:108
 #, kde-format
@@ -6328,8 +6328,8 @@ msgid ""
 "smooth scaling method.</p>"
 msgstr ""
 "<p>Görseller görüntülenirken, K Fotoğraf Albümü normal olarak yumuşak görsel "
-"ölçeklenmesini uygular. Eğer bu seçenek belirlenmişse K Fotoğraf Albümü daha "
-"hızlı; ancak daha az yumuşak bir ölçekleme yöntemi kullanacaktır.</p>"
+"ölçeklenmesini uygular. Eğer bu seçenek belirlenmemişse K Fotoğraf Albümü "
+"daha hızlı; ancak daha az yumuşak bir ölçekleme yöntemi kullanacaktır.</p>"
 
 #: Settings/ViewerPage.cpp:101
 #, kde-format
@@ -6359,7 +6359,7 @@ msgstr "Jetonlar ata"
 #: Settings/ViewerSizeConfig.cpp:19
 #, kde-format
 msgid "Launch in full screen"
-msgstr "Tam boyutta çalıştır"
+msgstr "Tam ekranda başlat"
 
 #: ThumbnailView/Delegate.cpp:258
 #, kde-format
@@ -6373,7 +6373,7 @@ msgstr "video"
 #, kde-format
 msgctxt "Name/title of the filter toolbar widget"
 msgid "Filter Toolbar"
-msgstr "Araç Çubuğunu Süz"
+msgstr "Süzgeç Araç Çubuğu"
 
 #: ThumbnailView/FilterWidget.cpp:23
 #, kde-format
@@ -6776,7 +6776,7 @@ msgstr "Var Olan Atamalar"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Set as First Image in Stack"
-msgstr "Yığın İçerisindeki İlk görseli Ayarla"
+msgstr "Yığındaki İlk Görsel Olarak Ayarla"
 
 #: Viewer/ViewerWidget.cpp:202
 #, kde-format
@@ -6902,13 +6902,13 @@ msgstr "Görseli Görüntüleme Listesinden Kaldır"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Zoom"
-msgstr "Yaklaştır"
+msgstr "Yakınlaştırma"
 
 #: Viewer/ViewerWidget.cpp:391
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Zoom In"
-msgstr "Yaklaş"
+msgstr "Yakınlaştır"
 
 #: Viewer/ViewerWidget.cpp:397
 #, kde-format
@@ -6920,7 +6920,7 @@ msgstr "Uzaklaştır"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Full View"
-msgstr "Tam Ekran"
+msgstr "Tam Görünüm"
 
 #: Viewer/ViewerWidget.cpp:409
 #, kde-format
@@ -7045,7 +7045,7 @@ msgstr "Görsel Açıklaması"
 #, kde-format
 msgctxt "@title:inmenu"
 msgid "Seek"
-msgstr "Ara"
+msgstr "Sar"
 
 #: Viewer/ViewerWidget.cpp:1285
 #, kde-format

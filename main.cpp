@@ -13,6 +13,7 @@
 // SPDX-FileCopyrightText: 2018-2024 Tobias Leupold <tl@stonemx.de>
 // SPDX-FileCopyrightText: 2018 Antoni Bella Pérez <antonibella5@yahoo.com>
 // SPDX-FileCopyrightText: 2019 Alexander Potashev <aspotashev@gmail.com>
+// SPDX-FileCopyrightText: 2026 Randall Rude <rsquared42@proton.me>
 //
 // SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -45,7 +46,7 @@ Q_LOGGING_CATEGORY(MainLog, "kphotoalbum", QtWarningMsg)
 namespace
 {
 
-const auto STYLE = QStringLiteral(
+const auto STYLE = QStringLiteral( // clazy:exclude=non-pod-global-static
     "Viewer--TaggedArea {"
     "border: none;"
     "background-color: none;"
@@ -72,7 +73,6 @@ const auto STYLE = QStringLiteral(
     "AnnotationDialog--ResizableFrame[associated=true] {"
     "color: rgb(0, 255, 0);"
     "}");
-
 }
 
 int main(int argc, char **argv)

@@ -1,7 +1,7 @@
-// SPDX-FileCopyrightText: 2003 - 2010 Jesper K. Pedersen <blackie@kde.org>
-// SPDX-FileCopyrightText: 2022 - 2023 Johannes Zarl-Zierl <johannes@zarl-zierl.at>
+// SPDX-FileCopyrightText: 2003-2010 Jesper K. Pedersen <blackie@kde.org>
+// SPDX-FileCopyrightText: 2022-2023 Johannes Zarl-Zierl <johannes@zarl-zierl.at>
 // SPDX-FileCopyrightText: 2024 Tobias Leupold <tl@stonemx.de>
-// SPDX-FileCopyrightText: 2025 Randall Rude <rsquared42@proton.me>
+// SPDX-FileCopyrightText: 2025-2026 Randall Rude <rsquared42@proton.me>
 //
 // SPDX-License-Identifier: GPL-2.0-or-later
 
@@ -14,8 +14,8 @@
 
 using namespace DB;
 
-static const QTime _startOfDay_(0, 0, 0);
-static const QTime _endOfDay_(23, 59, 59);
+static const QTime _startOfDay_(0, 0, 0); // clazy:exclude=non-pod-global-static
+static const QTime _endOfDay_(23, 59, 59); // clazy:exclude=non-pod-global-static
 
 namespace
 {

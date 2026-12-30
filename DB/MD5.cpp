@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: 2003-2026 The KPhotoAlbum Development Team
 // SPDX-FileCopyrightText: 2007-2010 Tuomas Suutari <thsuut@utu.fi>
 // SPDX-FileCopyrightText: 2018 Johannes Zarl-Zierl <johannes@zarl-zierl.at>
 // SPDX-FileCopyrightText: 2014-2020 Tobias Leupold <tl@stonemx.de>
@@ -14,8 +15,8 @@
 #include <QIODevice>
 #include <QMutex>
 
-static QMutex s_MD5CacheMutex;
-static QHash<DB::FileName, DB::MD5> s_MD5Cache;
+static QMutex s_MD5CacheMutex; // clazy:exclude=non-pod-global-static
+static QHash<DB::FileName, DB::MD5> s_MD5Cache; // clazy:exclude=non-pod-global-static
 
 DB::MD5::MD5()
     : m_isNull(true)

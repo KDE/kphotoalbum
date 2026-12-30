@@ -1,3 +1,4 @@
+// SPDX-FileCopyrightText: 2021-2026 The KPhotoAlbum Development Team
 // SPDX-FileCopyrightText: 2021 Tobias Leupold <tl at stonemx dot de>
 // SPDX-FileCopyrightText: 2022 Johannes Zarl-Zierl <johannes@zarl-zierl.at>
 //
@@ -22,8 +23,8 @@
 #include <QUrl>
 #include <QVBoxLayout>
 
-static QString s_noPerm = QStringLiteral("-");
-static const QMimeDatabase s_mimeDB;
+static QString s_noPerm = QStringLiteral("-"); // clazy:exclude=non-pod-global-static
+static const QMimeDatabase s_mimeDB; // clazy:exclude=non-pod-global-static
 
 Exif::MetaDataDisplay::MetaDataDisplay(QWidget *parent)
     : QWidget(parent)

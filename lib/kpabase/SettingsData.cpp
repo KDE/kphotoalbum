@@ -113,7 +113,7 @@ const QString configFile = QString::fromLatin1("kphotoalbumrc");
  */
 static bool s_smoothScale = true;
 
-static const QHash<Settings::WindowId, QString> s_windowIdKeys {
+static const QHash<Settings::WindowId, QString> s_windowIdKeys { // clazy:exclude=non-pod-global-static
     { Settings::AnnotationDialog, QStringLiteral("AnnotationDialog") }
 };
 

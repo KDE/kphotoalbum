@@ -3571,7 +3571,7 @@ msgid ""
 ">Select the files you want to keep.<br/>Annotations from the deleted files "
 "will be merged to the kept image.</p>"
 msgstr ""
-"<p>Sotto è presente un elenco di tutti i i file doppi della banca dati.<br/"
+"<p>Sotto è presente un elenco di tutti i file doppi della banca dati.<br/"
 ">Seleziona i file da mantenere.<br/>Le annotazioni dei file eliminati "
 "saranno unite all'immagine mantenuta.</p>"
 
